@@ -13,6 +13,8 @@ That said, performance can degrade once a sufficiently large corpus of data has 
 
 At the MISP-project, we have built up over a decade of experience tackling the more challenging scenarios and in this guide we'll be touching on a host of recommendations - from hardware and software choices, through tuning settings all the way to using the toolbox of handy gadgets that allow you to identify bottlenecks.
 
+For deployment examples and resources to measure before allocating hardware, see [Sizing your MISP instance]({{< relref "sizing-your-misp-instance.md" >}}).
+
 # 1. Hardware recommendations
 
 When it comes to selecting the hardware specs of the server that will be powering your MISP instance, there are some recommendations that are worth keeping in mind. These will depend heavily on the amount and type of data that will be stored in your MISP as well as the usage and automation patterns, but there are some universal recommendations that you can follow:
@@ -90,7 +92,7 @@ The database configuration tool provides thorough guidance on the settings, but 
 
 ## 3.1 Which database should be used?
 
-MISP currently supports MySQL and MariaDB. It will certainly work with older versions of either flavour, however, it is __HIGHLY RECOMMENDED__ to use as modern a version as possible, the improvements in the query planner can drastically influence the performance.
+The database tuning examples in this guide use MySQL and MariaDB. Check the supported engines and versions for your MISP release before applying them. [MISP 3.0 software requirements](https://www.circl.lu/doc/misp/requirements/#software-requirements)
 
 ## 3.2 Choosing the right datasource
 
