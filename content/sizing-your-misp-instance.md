@@ -9,7 +9,9 @@ toc: true
 
 Sizing a MISP instance highly depends on how the instance will be used. The number of users, data ingested, data points used, number of events, number of correlations and API usage are all parameters which should be considered while sizing your instance.
 
-From a hardware perspective, MISP's requirements are quite humble, a web server with 2+ cores and 8-16 GB of memory should be plenty, though more is always better, of course. A lot of it depends on the data set and the number of users you are dealing with.
+Use the deployment examples below as reference points. Measure response times and resource usage with a representative dataset and concurrent workload before allocating production resources. For MISP 3.0 deployment layouts and a capacity estimate based on those measurements, see [Requirements in the MISP Book](https://www.circl.lu/doc/misp/requirements/#sizing-your-misp-instance).
+
+For diagnosing performance issues and tuning an existing instance, see [MISP performance tuning]({{< relref "misp-performance-tuning.md" >}}).
 
 Some considerations for what might affect your requirements:
 
@@ -19,7 +21,7 @@ Some considerations for what might affect your requirements:
 - Number of remote feeds and servers cached and kept in memory will also increase the memory requirements of the system;
 - The amount of logging / activity / longevity of the server can increase the disk requirements both on the database as well as the local log file stash;
 
-To give some indications of some of the operational servers:
+Examples from previous MISP deployments:
 
 - 16GB memory and 2 vcpus are quite common for smaller sharing hubs and end-point MISPs;
 - large sharing communities (such as the CIRCL private sector community) use 128 GB of memory with 32 physical CPU cores on modern Xeon CPUs;
@@ -28,11 +30,11 @@ To give some indications of some of the operational servers:
 
 ## Database
 
-The main database of MISP relies on MariaDB. Using SSDs is highly recommended to ensure a low latency on the I/O and ensure an efficient access to the database. 
+Use SSD-backed database storage to reduce I/O latency. For supported database engines and versions, see the [MISP Book software requirements](https://www.circl.lu/doc/misp/requirements/#software-requirements).
 
 The type of storage used by MariaDB can also have an impact of the latency and disk space used. 
 
 ## Feed caching
 
-Feed caching using RAM to store elements from the feeds enabled and cached. As an example, if you use the default available feeds, you can use up to 1.2Gb of memory if all feeds are enabled.
+Feed and peer caches use Redis memory according to the sources and values you cache. Measure Redis after refreshing the caches used by your deployment. See [Managing Feeds](https://www.circl.lu/doc/misp/managing-feeds/#feeds).
 
