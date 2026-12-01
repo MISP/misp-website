@@ -31,10 +31,12 @@ To compile a local version of the website, run the following commands in a termi
 6. To preview your site in your web browser, navigate to [http://localhost:1313](http://localhost:1313).
 
 
-## Community guide diagrams
+## Mermaid diagrams
 
 The [community-building and federation guide](content/guidelines-for-building-and-federated-cybersecurity-information-sharing-communities.md)
 uses Mermaid sources and committed SVGs in `static/img/community-guidelines/`.
+The [governance page](content/governance.md) uses the same theme and stores its
+diagram in `static/img/governance/`.
 The SVGs render without browser-side JavaScript; each diagram links to its source
 and full-size image. Edit the `.mmd` files, then regenerate the SVGs and manifest.
 Hugo builds need no additional diagram dependencies.
@@ -53,6 +55,7 @@ browser bundle, then run:
 ```sh
 curl -fL https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.min.js -o /tmp/mermaid-11.12.0.min.js
 python3 scripts/render_community_diagrams.py --mermaid-js /tmp/mermaid-11.12.0.min.js
+python3 scripts/render_community_diagrams.py --mermaid-js /tmp/mermaid-11.12.0.min.js --diagram-set governance
 ```
 
 Commit the sources, SVGs, and `manifest.json` together. The manifest records source,

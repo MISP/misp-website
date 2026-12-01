@@ -1,0 +1,14 @@
+flowchart TB
+  accTitle: How community feedback shapes the MISP roadmap
+  accDescr: GitHub issues and community chat, MISP user groups and training sessions connect users and contributors with the roadmap. The annual MISP Summit provides feedback. The core team maintains the roadmap and reviews experimental features.
+
+  channels["GitHub issues and chat<br/>MISP user groups<br/>Training sessions"]:::muted
+  summit["Annual<br/>MISP Summit"]:::muted
+  roadmap["MISP features<br/>and roadmap"]:::accent
+  experiments["Experimental<br/>features"]
+  core["MISP core team"]:::accent
+
+  channels <-->|Feedback| roadmap
+  summit -->|Feedback| roadmap
+  roadmap <-->|Planning| core
+  experiments -->|For review| core

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the community guide's Mermaid sources with the MISP book theme.
+"""Render the website's Mermaid sources with the MISP book theme.
 
 Adapted from MISP/misp-book assets/diagrams/render.py at
 047e7cba326ad195a486a8fb671fb6654a5832e7.
@@ -22,7 +22,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mermaid-js", type=Path, required=True)
     parser.add_argument("--chromium", default="/usr/bin/chromium")
+    parser.add_argument("--diagram-set", choices=("community-guidelines", "governance"),
+                        default="community-guidelines")
     args = parser.parse_args()
+    diagram_dir = ROOT / "static/img" / args.diagram_set
+    id_prefix = "misp-community" if args.diagram_set == "community-guidelines" else "misp-governance"
     theme = json.loads(THEME.read_text())
     logo_path = ROOT / theme['frame']['logo']
     logo = logo_path.read_text()
@@ -34,7 +38,7 @@ def main():
         page = browser.new_page()
         page.set_content('<html><head></head><body></body></html>')
         page.add_script_tag(path=str(args.mermaid_js))
-        for source in sorted(ROOT.glob('static/img/community-guidelines/*.mmd')):
+        for source in sorted(diagram_dir.glob('*.mmd')):
             if re.search(r'\bclassDef\b|\b(?:fill|stroke|color):|%%\{', source.read_text()):
                 raise ValueError(f'{source}: use shared theme classes instead of local styling')
             svg = page.evaluate(r"""async ({source, id, theme, logo}) => {
@@ -102,7 +106,7 @@ def main():
               graph.setAttribute('style', `background:${frame.background};max-width:100%;height:auto`);
               return graph.outerHTML;
             }""", {"source": source.read_text() + '\n' + classes,
-                    "id": "misp-community-" + source.stem,
+                    "id": f"{id_prefix}-{source.stem}",
                     "theme": theme, "logo": logo})
             root = ET.fromstring(svg)
             assert 'foreignObject' not in svg, source
@@ -133,7 +137,7 @@ def main():
                 "logo_sha256": hashlib.sha256(logo_path.read_bytes()).hexdigest(),
                 "accessibility": "Each diagram has accTitle/accDescr, SVG text labels and explicit arrow labels; HTML labels are disabled for Typst compatibility.",
                 "diagrams": rows}
-    (ROOT / 'static/img/community-guidelines/manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+    (diagram_dir / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
 
 if __name__ == '__main__':
