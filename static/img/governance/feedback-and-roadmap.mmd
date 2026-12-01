@@ -1,14 +1,22 @@
 flowchart TB
-  accTitle: How community feedback shapes the MISP roadmap
-  accDescr: GitHub issues and community chat, MISP user groups and training sessions connect users and contributors with the roadmap. The annual MISP Summit provides feedback. The core team maintains the roadmap and reviews experimental features.
+  accTitle: MISP governance and standards relationships
+  accDescr: GitHub issues and chat, user groups, training and the annual MISP Summit inform the roadmap. The MISP core team maintains the software and reviews experimental features. MISP Standard publishes specifications based on the software's formats, and contributors submit individual Internet-Drafts through the IETF Datatracker. MISP exchanges data using OASIS STIX and contributes STIX 2.1 extensions to the OASIS Common Object Repository.
 
   channels["GitHub issues and chat<br/>MISP user groups<br/>Training sessions"]:::muted
   summit["Annual<br/>MISP Summit"]:::muted
   roadmap["MISP features<br/>and roadmap"]:::accent
   experiments["Experimental<br/>features"]
   core["MISP core team"]:::accent
+  software["MISP software"]:::accent
+  standard["MISP Standard<br/>misp-standard.org"]
+  ietf["IETF Datatracker"]:::muted
+  oasis["OASIS CTI<br/>STIX 2.1"]:::muted
 
   channels <-->|Feedback| roadmap
   summit -->|Feedback| roadmap
   roadmap <-->|Planning| core
   experiments -->|For review| core
+  core -->|Maintains| software
+  software -->|Formats inform| standard
+  standard -->|Individual Internet-Drafts| ietf
+  software <-->|STIX exchange and extensions| oasis
