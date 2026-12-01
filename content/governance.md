@@ -15,6 +15,8 @@ For significant changes to MISP core, maintainers seek consensus and record thei
 
 Feature requests, bug reports and feedback come from people working in information security, intelligence, incident response and fraud analysis. They share feedback through GitHub issues, [community chat](/support/), MISP user groups, training sessions and the [annual MISP Summit](/misp-summit/).
 
+Cyber exercises let participants test MISP in realistic scenarios and contribute ideas, requests for improvements and patches. For example, the project added a script to connect player-team MISP instances for [Locked Shields 2019](/2019/04/25/misp.2.4.106.released.html/).
+
 The MISP core team uses this input to maintain the [roadmap](https://github.com/MISP/MISP/blob/HEAD/ROADMAP.md) and prioritise work by its impact across communities. The team also reviews experimental features as it considers future work.
 
 ## Standards and interoperability
@@ -23,8 +25,9 @@ The [MISP Standard Committee](https://www.misp-standard.org/committee/) maintain
 
 - **IETF.** MISP contributors submit specifications such as [MispQL](https://datatracker.ietf.org/doc/draft-dulaunoy-mispql/) as individual Internet-Drafts through the Internet Engineering Task Force Datatracker for public review.
 - **OASIS.** The [Cyber Threat Intelligence Technical Committee](https://oasis-open.github.io/cti-documentation/) maintains STIX. MISP [imports and exports STIX](https://github.com/MISP/misp-stix), and the OASIS Common Object Repository publishes the [MISP Extensions for STIX 2.1](https://github.com/oasis-open/cti-stix-common-objects/tree/main/extension-definition-specifications/misp-5ec).
+- **Other standards and practices.** Defence and sector-specific requirements also shape how organisations classify and share information in MISP. Examples include taxonomies for [NATO classification markings](/datamodels/#taxonomy-nato) and [FIRST’s Traffic Light Protocol](/datamodels/#taxonomy-tlp).
 
-[![MISP governance flowchart showing community feedback on the roadmap, the core team's review of experimental features, and the project's links to MISP Standard, the IETF and OASIS CTI.](/img/governance/feedback-and-roadmap.svg "{.img-responsive}")](/img/governance/feedback-and-roadmap.svg)
+[![MISP governance flowchart showing community and cyber exercise input to the roadmap, the core team's review of experimental features, and how MISP relates to MISP Standard, the IETF, OASIS CTI and other standards.](/img/governance/feedback-and-roadmap.svg "{.img-responsive}")](/img/governance/feedback-and-roadmap.svg)
 
 [Mermaid source for the governance diagram](/img/governance/feedback-and-roadmap.mmd)
 
