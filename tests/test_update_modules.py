@@ -119,6 +119,32 @@ def introspection():
             with self.subTest(source=source), self.assertRaisesRegex(ValueError, 'non-literal moduleinfo'):
                 m.metadata(source, 'missing.py', {} if source == self.helper_module else {self.helper_path: self.helper_source})
 
+    def test_ransomlook_metadata_uses_sibling_helper(self):
+        helper_path = 'misp_modules/modules/expansion/_ransomlook.py'
+        module_path = 'misp_modules/modules/expansion/ransomlook_actor.py'
+        helper = '''raise RuntimeError("helper must not be executed")
+NAME_TYPES = ("text", "freetext", "threat-actor")
+_REFERENCES = ["https://www.ransomlook.io/", "https://www.ransomlook.io/doc/"]
+def module_info(name):
+    return {"name": name, "references": _REFERENCES.copy(), "module-type": ["expansion"]}
+'''
+        source = '''from . import _ransomlook
+_REFERENCES = ["caller value"]
+mispattributes = {"input": list(_ransomlook.NAME_TYPES)}
+moduleinfo = _ransomlook.module_info("RansomLook Actor Lookup")
+'''
+        files = {helper_path: helper, module_path: source}
+        data = m.catalog(files, set(), None)
+        self.assertEqual(data['count'], 1)
+        module = data['modules'][0]
+        self.assertEqual(module['name'], 'RansomLook Actor Lookup')
+        self.assertEqual(module['metadata']['references'], ['https://www.ransomlook.io/', 'https://www.ransomlook.io/doc/'])
+        self.assertEqual(module['attributes']['input'], ['text', 'freetext', 'threat-actor'])
+
+        files[helper_path] = helper.replace('_REFERENCES.copy()', '_REFERENCES.copy(unknown_call())')
+        with self.assertRaisesRegex(ValueError, 'non-literal moduleinfo'):
+            m.catalog(files, set(), None)
+
     def test_domaintools_iris_metadata(self):
         library = '''import nonexistent_dependency
 raise RuntimeError("library must not be executed")

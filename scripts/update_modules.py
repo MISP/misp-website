@@ -132,12 +132,18 @@ def literal(node, constants, functions=None):
     if isinstance(node, ast.Call) and not node.keywords:
         function = (functions or {}).get(ast.unparse(node.func))
         if function is not None:
-            parameters, result = function
+            parameters, result, values = function
             if len(node.args) != len(parameters):
                 raise ValueError('Invalid metadata helper arguments')
-            return literal(result, dict(zip(parameters, (read(arg) for arg in node.args))))
+            scope = dict(values)
+            scope.update(zip(parameters, (read(arg) for arg in node.args)))
+            return literal(result, scope)
         if isinstance(node.func, ast.Name) and node.func.id == 'list' and len(node.args) == 1:
             return list(read(node.args[0]))
+        if isinstance(node.func, ast.Attribute) and node.func.attr == 'copy' and not node.args:
+            value = read(node.func.value)
+            if isinstance(value, (dict, list)):
+                return value.copy()
         if isinstance(node.func, ast.Attribute) and node.func.attr == 'keys' and not node.args:
             value = read(node.func.value)
             if isinstance(value, dict):
@@ -172,16 +178,20 @@ def declarations(tree, constants=None, functions=None):
     return constants, unresolved
 
 
-def metadata_imports(tree, files):
-    """Read lib constants and helpers returning dictionaries without executing code."""
+def metadata_imports(tree, files, filename):
+    """Read static constants and dictionary helpers from the upstream snapshot."""
     constants, functions, libraries = {}, {}, {}
+    package = filename.rpartition('/')[0].replace('/', '.')
     for node in tree.body:
-        if not isinstance(node, ast.ImportFrom) or node.level or not node.module:
+        if not isinstance(node, ast.ImportFrom):
             continue
         for alias in node.names:
-            if node.module == 'misp_modules.lib':
+            if node.level == 1 and package.startswith('misp_modules.modules.'):
+                module = package + '.' + (node.module or alias.name)
+                selected = alias.name if node.module else None
+            elif node.level == 0 and node.module == 'misp_modules.lib':
                 module, selected = node.module + '.' + alias.name, None
-            elif node.module.startswith('misp_modules.lib.'):
+            elif node.level == 0 and node.module and node.module.startswith('misp_modules.lib.'):
                 module, selected = node.module, alias.name
             else:
                 continue
@@ -210,7 +220,7 @@ def metadata_imports(tree, files):
                 if selected is not None and selected != function.name:
                     continue
                 key = name if selected else name + '.' + function.name
-                functions[key] = ([arg.arg for arg in args.posonlyargs + args.args], body[0].value)
+                functions[key] = ([arg.arg for arg in args.posonlyargs + args.args], body[0].value, values)
     return constants, functions
 
 
@@ -232,7 +242,7 @@ def gathering_attributes(tree, constants, functions):
 def metadata(source, filename, files=None):
     """Read top-level data declarations. Never eval or import modules."""
     tree = ast.parse(source, filename=filename)
-    imported, functions = metadata_imports(tree, files or {})
+    imported, functions = metadata_imports(tree, files or {}, filename)
     constants, unresolved = declarations(tree, imported, functions)
     if 'moduleinfo' in unresolved:
         raise ValueError(f'{filename}: non-literal moduleinfo')
