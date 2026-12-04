@@ -6,13 +6,13 @@ tags: ["SigMF", "SIGINT", "MISP", "Threat Intelligence", "Signal Intelligence"]
 banner: /img/blog/sigint.png
 ---
 
-As one of the outcomes of [GeekWeek8](https://www.cyber.gc.ca/en/geekweek/geekweek-8), MISP now supports a new set of features useful for handling radio frequency information in the [Signal Metadata Format Specification](https://github.com/sigmf/SigMF)) (SigMF), commonly used in Software Defined Radio (SDR), digital signal processing and data analysis applications.
+As one of the outcomes of [GeekWeek8](https://www.cyber.gc.ca/en/geekweek/geekweek-8), MISP now supports a new set of features useful for handling radio frequency information in the [Signal Metadata Format Specification](https://github.com/sigmf/SigMF) (SigMF), commonly used in Software Defined Radio (SDR), digital signal processing and data analysis applications.
 
-![GeekWeek logo singal waterfall](https://user-images.githubusercontent.com/1659902/262598006-9e1df43f-eed1-4bec-b72f-809240eef238.gif)
+![GeekWeek logo signal waterfall](https://user-images.githubusercontent.com/1659902/262598006-9e1df43f-eed1-4bec-b72f-809240eef238.gif)
 
-### SigMF
+## SigMF
 
-[Signal Metadata Format Specification]((https://github.com/sigmf/SigMF)) (SigMF) has emerged as a powerful tool for describing and annotating signals. It provides a standardized way to store and exchange metadata related to various signal types, enabling seamless collaboration and efficient data sharing across diverse domains.
+[Signal Metadata Format Specification](https://github.com/sigmf/SigMF) (SigMF) has emerged as a powerful tool for describing and annotating signals. It provides a standardized way to store and exchange metadata related to various signal types, enabling seamless collaboration and efficient data sharing across diverse domains.
 
 It was designed with the intention of promoting interoperability among signal processing tools, making it easier for researchers, engineers, and data scientists to work with a wide range of signals.
 
@@ -22,7 +22,7 @@ SigMF metadata includes information such as signal frequency, sample rate, time 
 
 #### New Object Templates
 
-New object templates based on the [Signal Metadata Format Specification]((https://github.com/sigmf/SigMF)) (SigMF) such as:
+New object templates based on the [Signal Metadata Format Specification](https://github.com/sigmf/SigMF) (SigMF) such as:
 
 * `SigMF Recording` (.sigmf-meta + sigmf-data)
 * `SigMF Archive`
