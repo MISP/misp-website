@@ -2,7 +2,6 @@
 title: MISP 2.4.104 released (aka too many new features)
 date: 2019-03-26
 layout: post
-banner: /img/blog/distribution-graph.png
 ---
 
 A new version of MISP ([2.4.104](https://github.com/MISP/MISP/tree/v2.4.104)) has been released with a host of new features such as new overlap feed comparator, a new graph visualisation of event and attribute distributions, a history/bookmark system for the REST client and many others.
@@ -13,20 +12,20 @@ A new version of MISP ([2.4.104](https://github.com/MISP/MISP/tree/v2.4.104)) ha
 
 Cached feeds can now be compared to the entire set or a subset of the other cached feeds, assisting users in their decision making process for acquiring new feeds based on being able to cover the contents of the new feed with their combination nof existing ingested feeds.
 
-![Comparing a MISP feed to other feeds and check its coverage](/img/blog/feed-coverage.png)
+[Archived screenshot — Comparing a MISP feed to other feeds and check its coverage](/img/blog/feed-coverage.png)
 
 ## Distribution graph
 
 A new distribution visualisation graph has been introduced to quickly display the potential recipients of the data. This allows users to get an overview of how far events and attributes will be distributed and shows the members of the community who will receive the information shared.
 
-![MISP distribution graph example](/img/blog/distribution-graph.png)
+[Archived screenshot — MISP distribution graph example](/img/blog/distribution-graph.png)
 
 ## Bookmark and history in REST client
 
 The MISP UI REST Client now keeps a history of the 10 most recently performed queries. Additionally, queries can now be recalled and bookmarked for later use, so there's no longer a need to manually keep track of your queries in your notes,
  it's now in your MISP instance.
 
-![MISP REST Client bookmarks](/img/blog/rest-bookmarks.png)
+[Archived screenshot — MISP REST Client bookmarks](/img/blog/rest-bookmarks.png)
 
 ## Required taxonomy
 

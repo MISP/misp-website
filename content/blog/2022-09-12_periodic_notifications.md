@@ -2,7 +2,6 @@
 title: Periodic summaries - Visualize summaries of MISP data
 date: 2022-09-12
 layout: post
-banner: /img/blog/periodic-summary/periodic-summary-1.png
 ---
 
 # Periodic summaries - Visualize summaries of MISP data
@@ -13,8 +12,8 @@ Currently, the summaries can be generated for 3 different periods: `daily`, `wee
 
 In addition to letting users subscribe to a period, they can also specify filtering options such as tags or distribution levels to be applied when generating the report.
 
-![Periodic summary](/img/blog/periodic-summary/periodic-summary-2.png)
-![Periodic summary](/img/blog/periodic-summary/periodic-summary-3.png)
+[Archived screenshot — Periodic summary](/img/blog/periodic-summary/periodic-summary-2.png)
+[Archived screenshot — Periodic summary](/img/blog/periodic-summary/periodic-summary-3.png)
 
 ## Viewing summaries
 There are currently two ways to view a periodic summary:
@@ -54,9 +53,9 @@ Options and developer documentation can be found in the `notification_common.ctp
     - Decaying event `base_score` has been replaced by decaying `event score` effectively computing the `score` of each event based on their `last_modified` timestamp
 - **New**
     - Section `New correlations` showing the correlations that were created by the data considered by the report
-![Periodic summary correlations](/img/blog/periodic-summary/periodic-summary-correlations.png)
+[Archived screenshot — Periodic summary correlations](/img/blog/periodic-summary/periodic-summary-correlations.png)
     - Section `Report settings` in user setting allowing users to customize the generated report. Customization include tags to be considered when generating trends, new correlations and trending period count allowing users to see trend over a longer time.
-![Periodic summary period count](/img/blog/periodic-summary/periodic-summary-period-count.png)
+[Archived screenshot — Periodic summary period count](/img/blog/periodic-summary/periodic-summary-period-count.png)
 
 ##### Edits
 - 2022-09-26 - Added changes and improvements from MISP v2.4.163.

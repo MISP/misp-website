@@ -1,6 +1,5 @@
 ---
 title: Collaborative Threat Intelligence Sharing and Automated Information Exchange - Insights from the JTAN Project Experience 
-banner: /img/blog/2.4.174/blueprint-falsepositive-warninglist.png
 author:
  - Alexandre Dulaunoy 
 date: 2024-07-01

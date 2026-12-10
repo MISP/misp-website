@@ -2,7 +2,6 @@
 title: MISP 2.4.168 released with bugs fixed, security fixes and major improvements in STIX support. 
 date: 2023-02-16
 layout: post
-banner: /img/blog/graph-syria.png 
 ---
 
 We are pleased to announce the immediate availability of [MISP v2.4.168](https://github.com/MISP/MISP/releases/tag/v2.4.168) with bugs fixed and various security fixes.

@@ -2,7 +2,6 @@
 title: MISP 2.4.132 released (security fix CVE-2020-25766 and bugs fixed)
 date: 2020-09-21
 layout: post
-banner: /img/blog/d4_sshd_widget.png
 ---
 
 # MISP 2.4.132 released

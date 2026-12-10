@@ -2,7 +2,6 @@
 title: MISP 2.4.126 released (Spring release edition)
 date: 2020-06-04
 layout: post
-banner: /img/blog/dashboard.png
 ---
 
 # MISP 2.4.126 released

@@ -1,6 +1,5 @@
 ---
 title:  MISP 2.4.202 and 2.5.4 released with numerous enhancements including analyst data, bug fixes, and security improvements
-banner: /img/blog/galaxy-link.png
 author:
  - MISP Project team
 date: 2024-12-24

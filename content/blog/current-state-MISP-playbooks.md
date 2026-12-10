@@ -88,7 +88,7 @@ The GitHub repository also holds the work that is foreseen for 2024. What can yo
 
 #### Activity 4: MISP workflow integration, Elasticsearch, MDTI and support for curation
 
-![misp-playbook-workflows.png](/img/blog/misp-playbook-workflows.png)
+[Archived screenshot — misp-playbook-workflows.png](/img/blog/misp-playbook-workflows.png)
 
 - First explore the options to integrate the MISP playbooks with **MISP workflows**
     - There are challenges to overcome, but the idea is that documentation for [workflows](https://www.misp-project.org/misp-training/handout/a.12-misp-workflows_handout.pdf) can be stored in the playbooks, and there is a form of *code-interaction* between the two. The exact details are to be defined, if you have ideas or suggestions make sure to add them to issue [46](https://github.com/MISP/misp-playbooks/issues/46)

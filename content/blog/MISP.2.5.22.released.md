@@ -1,6 +1,5 @@
 ---
 title: MISP 2.5.22 released with improvements and bugs fixes
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-10-02

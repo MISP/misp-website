@@ -6,7 +6,6 @@ authors:
 - Koen Van Impe
 tags: ["object", "objects", "MISP", "Threat Intelligence"]
 categories: []
-banner: /img/blog/object101/objects101.png
 ---
 
 ## MISP Objects
@@ -201,11 +200,11 @@ Now it's a matter of merging the object template file header with the list of at
 
 We're not done yet. We have created the new object but MISP is not yet aware of this new file. To make the new object available in the MISP interface we have to update our object definitions. To do so go to **Global Actions**, **List Object Templates** and then on the left of the screen select **Update objects**. This instructs MISP to scan the local file system for changes and import the new files, provided they fit the correct format.
 
-![Objects update](/img/blog/object101/object-templates2.jpg)
+[Archived screenshot — Objects update](/img/blog/object101/object-templates2.jpg)
 
 If the import was successful, you can also review the object template definition via the MISP user interface.
 
-![Objects detailed](/img/blog/object101/object-templates3.jpg)
+[Archived screenshot — Objects detailed](/img/blog/object101/object-templates3.jpg)
 
 ## Relations
 

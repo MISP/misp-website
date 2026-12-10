@@ -23,7 +23,7 @@
             </div>
             {{ $overview := .Params.banner | relURL }}
             <figure class="features-hero__figure">
-              <img src="{{ $overview }}" width="1600" height="900" fetchpriority="high" alt="{{ .Params.banner_alt }}">
+              <img src="{{ $overview }}" width="1280" height="900" fetchpriority="high" alt="{{ .Params.banner_alt }}">
               <figcaption>
                 <span>MISP 3.0 · Event overview</span>
                 <a href="{{ $overview }}">View full size<span class="sr-only"> of the event overview</span> <i class="fas fa-expand" aria-hidden="true"></i></a>
@@ -59,29 +59,27 @@
             <div class="features-preview__header">
               <div>
                 <h2 id="features-preview-title">A look inside MISP 3.0</h2>
-                <p>These screenshots show a MISP 3.0 test build. Use MISP 2.5 for production.</p>
+                <p>Explore an example investigation captured on the MISP 3.0 branch.</p>
               </div>
-              {{ with .Site.GetPage "/blog/MISP.3.0-early-access.md" }}
-              <a href="{{ .RelPermalink }}">Read the Early Access announcement <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-              {{ end }}
+              <a href="https://www.circl.lu/doc/misp/quick-start/">Follow the MISP User Guide quick start <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
             <div class="features-preview__screens">
-              {{ $indicator := "img/blog/misp-3.0/value-hover-card.png" | relURL }}
+              {{ $indicator := "img/misp-3.0/misp3-event-attributes.png" | relURL }}
               <figure class="features-preview__figure">
-                <img src="{{ $indicator }}" width="1706" height="938" loading="lazy" decoding="async" alt="MISP value hover card showing when a domain was seen, how many organisations reported it, and why it was flagged">
+                <img src="{{ $indicator }}" width="1280" height="820" loading="lazy" decoding="async" alt="MISP 3.0 Attributes tab listing the domains, IP address, URL and email address collected in a sample event">
                 <figcaption>
-                  <h3>Check a suspicious domain</h3>
-                  <p>Hover over a domain to see when it was last seen, how many organisations reported it, and why MISP flagged it.</p>
-                  <a href="{{ $indicator }}">View full size<span class="sr-only"> of the indicator hover card</span> <i class="fas fa-expand" aria-hidden="true"></i></a>
+                  <h3>Review indicators in an event</h3>
+                  <p>See what was collected, how each value was classified, and whether it is marked for detection.</p>
+                  <a href="{{ $indicator }}">View full size<span class="sr-only"> of the event attributes</span> <i class="fas fa-expand" aria-hidden="true"></i></a>
                 </figcaption>
               </figure>
-              {{ $graph := "img/blog/misp-3.0/object-or-cluster-pivot.png" | relURL }}
+              {{ $graph := "img/misp-3.0/event-correlations.webp" | relURL }}
               <figure class="features-preview__figure">
-                <img src="{{ $graph }}" width="1600" height="900" loading="lazy" decoding="async" alt="MISP Pivot Explorer graph connecting a threat actor to related entries from several intelligence sources">
+                <img src="{{ $graph }}" width="1440" height="900" loading="lazy" decoding="async" alt="MISP 3.0 event correlation graph connecting shared indicator values and related events">
                 <figcaption>
                   <h3>Follow connections in a graph</h3>
-                  <p>Use Pivot Explorer to move from a threat actor to related records. Save the graph to revisit or share your investigation.</p>
-                  <a href="{{ $graph }}">View full size<span class="sr-only"> of the Pivot Explorer graph</span> <i class="fas fa-expand" aria-hidden="true"></i></a>
+                  <p>See which indicators connect an event to other records and inspect the matches in context.</p>
+                  <a href="{{ $graph }}">View full size<span class="sr-only"> of the event correlation graph</span> <i class="fas fa-expand" aria-hidden="true"></i></a>
                 </figcaption>
               </figure>
             </div>
@@ -89,18 +87,18 @@
               <h3 id="features-feed-title">Navigate threat intelligence</h3>
               <p>The <a href="{{ "/communities/" | relURL }}#circl-osint-feed">CIRCL OSINT feed</a> publishes open-source threat reports. These screenshots show six events imported from the feed, including a report on a phishing campaign targeting hotel guests in Luxembourg.</p>
               <div class="features-preview__screens">
-                {{ $feedEvents := "img/features/misp-3.0/circl-events.webp" | relURL }}
+                {{ $feedEvents := "img/misp-3.0/circl-events.webp" | relURL }}
                 <figure class="features-preview__figure">
-                  <img src="{{ $feedEvents }}" width="1600" height="900" loading="lazy" decoding="async" alt="MISP 3.0 Events card view showing six imported events with their sources, tags, and indicator counts">
+                  <img src="{{ $feedEvents }}" width="1440" height="900" loading="lazy" decoding="async" alt="MISP 3.0 Events card view showing six imported events with their sources, tags, and indicator counts">
                   <figcaption>
                     <h4>Browse imported events</h4>
                     <p>Scan each event’s title, source, tags, and indicator count before deciding which one to open.</p>
                     <a href="{{ $feedEvents }}">View full size<span class="sr-only"> of the imported events</span> <i class="fas fa-expand" aria-hidden="true"></i></a>
                   </figcaption>
                 </figure>
-                {{ $phishingReport := "img/features/misp-3.0/circl-phishing-report.webp" | relURL }}
+                {{ $phishingReport := "img/misp-3.0/circl-phishing-report.webp" | relURL }}
                 <figure class="features-preview__figure">
-                  <img src="{{ $phishingReport }}" width="1600" height="900" loading="lazy" decoding="async" alt="MISP 3.0 showing the executive summary of CIRCL’s report on phishing targeting hotel guests in Luxembourg">
+                  <img src="{{ $phishingReport }}" width="1440" height="900" loading="lazy" decoding="async" alt="MISP 3.0 showing the executive summary of CIRCL’s report on phishing targeting hotel guests in Luxembourg">
                   <figcaption>
                     <h4>Read the report behind an event</h4>
                     <p>Open CIRCL’s report to understand how the campaign targeted hotel guests and why it mattered.</p>

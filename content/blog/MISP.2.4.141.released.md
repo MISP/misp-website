@@ -2,7 +2,6 @@
 title: MISP 2.4.141 released (Many improvements from email notification, UI, API and installation scripts)
 date: 2021-03-29
 layout: post
-banner: /img/blog/ss7-example.png
 ---
 
 # MISP 2.4.141 released

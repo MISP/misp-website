@@ -2,7 +2,6 @@
 title: MISP 2.4.161 released with small improvements and bugs fixed 
 date: 2022-08-11
 layout: post
-banner: /img/blog/workflow.png 
 ---
 
 We are pleased to announce the immediate availability of [MISP v2.4.161](https://github.com/MISP/MISP/releases/tag/v2.4.161). 

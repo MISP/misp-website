@@ -2,7 +2,6 @@
 title: MISP 2.4.145 and 2.4.146 released (Improved warning-lists)
 date: 2021-07-05
 layout: post
-banner: /img/blog/warning-lists.png
 ---
 
 # MISP 2.4.145 and 2.4.146 released

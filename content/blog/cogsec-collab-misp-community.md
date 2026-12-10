@@ -6,7 +6,6 @@ authors:
 date: 2020-03-26
 tags: ["Disinformation", "Information Operations", "Cognitive Security", "MISP", "Threat Intelligence"]
 categories: []
-banner: /img/blog/cogsec/amitt.png
 layout: post
 image:
   placement: 3
@@ -45,14 +44,14 @@ At its core MISP is an automated correlation engine.  It assists analysts in fin
 
 ## AM!TT Misinformation Pattern Galaxy
 
-![Descriptions of AMITT Techniques in the MISP Misinformation Pattern Galaxy.](/img/blog/cogsec/galaxy_list.png)
+[Archived screenshot — Descriptions of AMITT Techniques in the MISP Misinformation Pattern Galaxy](/img/blog/cogsec/galaxy_list.png)
 
 Our first achievement  was the integration of the [AM!TT Framework](https://github.com/misinfosecproject/amitt_framework) as a [MISP Galaxy](/galaxy.html#_misinformation_pattern).  It contains the tags and definitions needed for describing the misinformation tactics and techniques present in a specific information operation.
 
 
 ## AM!TT Navigatord
 
-![The MISP Project kindly developed this built-in technique navigator](/img/blog/cogsec/amitt.png)
+[Archived screenshot — The MISP Project kindly developed this built-in technique navigator](/img/blog/cogsec/amitt.png)
 
 Applying the AM!TT galaxy information to an event must be easy in order to encourage use by already overburdened information researchers.  The MISP Project developers kindly created an inline AM!TT Navigator to respond to this need for conveniently tagging events with AM!TT techniques.
 

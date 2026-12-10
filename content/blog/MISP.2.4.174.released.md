@@ -2,7 +2,6 @@
 title: MISP 2.4.174 released with major workflow enhancements, new features and fixes
 date: 2023-07-31
 layout: post
-banner: /img/blog/2.4.174/blueprint-falsepositive-warninglist.png
 ---
 
 We are thrilled to announce the immediate availability of [MISP v2.4.174](https://github.com/MISP/MISP/releases/tag/v2.4.174) with significant workflow improvements, accompanied by a host of quality-of-life enhancements and bug fixes.
@@ -43,7 +42,7 @@ Overall, the following work was carried out:
 
 To give an idea of what these blueprints look like, let's have a look at `Flag false-positive tripping over warninglists`.
 
-![Blueprint `Flag false-positive tripping over warninglists`](/img/blog/2.4.174/blueprint-falsepositive-warninglist.png)
+[Archived screenshot — Blueprint `Flag false-positive tripping over warninglists`](/img/blog/2.4.174/blueprint-falsepositive-warninglist.png)
 
 In few words, here what's going on:
 1. The system integrates warninglist hits in the data
@@ -62,23 +61,23 @@ Now let's have a quick look at the changes that have been integrated to speed up
 
 ##### Multiple values in filtering
 Added support of two new operators `Any value` and `Any values from`, allowing `OR` condition in logic blocks.
-![](/img/blog/2.4.174/wf-multiple-values.gif)
+[Archived screenshot — wf multiple values](/img/blog/2.4.174/wf-multiple-values.gif)
 
 ##### Quick insert on existing links
 UX improvement to help users to quickly insert blocks on existing connections.
-![](/img/blog/2.4.174/wf-quick-insert.gif)
+[Archived screenshot — wf quick insert](/img/blog/2.4.174/wf-quick-insert.gif)
 
 ##### Collapsible sidebar
 UX improvement to support smaller screens.
-![](/img/blog/2.4.174/wf-collapsible-sidebar.gif)
+[Archived screenshot — wf collapsible sidebar](/img/blog/2.4.174/wf-collapsible-sidebar.gif)
 
 ##### Hash-path picker
 UX improvement and helper tool to facilitate crafting complex hash path.
-![](/img/blog/2.4.174/wf-hashpath-picker.gif)
+[Archived screenshot — wf hashpath picker](/img/blog/2.4.174/wf-hashpath-picker.gif)
 
 ##### Frame nodes
 UI feature to enable framing node that achieve a specific actions. Especially useful when using blueprints.
-![](/img/blog/2.4.174/wf-frame-node.gif)
+[Archived screenshot — wf frame node](/img/blog/2.4.174/wf-frame-node.gif)
 
 
 ## MISP Objects and Relationships

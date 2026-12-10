@@ -3,7 +3,6 @@ title: How to push to a TAXII server from MISP
 date: 2023-04-29
 layout: post
 tags: ["STIX"]
-banner: /img/blog/taxii-1.png
 ---
 
 If you want to push data from your MISP instance to a TAXII server, there are a few steps you need to follow. Firstly, you'll need to ensure that your MISP instance is configured to export data in a format that the TAXII server can accept. This typically involves converting the data to STIX 2.x format by using the builtin [misp-stix converter](https://github.com/MISP/misp-stix). Next, you'll need to establish a connection between your MISP instance and the TAXII server by configuring the appropriate API and collection endpoints in the MISP sync action. Once this is done, you can initiate the data transfer from your MISP instance to the TAXII server by pushing the searched data to the designated API and collection.
@@ -57,7 +56,7 @@ MISP has an integration for TAXII servers, which includes:
 
 The list of TAXII servers is available via the `Sync Actions` tab -> `List Taxii Servers`
 
-![](/img/blog/taxii-1.png)
+[Archived screenshot — taxii 1](/img/blog/taxii-1.png)
 
 #
 

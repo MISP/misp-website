@@ -2,7 +2,6 @@
 title: MISP 2.4.142 released (with new correlation features, UI sync functionality improved and new dashboard widgets)
 date: 2021-04-27
 layout: post
-banner: /img/blog/new-ransomware-1.png
 ---
 
 # MISP 2.4.142 released
@@ -23,7 +22,7 @@ Once added, you can execute the cleaning of the existing correlations, to retroa
 
 You can also comment your reason for removing an entry. In the future we plan on publishing community maintained default exclusion lists.
 
-![Correlation exclusion in MISP](/img/blog/correlation-exclusion.png)
+[Archived screenshot — Correlation exclusion in MISP](/img/blog/correlation-exclusion.png)
 
 ### Top correlations
 
@@ -33,7 +32,7 @@ Just hit the delete button on a correlation and it will add a rule to your corre
 
 # Server sync rule management rework
 
-![MISP server sync rule management](/img/blog/pull-rules.png)
+[Archived screenshot — MISP server sync rule management](/img/blog/pull-rules.png)
 
 One of the more painful aspects of managing servers has been the historically bad UI used to manage filter rules. This has now been completely revamped, both with a new look but familiar look and feel as well as some clever new tools to make it more usable.
 

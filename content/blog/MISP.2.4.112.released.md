@@ -2,7 +2,6 @@
 title: MISP 2.4.112 released (aka summer fixes and improvement)
 date: 2019-08-01
 layout: post
-banner: /img/blog/vuln.png
 ---
 
 # MISP 2.4.112 released

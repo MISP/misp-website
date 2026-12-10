@@ -2,7 +2,6 @@
 title: MISP 2.4.152 released with timeline improvements, optional filtering on sync, LinOTP improvements and more.
 date: 2021-12-22
 layout: post
-banner: /img/blog/timeline-improvement.png
 ---
 
 # MISP 2.4.152 released

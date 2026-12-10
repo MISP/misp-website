@@ -1,6 +1,5 @@
 ---
 title: MISP 2.4.200 and 2.5.2 released - Post Hack.lu/CTI-Summit release with many new features
-banner: /img/blog/2.5.2/adhoc-trigger.png
 author:
  - MISP Project team
 date: 2024-11-19
@@ -14,15 +13,15 @@ The [Hack.lu/CTI-Summit](https://hack.lu/) once again allowed us to get in touch
 
 In MISP, we’ve always had the ability to create workflows based on application events, or "triggers" - like when an event is published, or when a tag is attached. Now, with the new Ad-Hoc Workflow feature, we're taking automation a step further. This feature allows you to build workflows that don’t depend on specific events occurring in MISP, opening up new ways to manage and interact with data.
 
-![Ad-Hoc Triggers](/img/blog/2.5.2/adhoc-trigger.png)
+[Archived screenshot — Ad-Hoc Triggers](/img/blog/2.5.2/adhoc-trigger.png)
 
 Ad-Hoc Workflows can be executed manually or scheduled, offering flexible options for routine or custom tasks. Additionally, the new `run_workflow` module enables workflows to launch other workflows, opening new chains of automation.
 
-![Worflow action module](/img/blog/2.5.2/run_wf_action_module.png)
+[Archived screenshot — Worflow action module](/img/blog/2.5.2/run_wf_action_module.png)
 
 With these standalone workflows at hand, the first things that came right into our mind was to allow users to apply a workflow directly to an event, similar to how you’d run an enrichment.
 
-![Run Workflow on an Event](/img/blog/2.5.2/run-wf-on-event.png)
+[Archived screenshot — Run Workflow on an Event](/img/blog/2.5.2/run-wf-on-event.png)
 
 These new capabilities unlock more automation possibilities, but with great power comes great danger to mess your data up! The increased flexibility means there’s potential to unintentionally alter data, so use this feature thoughtfully.
 
@@ -30,7 +29,7 @@ These new capabilities unlock more automation possibilities, but with great powe
 ### Any Galaxy Matrix on the Event view
 In the event view, you can now access all available galaxy matrices and select the specific one you'd like to view - a long-overdue feature that will finally give users a way to use their own matrices.
 
-![Galaxy Matrix](/img/blog/2.5.2/galaxy-matrix.png)
+[Archived screenshot — Galaxy Matrix](/img/blog/2.5.2/galaxy-matrix.png)
 
 ### MITRE ATT&CK
 Finally, the matrix for MITRE ATT&CK also includes an unfiltered tab `attack-enterprise` that shows all techniques on the same tab. This tab is the one that's opened by default whenever the matrix is displayed.
@@ -39,8 +38,8 @@ Finally, the matrix for MITRE ATT&CK also includes an unfiltered tab `attack-ent
 ### Private Custom Galaxies
 Now in MISP, you can create and edit Custom Galaxies. Galaxies can have ownership and distribution levels, allowing galaxies and their clusters to be hidden as needed. Note that, similar to default Clusters, default Galaxies aren't editable.
 
-![Custom Galaxy add](/img/blog/2.5.2/custom-galaxy-add.png)
-![Custom Galaxy view](/img/blog/2.5.2/custom-galaxy.png)
+[Archived screenshot — Custom Galaxy add](/img/blog/2.5.2/custom-galaxy-add.png)
+[Archived screenshot — Custom Galaxy view](/img/blog/2.5.2/custom-galaxy.png)
 
 it’s now possible to encounter tags from unknown clusters through synchronization. 
 
@@ -48,7 +47,7 @@ With this added flexibility there is a greater chance to encounter tags from unk
 
 With the ability to hide clusters (and galaxies), a misconfiguration could unintentionally lead to large amounts of data being hidden. To address this, we've introduced a diagnostic widget on the Galaxy index page. This widget serves as a warning system, briefly highlighting unknown default and custom clusters.
 
-![Custom Galaxy diagnostic widget](/img/blog/2.5.2/galaxy-custom-widget.png)
+[Archived screenshot — Custom Galaxy diagnostic widget](/img/blog/2.5.2/galaxy-custom-widget.png)
 
 
 ## Event Reports
@@ -56,17 +55,17 @@ There have been many changes for Event Reports. Let's have a quick look at what'
 
 ### Tags on Event Reports
 To improve classification and sorting, users can now attach (global and local) tags on Event Reports.
-![Tags on event reports](/img/blog/2.5.2/eventreport-tags.png)
+[Archived screenshot — Tags on event reports](/img/blog/2.5.2/eventreport-tags.png)
 
 ### Template Variables in Event Reports
-![Event report settings](/img/blog/2.5.2/eventreport-settings.png)
+[Archived screenshot — Event report settings](/img/blog/2.5.2/eventreport-settings.png)
 
 Template variables can now be defined in the user-settings for content that get reused in all event reports. These variables can be with the handlebars-style notation, `{{ var_name }}`. The replacement is done automatically when the report is visualized or exported. The UI has also been updated to support hints to specify these template variables.
-![Event report template variables](/img/blog/2.5.2/eventreport-variables.png)
+[Archived screenshot — Event report template variables](/img/blog/2.5.2/eventreport-variables.png)
 
 ### Export as PDF using Pandoc (through misp-module)
 We added a new "Download as PDF" option is in event reports, offering an alternative to the traditional "Save as PDF" print method. This functionality uses the `convert_markdown_to_pdf.py` module from the misp-module project. It converts markdown content (GFM format supporting HTML) to PDF using Pandoc, wkhtmltopdf and mermaid-cli. Note that these 3 dependencies have to be installed in order for the module to work as intended.
-![Export event report as PDF](/img/blog/2.5.2/eventreport-download.png)
+[Archived screenshot — Export event report as PDF](/img/blog/2.5.2/eventreport-download.png)
 
 ### Picture Pasting in Event Reports
 You can now paste pictures directly into the Event Report editor. This long-awaited feature allows you to save images either on the disk or as an attachment to the event, making the reporting process faster and smoother.
@@ -76,7 +75,7 @@ You can now paste pictures directly into the Event Report editor. This long-awai
 Make sure to enable the rendering using 'Menu, Markdown parsing rules' when trying to view the images.
 
 ### Manage Imported pictures
-![Manage Imported Pictures](/img/blog/2.5.2/manage-imported-pictures.png)
+[Archived screenshot — Manage Imported Pictures](/img/blog/2.5.2/manage-imported-pictures.png)
 Site admins have the ability to manage images pasted but not saved as attributes. They can assign aliases to these images, allowing for quick and easy inclusion in reports using the following syntax:
 ```md
 ![alt_text](/eventReports/viewPicture/picture_alias)
@@ -89,8 +88,8 @@ Hint text to add these images will currently appear when typing `![` in the even
 We've enhanced the extended event functionality to make it more intuitive and slightly more versatile. Previously, you could switch to "extended view" to see the combined content of the parent event and all its child events. Now, we've added the reverse option: a merged view where the parent's data is merged into the child event.
 
 Additionally, we've improved the UI to better indicate whether you're viewing an extended event (parent) or an extending event (child).
-![Extending Event child](/img/blog/2.5.2/extending-event-child.png)
-![Extending Event parent](/img/blog/2.5.2/extending-event-parent.png)
+[Archived screenshot — Extending Event child](/img/blog/2.5.2/extending-event-child.png)
+[Archived screenshot — Extending Event parent](/img/blog/2.5.2/extending-event-parent.png)
 
 
 ## First version of the RHEL installer added
@@ -98,7 +97,7 @@ With the release of MISP 2.5.x, we've culled the number of target operating syst
 
 The requirements so far are an up to date RHEL installation, with RHEL 9.4 as the minimum. The current installation still comes with some caveats, it's so far in experimental state until we get more feedback from the community, as well as one feature confirmed not working 100% correctly yet: Worker management using Supervisor works, but when SELinux is set to be enforced, MISP cannot determine the process owner of the worker process. This state is displayed via a new diagnostic state as seen below.
 
-![RHEL worker display](/img/rhel_worker.png)
+[Archived screenshot — RHEL worker display](/img/rhel_worker.png)
 
 An update script to bring MISP 2.4.x to 2.5.x on RHEL is still in the works and planned for a future update.
 

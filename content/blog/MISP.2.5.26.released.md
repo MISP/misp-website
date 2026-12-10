@@ -1,6 +1,5 @@
 ---
 title: MISP v2.5.26 - released with performance improvements and interoperability fixes 
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-11-20

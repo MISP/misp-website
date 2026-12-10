@@ -2,7 +2,6 @@
 title: MISP 2.4.125 released (aka self-registration feature and feed improvements release)
 date: 2020-05-06
 layout: post
-banner: /img/blog/timeline-sight.png
 ---
 
 # MISP 2.4.125 released

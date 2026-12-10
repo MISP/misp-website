@@ -3,7 +3,6 @@ title: MISP 2.4.175 released with various bugs fixed, improvements and security 
 date: 2023-08-24
 layout: post
 tags: ["MISP", "Threat Intelligence", "release"]
-banner: /img/blog/sigint.png
 ---
 
 MISP 2.4.175 released with various bugs fixed, improvements and security fixes. 

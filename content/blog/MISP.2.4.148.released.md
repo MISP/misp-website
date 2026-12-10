@@ -2,7 +2,6 @@
 title: MISP 2.4.148 released (summer time release)
 date: 2021-08-09
 layout: post
-banner: /img/blog/misp-openapi.png
 ---
 
 # MISP 2.4.148 released

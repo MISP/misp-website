@@ -236,11 +236,11 @@ Now Elastic will generate alerts if it detects any hash, url or domain matching 
 ### Testing
 
 1. Go to MISP, create a new Event an add a _ip-dst_ type attribute.
-    2. ![Add MISP Attribute](/img/blog/elastic-lab/misp_add_attribute.png "{class='img-responsive'}")
+    2. [Archived screenshot — Add MISP Attribute](/img/blog/elastic-lab/misp_add_attribute.png)
 
 2. Add the _workflow:state="complete"_ tag to the event to it is picked up by Elasticsearch.
 
-    ![MISP Add Tag](/img/blog/elastic-lab/misp_add_workflow_tag.png "{class='img-responsive'}")
+    [Archived screenshot — MISP Add Tag](/img/blog/elastic-lab/misp_add_workflow_tag.png)
 
 3. Publish the Event.
 

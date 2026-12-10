@@ -1,6 +1,5 @@
 ---
 title: "MISP v2.5.30 and v2.5.29 released: Beta UI/UX Mode, New Workflow modules and Performance Enhancements"
-banner: /img/blog/new-ui.png
 author:
  - MISP Project team
 date: 2025-12-13

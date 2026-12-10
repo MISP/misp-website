@@ -2,7 +2,6 @@
 title: MISP 2.4.122 released (aka the bug fix release)
 date: 2020-02-18
 layout: post
-banner: /img/blog/t-misp-overview.png
 ---
 
 # MISP 2.4.122 released

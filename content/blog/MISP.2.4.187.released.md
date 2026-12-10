@@ -3,7 +3,6 @@ title: MISP 2.4.187 released with security fixes, new features and bugs fixes.
 date: 2024-03-24
 layout: post
 tags: ["MISP", "Threat Intelligence", "release" ]
-banner: /img/blog/opinion-view.png
 ---
 
 We are pleased to announce the immediate release of MISP 2.4.187, including security fixes, new features and bugs fixes.

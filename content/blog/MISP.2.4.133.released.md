@@ -2,7 +2,6 @@
 title: MISP 2.4.133 released (major improvements such as the markdown report feature and many UI improvements)
 date: 2020-10-16
 layout: post
-banner: /img/blog/event-reports/report-modal.png
 ---
 
 # MISP 2.4.133 released with major improvements such as the markdown report feature and many UI improvements.
@@ -18,8 +17,8 @@ However, in the current threat intelligence scene, information is often explaine
 In MISP 2.4.133, the report feature has been introduced including a complete Markdown editor to edit one or more report(s) attach to an event. The report feature including
 a complete editor to allow an interactive method to add structured information from the MISP event including attributes, objects, galaxies or tags into the report.
 
-![Editor hints](/img/blog/event-reports/cm-hints.gif)
-![Editor hints tags](/img/blog/event-reports/cm-hints-tag.gif)
+[Archived screenshot — Editor hints](/img/blog/event-reports/cm-hints.gif)
+[Archived screenshot — Editor hints tags](/img/blog/event-reports/cm-hints-tag.gif)
 
 The report editor provides features such as:
 
@@ -30,7 +29,7 @@ The report editor provides features such as:
 - Fullscreen and resizable interface
 - Time since last edit & quick save
 
-![Event editor full](/img/blog/event-reports/editor-full.png)
+[Archived screenshot — Event editor full](/img/blog/event-reports/editor-full.png)
 
 Event reports have all the standard properties regarding information sharing available MISP such as distribution level, sharing communities. A report can be shared to specific groups while structured information can be shared to a wider audience as an example.
 

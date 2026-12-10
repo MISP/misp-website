@@ -1,6 +1,5 @@
 ---
 title: MISP v2.5.3 and v2.4.201 released with numerous enhancements, bug fixes, and security improvements to strengthen threat information sharing capabilities. 
-banner: /img/blog/galaxy-link.png
 author:
  - MISP Project team
 date: 2024-12-22

@@ -31,7 +31,7 @@ As the analyst you want to answer three questions.
 - Do the vulnerability management teams have to **act on the CVE**?
 - Is the article worth a **MISP event** rather than sharing a link?
 
-![The article on Data collection, with its indicators marked](/img/blog/zsazsalookup-1.png)
+[Archived screenshot — The article on Data collection, with its indicators marked](/img/blog/zsazsalookup-1.png)
 
 ## Looking up an indicator
 
@@ -73,7 +73,7 @@ One of the new features makes this step, **converting an article into a MISP eve
 
 On the article's page, **Extract to MISP event** starts a background job. You do not have to open the article first. You can also tick the checkbox on the Data collection list and choose **Create a MISP event** under **Create product**. If the article was extracted before, you get its review instead.
 
-![Convert an article into a MISP event](/img/blog/zsazsaextract-0.png)
+[Archived screenshot — Convert an article into a MISP event](/img/blog/zsazsaextract-0.png)
 
 zsazsa first finds the indicators with the same patterns the lookup uses, and then asks the AI model what the article says about them and about the activity, along the four vertices of the **Diamond Model**:
 
@@ -92,7 +92,7 @@ The Siemens post has one activity. Romulus is the adversary. The capability is t
 
 The extraction only records what the article says. Whether that matters to your stakeholders is still for you to judge.
 
-![The extraction job running](/img/blog/zsazsaextract-1.png)
+[Archived screenshot — The extraction job running](/img/blog/zsazsaextract-1.png)
 
 ### Review what the model proposed
 
@@ -102,11 +102,11 @@ Now it is up to you. Untick what you disagree with, put back what was left out w
 
 The relationships the article states, such as a loader that drops a RAT, are listed as well. A relationship between two objects, or from an object to an attribute, becomes a MISP object reference. The others are written in the Diamond Model report.
 
-![The review page, article on the left and the diamond on the right](/img/blog/zsazsaextract-2a.png)
+[Archived screenshot — The review page, article on the left and the diamond on the right](/img/blog/zsazsaextract-2a.png)
 
-![/img/blog/zsazsaextract-2b.png](/img/blog/zsazsaextract-2b.png)
+[Archived screenshot — indicators selected for extraction](/img/blog/zsazsaextract-2b.png)
 
-![/img/blog/zsazsaextract-2c.png](/img/blog/zsazsaextract-2c.png)
+[Archived screenshot — extracted event details](/img/blog/zsazsaextract-2c.png)
 
 ### Edit the event as you would in MISP
 
@@ -120,9 +120,9 @@ The event extends the article's event and keeps the article's date, its TLP and 
 
 **Extract again**, for example after you changed the prompt, only replaces what the model made and nobody changed since. Your edits and what you added stay.
 
-![The event editor](/img/blog/zsazsaextract-3a.png)
+[Archived screenshot — The event editor](/img/blog/zsazsaextract-3a.png)
 
-![/img/blog/zsazsaextract-3b.png](/img/blog/zsazsaextract-3b.png)
+[Archived screenshot — imported attributes](/img/blog/zsazsaextract-3b.png)
 
 ### Push it to where it is needed
 

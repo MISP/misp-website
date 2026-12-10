@@ -1,6 +1,5 @@
 ---
 title: MISP 2.5.21 released with a new recorrelate feature, various fixes and updates. 
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-09-11

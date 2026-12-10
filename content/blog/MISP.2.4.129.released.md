@@ -2,7 +2,6 @@
 title: MISP 2.4.129 released (merge event improved, event block rule system, security fixes and many bugs fixed)
 date: 2020-07-28
 layout: post
-banner: /img/blog/d4_sshd_widget.png
 ---
 
 # MISP 2.4.129 released

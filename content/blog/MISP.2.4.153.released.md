@@ -2,7 +2,6 @@
 title: MISP 2.4.153 released with improvements and bugs fixes
 date: 2022-02-04
 layout: post
-banner: /img/blog/timeline-improvement.png
 ---
 
 # MISP 2.4.153 released

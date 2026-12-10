@@ -2,7 +2,6 @@
 title: MISP 2.4.135 released (galaxy 2.0)
 date: 2020-12-16
 layout: post
-banner: /img/blog/galaxy2.0/4.jpeg
 ---
 
 # MISP 2.4.135 released
@@ -10,10 +9,10 @@ banner: /img/blog/galaxy2.0/4.jpeg
 Don’t let the minor version number change fool you, this release is a game changer for MISP and information sharing in general. Galaxy 2.0 brings about the ability to customise Galaxy clusters (threat-actors, @MITREattack or any knowledge base element) as well as to extend and share it within your community. This release also includes many new improvements such as a new authkey system to better handle your API keys in MISP.
 
 
-![](/img/blog/galaxy2.0/1.jpeg)
-![](/img/blog/galaxy2.0/2.jpeg)
-![](/img/blog/galaxy2.0/3.jpeg)
-![](/img/blog/galaxy2.0/4.jpeg)
+[Archived screenshot](/img/blog/galaxy2.0/1.jpeg)
+[Archived screenshot](/img/blog/galaxy2.0/2.jpeg)
+[Archived screenshot](/img/blog/galaxy2.0/3.jpeg)
+[Archived screenshot](/img/blog/galaxy2.0/4.jpeg)
 
 The galaxy 2.0 feature is large and provide many new features. For a complete overview, the [following slide deck](/misp-training/a.10-galaxy-2.0.pdf) provides a good introduction to galaxy 2.0.
 

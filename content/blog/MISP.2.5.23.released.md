@@ -1,6 +1,5 @@
 ---
 title: MISP 2.5.23 Released with Enhanced Benchmarking, Many Bug Fixes, and Documentation Updates 
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-10-15

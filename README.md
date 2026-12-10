@@ -83,8 +83,24 @@ ratio and receive space above and below. A Markdown image title becomes a visibl
 caption on blog posts:
 
 ```markdown
-![The enrichment settings panel](/img/blog/mod2.png "Configure enrichment modules in MISP.")
+![Event attributes in MISP 3.0](/img/misp-3.0/misp3-event-attributes.png "Review a sample event’s indicators.")
 ```
+
+## MISP interface screenshots
+
+Use captures from the [MISP 3.0 branch](https://github.com/MISP/MISP/tree/3.0)
+for embedded MISP screenshots, including post banners. Older screenshots in
+dated articles can be referenced as archive links.
+
+The `misp3-event-*.png` screenshots in `static/img/misp-3.0/` come from the
+[MISP User Guide quick start](https://github.com/MISP/misp-book/tree/d183a3415db340fe8978683f1969eb504c608fd7/quick-start)
+and `misp3-taxonomies.png` comes from its
+[taxonomy chapter](https://github.com/MISP/misp-book/tree/d183a3415db340fe8978683f1969eb504c608fd7/taxonomy).
+The guide is available under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+The galaxy catalogue, event correlation graph and two CIRCL OSINT feed captures
+were taken from [MISP commit `b130b0f`](https://github.com/MISP/MISP/commit/b130b0f70b5c48fe194bcdb4f2b10fb25ea0ac78)
+on the 3.0 branch.
 
 ## Embedding videos
 

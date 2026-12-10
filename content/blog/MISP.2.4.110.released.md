@@ -2,7 +2,6 @@
 title: MISP 2.4.110 released (aka local-tags and new MISP modules supporting MISP standard format)
 date: 2019-07-08
 layout: post
-banner: /img/blog/modules-expand.gif
 ---
 
 # MISP 2.4.110 released
@@ -15,12 +14,12 @@ A new version of MISP ([2.4.110](https://github.com/MISP/MISP/tree/v2.4.110)) ha
 
 [misp-modules](https://github.com/MISP/misp-modules) now support MISP objects and relationships. The revamped system is still compatible with the old modules, whilst the new modules bolster up the complete MISP standard format. New modules such as [url-haus](https://github.com/MISP/misp-modules/blob/52dadd2df32b19241fdd978e50b717f1967e264b/misp_modules/modules/expansion/urlhaus.py), [joe sandbox query](https://github.com/MISP/misp-modules/blob/be61613da4f5dc8f082a7c1a9e1ec07fdb872560/misp_modules/modules/expansion/joesandbox_query.py) and many others support the new MISP standard format. This new feature allows module developers to create more advanced modules, generating MISP objects and associated relationships from any type of expansion, import or export modules in one click.
 
-![](/img/blog/misp-modules-new.png)
-![](/img/blog/misp-modules-2.png)
+[Archived screenshot — misp modules new](/img/blog/misp-modules-new.png)
+[Archived screenshot — misp modules 2](/img/blog/misp-modules-2.png)
 
 ## Local tags introduced
 
-![](/img/blog/local-tags.png)
+[Archived screenshot — local tags](/img/blog/local-tags.png)
 
 The long awaited feature "local tags" is now finally available. You can create tags locally if you are a member of the given MISP instance's host organisation, enabling "in-place" tagging for synchronisation and export filtering. MISP events are not modified while using the local tags and are in turn always stripped before being synchronised with other MISP instances and sharing communities. Local tags allow users to avoid violating the ownership model of MISP, but still be able to tag any event or attribute for further dissemination and data contextualisation. Local tagging works for tags, tag collections, galaxies and matrix-like galaxies such as ATT&CK.
 

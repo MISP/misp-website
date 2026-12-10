@@ -3,7 +3,6 @@ title: MISP 2.4.194 released with new functionalities and various bugs fixed
 date: 2024-06-21
 layout: post
 tags: ["MISP", "Threat Intelligence", "release" ]
-banner: /img/blog/object-collapse.png
 ---
 
 MISP 2.4.194 released with new functionalities and various bugs fixed.

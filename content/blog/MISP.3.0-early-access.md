@@ -1,6 +1,5 @@
 ---
 title: "MISP v3.0 Early Access: a first look at what's new"
-banner: /img/blog/misp-3.0/event-overview.png
 author:
  - MISP Project team
 date: 2026-10-16
@@ -40,7 +39,7 @@ On top of that, each user can pick the look they prefer from a set of Bootstrap 
 Flatly, Cosmo, Slate, Neon, Hex and Fathom. Tags and galaxy clusters are now drawn as chips coloured
 by their taxonomy, so a busy event reads at a glance.
 
-![The same event under several themes](/img/blog/misp-3.0/themes.png)
+[Archived screenshot — The same event under several themes](/img/blog/misp-3.0/themes.png)
 
 ## The new event page
 
@@ -54,9 +53,9 @@ Everything else is one tab away: objects, attributes, reports, correlations, his
 A **Timeline** tab lays out the event's first-seen and last-seen data, and **object views** draw
 what an object describes, for instance a geolocation or a GPX track on a map.
 
-![The Timeline tab of an event](/img/blog/misp-3.0/event-timeline.png)
+[Archived screenshot — The Timeline tab of an event](/img/blog/misp-3.0/event-timeline.png)
 
-![Object views drawing an event's objects](/img/blog/misp-3.0/object-views.png)
+[Archived screenshot — Object views drawing an event's objects](/img/blog/misp-3.0/object-views.png)
 
 ## Value Intelligence
 
@@ -72,7 +71,7 @@ information is likely to stay relevant.
 
 The same summary is one hover away on any attribute value, through **hover cards**.
 
-![A value hover card](/img/blog/misp-3.0/value-hover-card.png)
+[Archived screenshot — A value hover card](/img/blog/misp-3.0/value-hover-card.png)
 
 The values index also handles a whole report: paste an advisory, let MISP extract the values, and
 review them as a worklist, each with its assessment.
@@ -90,7 +89,7 @@ MISP ships profiles for common roles: **SOC triage**, **incident response and in
 **fraud and abuse**, **risk and reporting** and **disinformation**, next to the default one. Use one
 as it is, or fork it and tune it.
 
-![The analyst profiles MISP ships](/img/blog/misp-3.0/analyst-profiles.png)
+[Archived screenshot — The analyst profiles MISP ships](/img/blog/misp-3.0/analyst-profiles.png)
 
 The editor scores a value of your choice while you work, so you see straight away what a change
 does.
@@ -108,7 +107,7 @@ enrich nodes with misp-modules, and keep what you found.
 The explorer isn't limited to events: open it from a galaxy cluster, and the threat actor comes
 ringed by its related clusters, ready to pivot further.
 
-![The Pivot Explorer on a galaxy cluster](/img/blog/misp-3.0/object-or-cluster-pivot.png)
+[Archived screenshot — The Pivot Explorer on a galaxy cluster](/img/blog/misp-3.0/object-or-cluster-pivot.png)
 
 ## Analyst Graphs
 
@@ -126,7 +125,7 @@ pickers for tags and galaxies that you can browse by taxonomy, and removable fil
 You can also **grade organisations**. The grade you give an organisation weights its reports in your
 assessments, and it shows wherever its events and values appear.
 
-![The new events index](/img/blog/misp-3.0/events-index.png)
+[Archived screenshot — The new events index](/img/blog/misp-3.0/events-index.png)
 
 ## Under the hood
 

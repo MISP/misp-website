@@ -2,7 +2,6 @@
 title: Benefits of running your own MISP instance
 date: 2019-09-25
 layout: post
-banner: /img/blog/community-view.png
 ---
 
 # Benefits of running your own MISP instance

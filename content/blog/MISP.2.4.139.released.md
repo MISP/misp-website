@@ -2,7 +2,6 @@
 title: MISP 2.4.139 released (Quality of life and bugfix release)
 date: 2021-02-16
 layout: post
-banner: /img/blog/dashb.png
 ---
 
 # MISP 2.4.139 released
@@ -23,7 +22,7 @@ Want to restrict what parts of an event your module should receive from MISP? Wo
 
 # EventStream widget
 
-![](/img/blog/dashb.png)
+[Archived screenshot — dashb](/img/blog/dashb.png)
 
 The built in Dashboard system in MISP has been underutilised since its inception, partially due to its initial focus on a non CTI use-case. We have been working on remedying this over the past few months, including the addition of new widgets to monitor your instance's health as an administrator, to gain high level insights into your sharing community's sharing practices, etc.
 

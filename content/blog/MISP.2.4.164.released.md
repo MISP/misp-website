@@ -2,7 +2,6 @@
 title: MISP 2.4.164 released with new tag relationship feature, improvements and a security fix 
 date: 2022-10-10
 layout: post
-banner: /img/blog/periodic-summary/periodic-summary-2.png 
 ---
 
 We are pleased to announce the immediate availability of [MISP v2.4.164](https://github.com/MISP/MISP/releases/tag/v2.4.164) with a new tag relationship features, many improvements and a security fix.

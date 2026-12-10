@@ -2,7 +2,6 @@
 title: MISP 2.4.130 released (Various fixes, performance improvements and new features)
 date: 2020-08-21
 layout: post
-banner: /img/blog/d4_sshd_widget.png
 ---
 
 # MISP 2.4.130 released

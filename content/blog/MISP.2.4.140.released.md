@@ -2,7 +2,6 @@
 title: MISP 2.4.140 released (OpenID support, cross object references in extended events and many improvements)
 date: 2021-03-10
 layout: post
-banner: /img/blog/ss7-example.png
 ---
 
 # MISP 2.4.140 released

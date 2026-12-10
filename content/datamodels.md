@@ -834,6 +834,10 @@ The taxonomies can be [browsed via the web site](/taxonomies.html) or downloaded
 
 {{< taxonomy-catalog >}}
 
+The MISP 3.0 taxonomy index shows which classifications are enabled locally and which are required or highlighted. See the [taxonomy chapter in the MISP User Guide](https://www.circl.lu/doc/misp/taxonomy/) for configuration steps.
+
+![MISP 3.0 taxonomy index with columns for installed versions, enabled taxonomies, and tag settings](/img/misp-3.0/misp3-taxonomies.png)
+
 ## MISP Galaxy
 
 MISP galaxy is a simple method to express a large object called cluster that can be attached to MISP events or attributes. A cluster can be composed of one or more elements. Elements are expressed as key-values. There are default vocabularies available in MISP galaxy but those can be overwritten, replaced or updated as you wish. Existing clusters and vocabularies can be used as-is or as a template. MISP distribution can be applied to each cluster to permit a limited or broader distribution scheme. Many MISP galaxy clusters are already available like Exploit-Kit, Microsoft Activity Group actor, Preventive Measure, 

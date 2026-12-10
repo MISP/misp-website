@@ -11,6 +11,10 @@ The MISP documentation is maintained in the [misp-book project](https://github.c
 
 The MISP documentation is available in [HTML format](https://www.circl.lu/doc/misp/), [PDF](https://www.circl.lu/doc/misp/book.pdf), [Kindle Mobi format](https://www.circl.lu/doc/misp/book.mobi) and [EPUB](https://www.circl.lu/doc/misp/book.epub).
 
+The [MISP 3.0 quick start](https://www.circl.lu/doc/misp/quick-start/) walks through creating an event, importing indicators, and adding tags. It uses the two example events shown below.
+
+![MISP 3.0 Events list with the suspicious email investigation and related domain observation from the quick start](/img/misp-3.0/misp3-event-list.png)
+
 MISP Install guides (stock install instructions for getting a base MISP system running) are available at [https://misp.github.io/MISP/](https://misp.github.io/MISP/).
 
 ### MISP galaxy, objects and taxonomies documentation

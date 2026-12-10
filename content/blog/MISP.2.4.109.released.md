@@ -2,7 +2,6 @@
 title: MISP 2.4.109 released (aka cool-attributes-to-object)
 date: 2019-06-14
 layout: post
-banner: /img/blog/attribute-to-object.gif
 ---
 
 # MISP 2.4.109 released
@@ -13,14 +12,14 @@ A new version of MISP ([2.4.109](https://github.com/MISP/MISP/tree/v2.4.109)) ha
 
 ## Encapsulate existing attributes into an object
 
-![](/img/blog/attribute-to-object.gif)
+[Archived screenshot — attribute to object](/img/blog/attribute-to-object.gif)
 
 When an analyst inserts information into MISP, it's very common to start with a set of unstructured indicators/attributes. At a later stage, common structures emerge and combining attributes into objects start making more and more sense. However, the effort spent on the process of attribute creation would have to be repeated in prior versions via the object creation interface, something that resulted in analysts deciding to save time and effort and move on, leaving the unstructured data as is. To reduce the workload needed to bring structure to our prior work, we have now introduced a new feature, allowing users to easily select a set of attributes and automatically propose suitable object templates depending on the combination of types of the selected attributes. These in turn, can be gathered and processed into the desired object.
 
 ## Improved ATT&CK and ATT&CK-like matrix support
 
-![](/img/blog/attack-new.png)
-![](/img/blog/fraud-tactics.png)
+[Archived screenshot — attack new](/img/blog/attack-new.png)
+[Archived screenshot — fraud tactics](/img/blog/fraud-tactics.png)
 
 We received exhaustive feedback during the FIRST.org CTI conference in London and the [ATT&CK EU community](https://www.attack-community.org/) workshop at Eurocontrol concerning the ATT&CK integration in MISP. The matrix visualisation has been improved by sorting and reorganising the individual techniques based on their aggregate scores. These statistics can now easily be queried based on time-ranges, organisations, tags, along with all other restSearch enabled filters to generate ATT&CK like matrix views.
 

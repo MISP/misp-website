@@ -3,7 +3,6 @@ title: MISP 2.4.195 - hot summer olympic release
 date: 2024-08-09
 layout: post
 tags: ["MISP", "Threat Intelligence", "release" ]
-banner: /img/blog/object-collapse.png
 ---
 
 ## MISP 2.4.195 - hot summer olympic release
@@ -18,7 +17,7 @@ With the Olympics being in full swing, we too wanted to break our previous perfo
 
 A site administrator can add a new de-correlation rule for example telling MISP to disqualify the creation of any correlations between individual events coming from the same organisation, such as a feed vendor or an internal organisation. Simply add a new rule, select the selector type (org_id, orgc_id, event_id, event_info) and add a list of values that shouldn't correlate.
 
-![image](https://github.com/user-attachments/assets/4920cd7c-5869-4bec-b937-e7cc6c2f62d9)
+[Archived screenshot](https://github.com/user-attachments/assets/4920cd7c-5869-4bec-b937-e7cc6c2f62d9)
 
 For example, if you wanted to stop the creation of correlation between any event coming from the ACME organisation, simply look up their local user ID and pass it in a JSON list to the correlation rule, such as the example below:
 

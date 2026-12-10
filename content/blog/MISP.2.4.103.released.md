@@ -2,7 +2,6 @@
 title: MISP 2.4.103 released (aka UI improvements)
 date: 2019-03-04
 layout: post
-banner: /img/blog/filtering.png
 ---
 
 A new version of MISP ([2.4.103](https://github.com/MISP/MISP/tree/v2.4.103)) has been released with significant UI improvements (including a new flexible attribute filtering tool at the event level), many bug fixes and a fix to a security vulnerability (CVE-2019-9482) which was affecting sighting visibility.
@@ -13,9 +12,9 @@ A new version of MISP ([2.4.103](https://github.com/MISP/MISP/tree/v2.4.103)) ha
 
 A new attribute filtering tool has been added to the event view to replace the previous filtering. Complex filtering rules can be set to easily filter, navigate and paginate over large events with many attributes and objects.
 
-![MISP screenshot - new attribute filtering tool at event level](/img/blog/filtering.png "{class='img-responsive'}")
+[Archived screenshot — MISP screenshot - new attribute filtering tool at event level](/img/blog/filtering.png)
 
-![MISP screenshot - new attribute filtering tool at event level](/img/blog/filtering2.png "{class='img-responsive'}")
+[Archived screenshot — MISP screenshot - new attribute filtering tool at event level](/img/blog/filtering2.png)
 
 ## Improved hover behavior for expansion services.
 

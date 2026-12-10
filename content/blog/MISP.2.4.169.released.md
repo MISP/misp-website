@@ -2,7 +2,6 @@
 title: MISP 2.4.169 released with various improvements and bug fixes. 
 date: 2023-03-14
 layout: post
-banner: /img/blog/graph-syria.png 
 ---
 
 We are pleased to announce the immediate availability of [MISP v2.4.169](https://github.com/MISP/MISP/releases/tag/v2.4.169) with various improvements and bug fixes.  

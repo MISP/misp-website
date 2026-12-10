@@ -19,7 +19,9 @@
         <div class="home-hero__visual">
           <div class="home-hero__window">
             <div class="home-hero__window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-            <img class="img-responsive" src="{{ .image | relURL }}" alt="{{ .image_alt | default .title }}">
+            <a href="{{ .image | relURL }}" aria-label="View full size: {{ .image_alt | default .title }}">
+              <img class="img-responsive" src="{{ .image | relURL }}" alt="{{ .image_alt | default .title }}">
+            </a>
           </div>
           {{ with .image_caption }}<p class="home-hero__caption">{{ . }}</p>{{ end }}
         </div>

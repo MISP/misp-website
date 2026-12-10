@@ -2,7 +2,6 @@
 title: MISP 2.4.155 - quick bugfix release 
 date: 2022-03-03
 layout: post
-banner: /img/sharing-group-blueprints.png
 ---
 
 This release is a rapid follow up to v2.4.154, addressing several rather annoying issues

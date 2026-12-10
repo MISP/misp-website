@@ -2,7 +2,6 @@
 title: MISP 2.4.128 released (STIX import/export refactored release edition)
 date: 2020-06-24
 layout: post
-banner: /img/blog/d4_sshd_widget.png
 ---
 
 # MISP 2.4.128 released

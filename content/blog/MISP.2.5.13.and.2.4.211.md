@@ -1,6 +1,5 @@
 ---
 title: MISP 2.4.211 & 2.5.13 Released - A Double Dose of Security, Search, and Stability 
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-06-06

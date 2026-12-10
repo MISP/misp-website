@@ -2,7 +2,6 @@
 title: MISP 2.4.108 released (aka copy-paste-and-sync feature)
 date: 2019-06-05
 layout: post
-banner: /img/blog/anothergraph.png
 ---
 
 A new version of MISP ([2.4.108](https://github.com/MISP/MISP/tree/v2.4.108)) has been released with a host of new features, improvements and bugs fixed. We strongly advise all users to update their MISP installations to this latest version.

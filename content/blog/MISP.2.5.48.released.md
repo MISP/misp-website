@@ -12,7 +12,7 @@ layout: post
 it brings a new XLSX export, tag removal from misp-module results, and a set of sync,
 ACL and correlation bug fixes.
 
-<img width="1859" height="999" alt="image" src="https://github.com/user-attachments/assets/56b37970-f8c7-420c-b657-b6d6ef7e3a7c" />
+[Archived screenshot](https://github.com/user-attachments/assets/56b37970-f8c7-420c-b657-b6d6ef7e3a7c)
 
 ## Security
 

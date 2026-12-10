@@ -1,6 +1,5 @@
 ---
 title: MISP v2.5.18 released with new on-demand correlation engine, a new improved task scheduling system and many more updates 
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-08-20
@@ -134,14 +133,14 @@ In short, it reduces overhead and keeps routine operations — like feed updates
 ## UI Previews
 
 **Add Scheduled Task form:**
-<img width="622" height="788" alt="upload_373d68fd73c2b9ff371394bd5596d140" src="https://github.com/user-attachments/assets/8f8907ba-6dbf-493e-98fe-b4a1108a5581" />
+[Archived screenshot](https://github.com/user-attachments/assets/8f8907ba-6dbf-493e-98fe-b4a1108a5581)
 
 **Scheduled Tasks index:**
-<img width="2338" height="879" alt="upload_e710c4a69c121906661fca7854a6ed91" src="https://github.com/user-attachments/assets/1a4330ff-1976-48ce-9f7b-c4f7bf79b410" />
+[Archived screenshot](https://github.com/user-attachments/assets/1a4330ff-1976-48ce-9f7b-c4f7bf79b410)
 
 
 **Scheduled Task logs**:
-<img width="3096" height="1071" alt="upload_fd9e9f35c1e4f46ed588353d5b710663" src="https://github.com/user-attachments/assets/825b72d6-8844-40fe-89ff-096e93e7b5a3" />
+[Archived screenshot](https://github.com/user-attachments/assets/825b72d6-8844-40fe-89ff-096e93e7b5a3)
 
 ## 🔖 Contributors
 

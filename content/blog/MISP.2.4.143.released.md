@@ -2,7 +2,6 @@
 title: MISP 2.4.143 released (10 year anniversary edition)
 date: 2021-05-15
 layout: post
-banner: /img/blog/misp-sea.png
 ---
 
 # MISP 2.4.143 released

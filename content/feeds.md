@@ -21,7 +21,7 @@ See the [feed management guide](https://www.circl.lu/doc/misp/managing-feeds/) f
 
 ## Feed overlap analysis matrix
 
-![feed overlap analysis matrix](/img/blog/feed-overlap-analys-matrix.png)
+[Archived screenshot — feed overlap analysis matrix](/img/blog/feed-overlap-analys-matrix.png)
 
 ## How to have my feed published in the default MISP OSINT feed
 
