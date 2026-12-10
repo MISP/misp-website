@@ -3,7 +3,6 @@ title: MISP 2.4.189 released with bug fixes, performance improvements and a new 
 date: 2024-04-12
 layout: post
 tags: ["MISP", "Threat Intelligence", "release" ]
-banner: /img/blog/opinion-view.png
 ---
 
 We are pleased to announce the immediate release of MISP 2.4.189, released with bug fixes, performance improvements and a new blocklist feature.

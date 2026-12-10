@@ -2,7 +2,6 @@
 title: MISP 2.4.120 released (aka the timeline release)
 date: 2020-01-21
 layout: post
-banner: /img/blog/t-misp-overview.png
 ---
 
 # MISP 2.4.120 released
@@ -24,7 +23,7 @@ progress of the update can be verified via the interface of your MISP instance u
 - Zoom in and out in the timeline (alt + mouse wheel);
 - Edit and change the first_seen and last_seen by moving the attributes/objects directly on the timeline.
 
-![The representation of spear phishing using the timeline function in MISP](/img/blog/t-misp-overview.png)
+[Archived screenshot — The representation of spear phishing using the timeline function in MISP](/img/blog/t-misp-overview.png)
 
 As an example above, a spear phishing attack and their respective occurrences are displayed on the timeline. This new feature allows users to describe complex time-based information whilst using existing features such as object relationships.
 

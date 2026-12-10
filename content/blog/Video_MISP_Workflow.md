@@ -2,7 +2,6 @@
 title: Training Video - MISP Workflow
 date: 2022-12-15
 layout: post
-banner: /img/blog/workflow.png
 ---
 
 # MISP Training Video December Edition - Workflow 

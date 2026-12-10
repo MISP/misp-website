@@ -1,7 +1,6 @@
 ---
 title: MISP 2.4.118 released (aka the exclusivity tag release and SightingDB support)
 layout: post
-banner: /img/blog/exclusive/exclusive-example-1.png
 date: 2019-11-10
 ---
 
@@ -11,9 +10,9 @@ A new version of MISP ([2.4.118](https://github.com/MISP/MISP/tree/v2.4.118)) ha
 
 # Exclusive taxonomies
 
-![](/img/blog/exclusive/exclusive-example-1.png)
-![](/img/blog/exclusive/exclusive-example-2.png)
-![](/img/blog/exclusive/exclusive-example-3.png)
+[Archived screenshot — exclusive example 1](/img/blog/exclusive/exclusive-example-1.png)
+[Archived screenshot — exclusive example 2](/img/blog/exclusive/exclusive-example-2.png)
+[Archived screenshot — exclusive example 3](/img/blog/exclusive/exclusive-example-3.png)
 ![](/img/blog/exclusive/exclusive-example-4.png)
 
 Some time ago, we've introduced the "exclusive" field in the MISP taxonomy format, in order to define rules of exclusivity within a given taxonomy predicate. As of this release, the MISP user-interface shows and enforces inconsistencies of exclusivity between tags assigned at the event and the attribute levels.

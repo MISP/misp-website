@@ -3,7 +3,6 @@ title: MISP 2.4.190 (and 2.4.191) released with new feed improvement, workflows 
 date: 2024-04-22
 layout: post
 tags: ["MISP", "Threat Intelligence", "release" ]
-banner: /img/blog/opinion-view.png
 ---
 
 We are excited to announce the release of MISP v2.4.190. This latest version introduces a slew of new features, improvements, and fixes designed to streamline operations and enhance security measures for our users. 

@@ -2,7 +2,6 @@
 title: MISP 2.4.121 released (aka the security release)
 date: 2020-02-12
 layout: post
-banner: /img/blog/t-misp-overview.png
 ---
 
 # MISP 2.4.121 released

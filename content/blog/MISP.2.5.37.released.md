@@ -5,7 +5,6 @@ author:
 date: 2026-04-29
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/template-ui.png
 ---
 
 We are happy to announce the release of **MISP v2.5.37**, headlined by the brand-new **Event Templating system** — a complete redesign that replaces the legacy templating engine. This release also introduces a dedicated `suricata` attribute type, continues the Overmind UI migration, switches the STIX 2 stack to the upstream library bundled with `misp-stix`, ships several security fixes, and brings new performance tooling for large instances.
@@ -14,11 +13,11 @@ We are happy to announce the release of **MISP v2.5.37**, headlined by the brand
 
 A ground-up rewrite of MISP's templating engine. Event templates are now first-class objects with their own schema, validation pipeline, instantiation flow, library catalogue, and dedicated UI on both the default and Overmind themes.
 
-<img width="1892" height="762" alt="list of templates" src="https://github.com/user-attachments/assets/2ea5348b-f6dc-43b4-92a7-e06c195e4877" />
+[Archived screenshot — list of templates](https://github.com/user-attachments/assets/2ea5348b-f6dc-43b4-92a7-e06c195e4877)
 
-<img width="1914" height="952" alt="template editor" src="https://github.com/user-attachments/assets/e898abc8-b8dd-45d7-9caa-d27fe61f699f" />
+[Archived screenshot — template editor](https://github.com/user-attachments/assets/e898abc8-b8dd-45d7-9caa-d27fe61f699f)
 
-<img width="1914" height="952" alt="create event from template" src="https://github.com/user-attachments/assets/ada5f7d0-5ffe-4e96-9a92-2210cf532691" />
+[Archived screenshot — create event from template](https://github.com/user-attachments/assets/ada5f7d0-5ffe-4e96-9a92-2210cf532691)
 
 
 Highlights:

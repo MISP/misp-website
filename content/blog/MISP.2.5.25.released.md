@@ -1,6 +1,5 @@
 ---
 title: MISP v2.5.25 - Performance Update 
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-11-16

@@ -2,7 +2,6 @@
 title: MISP 2.4.113 released (aka the bugs fixing marathon)
 date: 2019-08-19
 layout: post
-banner: /img/blog/matrix.jpg
 ---
 
 # MISP 2.4.113 released

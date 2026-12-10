@@ -2,7 +2,6 @@
 title: MISP 2.4.144 released (Document all the things!)
 date: 2021-06-07
 layout: post
-banner: /img/blog/misp-openapi.png
 ---
 
 # MISP 2.4.144 released
@@ -22,13 +21,13 @@ Thanks to the thorough investigations of @mokaddem, we now have the entire synch
 
 # CyCAT integration v1
 
-![MISP and CyCAT integration](/img/blog/cycat-misp.png)
+[Archived screenshot — MISP and CyCAT integration](/img/blog/cycat-misp.png)
 
 CyCAT is a new initiative built by a group of individuals with the aim of cataloguing all the techniques and libraries around cyber-security, mostly with the selfish desire to make their own confusing lives easier (along with all those that are in a similar situation). As of this release, you'll be able to enable a first version of the CyCAT integration in MISP directly, allowing you to directly see relations to your galaxy clusters via CyCAT's own relationship system, giving you an extra layer of background information with the clusters already in use.
 
 If you are interested in CyCAT and what it can do for you, head over to the [CyCAT website](https://cycat.org/).
 
-To enable the CyCAT integration, got to the Plugin settings ![](/img/blog/cycat-enabled.png) and enable the feature.
+To enable the CyCAT integration, got to the Plugin settings [Archived screenshot — cycat enabled](/img/blog/cycat-enabled.png) and enable the feature.
 
 # Improvements
 

@@ -2,7 +2,6 @@
 title: MISP 2.4.117 released (aka the the pre-conference season release)
 date: 2019-10-11
 layout: post
-banner: /img/blog/decay.png
 ---
 
 # MISP 2.4.117 released

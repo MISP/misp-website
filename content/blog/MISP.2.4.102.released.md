@@ -2,7 +2,6 @@
 title: MISP 2.4.102 released (aka bug fixes and FOSDEM release)
 date: 2019-02-02
 layout: post
-banner: /img/blog/anon-graph.png
 ---
 
 A new version of MISP ([2.4.102](https://github.com/MISP/MISP/tree/v2.4.102)) has been released with several fixes, various UI improvements, new types and a praise to the open source community.
@@ -13,9 +12,9 @@ A new version of MISP ([2.4.102](https://github.com/MISP/MISP/tree/v2.4.102)) ha
 
 Sharing and exchanging information encompasses a lot of different models, communities or practices, with the MISP project being involved in various discussions and projects centered around building sharing and information exchange communities. A complex topic comes up regularly, namely the anonymisation of the information exchanged. Sharing anonymised information often aims to simply share the existence of knowledge about information. We introduced a new attribute type in MISP called "anonymised", which can be combined with a newly introduced object called [anonymisation](/objects.html#_anonymisation).
 
-![](/img/blog/anon-graph.png "{class='img-responsive'}")
-![](/img/blog/anon2.png "{class='img-responsive'}")
-![](/img/blog/anonymisation.png "{class='img-responsive'}")
+[Archived screenshot — anon graph](/img/blog/anon-graph.png)
+[Archived screenshot — anon2](/img/blog/anon2.png)
+[Archived screenshot — anonymisation](/img/blog/anonymisation.png)
 
 The design is flexible and can be extended with new anonymisation techniques and/or approaches. We are standing on the shoulders of giants, for example open source tools such as [Crypto-PAn](https://www.cc.gatech.edu/computing/Networking/projects/cryptopan/), [ipsumpdump](https://github.com/kohler/ipsumdump) or [arx](https://arx.deidentifier.org/).
 
@@ -26,7 +25,7 @@ The open source NIDS [Bro project was renamed Zeek](https://blog.zeek.org/2018/1
 
 ## Sighting
 
-![](/img/blog/sighting-UI.png "{class='img-responsive'}")
+[Archived screenshot — sighting UI](/img/blog/sighting-UI.png)
 
 - MISP UI has been improved to allow sighting at the attribute level or at the global level.
 - Various improvements to the sighting hover such as a generic hovering support.

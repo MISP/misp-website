@@ -3,7 +3,6 @@ title: MISP 2.4.181 hot fix release to disable by default the alert on suspiciou
 date: 2023-12-21
 layout: post
 tags: ["MISP", "Threat Intelligence", "release"]
-banner: /img/blog/workflow-blue.png
 ---
 
 # MISP 2.4.181 hot fix release to disable by default the alert on suspicious login plus some minor fixes.

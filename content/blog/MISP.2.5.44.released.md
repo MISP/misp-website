@@ -5,7 +5,6 @@ author:
 date: 2026-07-14
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/new-correlation.jpeg
 ---
 
 This is a hotfix release, primarily addressing a bug in the pull synchronisation mechanism that could cause failures when pulling events without any tags.
@@ -33,7 +32,7 @@ Continued migration of admin/list screens to the new Overmind (Bootstrap 5) look
   - Correlation Rules
   - Blocklist family: Org, Event, Sighting, Galaxy Cluster and Analyst Data blocklists
 
-<img width="3405" height="1314" alt="image" src="https://github.com/user-attachments/assets/b93eb6d0-a76d-4a59-98c0-d3aa778da431" />
+[Archived screenshot](https://github.com/user-attachments/assets/b93eb6d0-a76d-4a59-98c0-d3aa778da431)
 
 ###  Related theme fixes:
 

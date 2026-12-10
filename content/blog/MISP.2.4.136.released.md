@@ -2,7 +2,6 @@
 title: MISP 2.4.136 released (Cerebrate project integration)
 date: 2021-01-18
 layout: post
-banner: /img/blog/galaxy2.0/4.jpeg
 ---
 
 # MISP 2.4.136 released

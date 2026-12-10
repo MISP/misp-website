@@ -5,7 +5,6 @@ author:
 date: 2026-03-03
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/uav.png
 ---
 
 # MISP v2.5.33 Release Notes (2026-02-27)

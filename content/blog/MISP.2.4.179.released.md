@@ -3,7 +3,6 @@ title: MISP 2.4.179 released with a host of improvements a security fix and some
 date: 2023-11-26
 layout: post
 tags: ["MISP", "Threat Intelligence", "release"]
-banner: /img/blog/workflow-blue.png
 ---
 
 MISP 2.4.179 released with a host of improvements a security fix and some new tooling.

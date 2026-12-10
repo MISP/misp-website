@@ -21,7 +21,7 @@ There is a tool that can support you: [MISP-scraper](https://github.com/cudeso/m
 5. And then uses the report feature to **extract indicators and context** from the web page;
 6. It is also possible to manually add URLs and outdated events are automatically deleted.
 
-![MISP scraped event](/img/blog/misp-scraper-events.png)
+[Archived screenshot — MISP scraped event](/img/blog/misp-scraper-events.png)
 
 ## Components
 
@@ -138,13 +138,13 @@ Enter a URL and click submit. Don't worry about a title. If you leave the title 
 
 ## Sample event and report
 
-![MISP scraper event example](/img/blog/misp-scraper-event-1.png)
+[Archived screenshot — MISP scraper event example](/img/blog/misp-scraper-event-1.png)
 
-![MISP scraper event example](/img/blog/misp-scraper-event-2.png)
+[Archived screenshot — MISP scraper event example](/img/blog/misp-scraper-event-2.png)
 
-![MISP scraper event example](/img/blog/misp-scraper-event-3.png)
+[Archived screenshot — MISP scraper event example](/img/blog/misp-scraper-event-3.png)
 
-![MISP scraper event example](/img/blog/misp-scraper-event-4.png)
+[Archived screenshot — MISP scraper event example](/img/blog/misp-scraper-event-4.png)
 
 
 ## Retention
@@ -157,7 +157,7 @@ The setting **misp_retentiontime** dictates how long events (that are still in t
 
 The requests to the RSS feeds (via MISP scraper) and the websites (via the MISP report feature) use the HTTP user agent 'python-requests'. Be aware that some websites block access via these user agents. This will prevent you from using MISP scraper on these sites. Where possible, it will report the error via a tag.
 
-![MISP scraper tags](/img/blog/misp-scraper-tags.png)
+[Archived screenshot — MISP scraper tags](/img/blog/misp-scraper-tags.png)
 
 ## Other configuration options
 

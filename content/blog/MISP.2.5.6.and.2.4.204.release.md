@@ -1,6 +1,5 @@
 ---
 title: MISP 2.4.204 and 2.5.6 released including new features, performance improvements and many other improvements. 
-banner: /img/blog/galaxy-link.png
 author:
  - MISP Project team
 date: 2025-01-13

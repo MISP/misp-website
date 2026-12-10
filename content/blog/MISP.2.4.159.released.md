@@ -2,7 +2,6 @@
 title: MISP 2.4.159 released with many improvements including performance 
 date: 2022-05-30
 layout: post
-banner: /img/blog/graph-syria.png 
 ---
 
 We are pleased to announce the immediate availability of MISP v2.4.159.  This releases includes many improvements, bug fixes and improvements concerning performance on large datasets.

@@ -2,7 +2,6 @@
 title: Decaying of Indicators - MISP improved model to expire indicators based on custom models
 date: 2019-09-12
 layout: post
-banner: /img/blog/decay.png
 ---
 
 # An improved and flexible model to expire indicators
@@ -37,9 +36,9 @@ We still have to see how the ``base_score`` is actually computed. In the current
 
 To give the intuition of how the ``base_score`` computation works, let's look at two examples. In these examples, the two *Taxonomies* used are
 [*phishing*](https://github.com/MISP/misp-taxonomies/blob/master/phishing/machinetag.json) and [*admiralty-scale*](https://github.com/MISP/misp-taxonomies/blob/master/admiralty-scale/machinetag.json). Both of them contain *Tags* that have a ``numerical_value`` associated to them:
-- <img src="/img/blog/decaying/tag-as-A.png" alt="admiraly-scale:source-reliability = Completely reliable" width="300"/>, ``numerical_value = 100``
-- <img src="/img/blog/decaying/tag-as-D.png" alt="admiraly-scale:source-reliability = Not usually reliable" width="300"/>, ``numerical_value = 25``
-- <img src="/img/blog/decaying/tag-p-H.png" alt="phishing:psychological-acceptability = high" width="250"/>, ``numerical_value = 75``
+- [Archived screenshot — admiraly-scale:source-reliability = Completely reliable](/img/blog/decaying/tag-as-A.png), ``numerical_value = 100``
+- [Archived screenshot — admiraly-scale:source-reliability = Not usually reliable](/img/blog/decaying/tag-as-D.png), ``numerical_value = 25``
+- [Archived screenshot — phishing:psychological-acceptability = high](/img/blog/decaying/tag-p-H.png), ``numerical_value = 75``
 
 So, if an *Attribute* only has a single *Tag* attached, for example ``admiralty-scale:source-reliability="Completely reliable"``, the ``base_score`` would be:
 ```
@@ -54,9 +53,9 @@ phishing        = 50
 ---------------------
 sum              100
 ```
-If an *Attribute* has the *Tags* <img src="/img/blog/decaying/tag-as-A.png" alt="admiraly-scale:source-reliability = Completely reliable" width="300"/> and <img src="/img/blog/decaying/tag-p-H.png" alt="phishing:psychological-acceptability = high" width="250"/> attached, the computation steps would look like this:
+If an *Attribute* has the *Tags* [Archived screenshot — admiraly-scale:source-reliability = Completely reliable](/img/blog/decaying/tag-as-A.png) and [Archived screenshot — phishing:psychological-acceptability = high](/img/blog/decaying/tag-p-H.png) attached, the computation steps would look like this:
 
-![base_score computation steps](/img/blog/decaying/bs-computation-steps.png)
+[Archived screenshot — base_score computation steps](/img/blog/decaying/bs-computation-steps.png)
 
 Thus, the ``base_score`` of this *Attribute* will be ``87.50``.
 
@@ -71,7 +70,7 @@ Now that we've seen the basic concepts, let's have a look at how MISP implements
 
 At the *Event* level, a new filter button has been added, which attaches the real-time computed ``score`` to all *Attributes* that have been mapped to a *Model*.
 
-<img src="/img/blog/decaying/dm-event.png" alt="Decay Model index" width="700"/>
+[Archived screenshot — Decay Model index](/img/blog/decaying/dm-event.png)
 
 ### Endpoint: ``attribute/restSearch``
 

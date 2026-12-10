@@ -1,6 +1,5 @@
 ---
 title: MISP v2.4.209 and v2.5.11 Released with new features, security fixes and improvements in workflow engine.
-banner: /img/blog/galaxy-link.png
 author:
  - MISP Project team
 date: 2025-05-07

@@ -3,7 +3,6 @@ title: MISP 2.4.192 released with many performance improvement, fixes and update
 date: 2024-05-07
 layout: post
 tags: ["MISP", "Threat Intelligence", "release" ]
-banner: /img/blog/opinion-view.png
 ---
 
 ### New Features

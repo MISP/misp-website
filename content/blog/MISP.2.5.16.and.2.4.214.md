@@ -1,6 +1,5 @@
 ---
 title: MISP Releases v2.5.16 & v2.4.214 - A Major Leap in Performance and Stability 
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-07-19
@@ -52,7 +51,7 @@ To help you diagnose and monitor your instance, we've added several new tools:
 *   **Purge SQL Benchmark Logs**: Keep your logging data tidy with a new function to purge old benchmark logs.
 *   **Error log details**: Added information about the user that caused an exception to be thrown as well as the exact place in the codebase that caused the exception
 * 
-<img width="1552" height="228" alt="image" src="https://github.com/user-attachments/assets/664e070a-cc46-4175-ba72-1af5b5a98c30" />
+[Archived screenshot](https://github.com/user-attachments/assets/664e070a-cc46-4175-ba72-1af5b5a98c30)
 
 
 ### ✅ Key Fixes and Enhancements

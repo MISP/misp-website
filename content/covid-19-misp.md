@@ -89,4 +89,4 @@ chown www-data:www-data /var/www/MISP/app/webroot/public/covid_misp_filtered_ioc
 
 ## Dashboards available in COVID-19 MISP
 
-![COVID-19 MISP Dashboard](/img/covid-dash.png)
+[Archived screenshot — COVID-19 MISP Dashboard](/img/covid-dash.png)

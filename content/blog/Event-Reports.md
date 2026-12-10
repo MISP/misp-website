@@ -2,7 +2,6 @@
 title: Event Report - A convenient mechanism to edit, visualize and share reports
 date: 2020-10-08
 layout: post
-banner: /img/blog/event-reports/report-modal.png
 ---
 
 # Event Report: A convenient mechanism to edit, visualize and share reports
@@ -25,7 +24,7 @@ As the name *Event report* indicates, reports in MISP are contained inside an *e
 
 *Event reports* can be revealed by clicking on the toggle button `Event reports` located in the event toolbar
 
-![Event toolbar](/img/blog/event-reports/event-toolbar.png)
+[Archived screenshot — Event toolbar](/img/blog/event-reports/event-toolbar.png)
 
 An *Event report* must have a name consisting of a few words summary about what you would expect in the report and a distribution level. The report's content can also be set here, but it is optional as a dedicated editor interface is available.
 
@@ -37,16 +36,16 @@ To put it simply, *event reports* behave like attributes meaning that their dist
 A report's content can be non-formatted raw text but the power of the feature comes from its markdown parser.
 As a matter of fact, markdown format is **highly recommended** as it offers an easy-to-use syntax, a pleasant document, and if coupled with MISP custom directives, an easy-to-write pleasant interactive document!
 
-![Event report](/img/blog/event-reports/report-modal.png)
+[Archived screenshot — Event report](/img/blog/event-reports/report-modal.png)
 
 The editor interface presents a menu where reports can be downloaded in different formats and markdown rules can be turned on and off.
 Information on how to use the custom MISP markdown directives, supported markdown plugins and editor shortcuts can be found in the help menu.
 
-![Event toolbar](/img/blog/event-reports/edit-toolbar.png)
+[Archived screenshot — Event toolbar](/img/blog/event-reports/edit-toolbar.png)
 
 When it comes to editing, the best way to write a report is to use the split-screen mode as it offers both a text editor and a markdown viewer at the same time, providing an intuitive WYSIWYG experience.
 
-![Event toolbar](/img/blog/event-reports/editor-full.png)
+[Archived screenshot — Event toolbar](/img/blog/event-reports/editor-full.png)
 
 The editor provides features such as:
 - Markdown syntax shortcuts
@@ -74,22 +73,22 @@ Where **scope** represents the scope of the element being referenced and **UUID*
 Here are some examples with their UI appearance
 - **attribute:** `@[attribute](5f1accda-cde4-47fc-baf1-6ab8f331dc3b)`
 
-    ![attribute](/img/blog/event-reports/md-attribute.png)
+    [Archived screenshot — attribute](/img/blog/event-reports/md-attribute.png)
 - **object:** `@[object](e2293538-93a9-4c53-9c92-75ba75cfec3d)`
 
-    ![object](/img/blog/event-reports/md-object.png)
+    [Archived screenshot — object](/img/blog/event-reports/md-object.png)
 - **object's attribute:** `@[attribute](5f5907a9-7bcc-4676-9bd2-4f330a00020f)`
 
-    ![object's attribute](/img/blog/event-reports/md-object-attribute.png)
+    [Archived screenshot — object's attribute](/img/blog/event-reports/md-object-attribute.png)
 - **tag:** `@[tag](tlp:green)`
 
-    ![tag](/img/blog/event-reports/md-tag.png)
+    [Archived screenshot — tag](/img/blog/event-reports/md-tag.png)
 - **galaxy cluster:** `@[tag](misp-galaxy:malpedia="ShadowPad")`
 
-    ![galaxy cluster](/img/blog/event-reports/md-cluster.png)
+    [Archived screenshot — galaxy cluster](/img/blog/event-reports/md-cluster.png)
 - **galaxy matrix:** `@[galaxymatrix](c4e851fa-775f-11e7-8163-b774922098cd)`
 
-    ![galaxy matrix](/img/blog/event-reports/md-galaxy-matrix.png)
+    [Archived screenshot — galaxy matrix](/img/blog/event-reports/md-galaxy-matrix.png)
 
 *Attributes* containing an attachment of a picture can also be displayed in the report with the following syntax
 ```
@@ -102,7 +101,7 @@ Example:
 
 With this special syntax, MISP elements can be referenced and reports become interactive by clicking on the rendered MISP elements.
 
-![MISP Element popover](/img/blog/event-reports/md-popover.png)
+[Archived screenshot — MISP Element popover](/img/blog/event-reports/md-popover.png)
 
 
 ### Editor autocompletion
@@ -110,11 +109,11 @@ The editor provides auto-completion for various types of datapoints. Once the `s
 
 - Hinting with the filename value
 
-    ![Editor hints](/img/blog/event-reports/cm-hints.gif)
+    [Archived screenshot — Editor hints](/img/blog/event-reports/cm-hints.gif)
 
 - Hinting with the threat actor tag
 
-    ![Editor hints tags](/img/blog/event-reports/cm-hints-tag.gif)
+    [Archived screenshot — Editor hints tags](/img/blog/event-reports/cm-hints-tag.gif)
 
 ## Summary
 With the support of reports built-in in MISP, a new kind of knowledge can be used. Classical threat intelligence reports, malware analysis articles or even something of a completely different taste can be shared along with the actionable data.

@@ -2,7 +2,6 @@
 title: MISP 2.4.134 released (new import extractor for the event report, various improvements and fixes)
 date: 2020-11-10
 layout: post
-banner: /img/blog/event-reports/report-modal.png
 ---
 
 # MISP 2.4.134 released

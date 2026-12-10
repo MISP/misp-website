@@ -3,7 +3,6 @@ title: MISP 2.4.198 released with many bugs fixed, security fixes and improvemen
 date: 2024-09-17
 layout: post
 tags: ["MISP", "Threat Intelligence", "release" ]
-banner: /img/blog/object-collapse.png
 ---
 
 # MISP v2.4.198 (2024-09-13)

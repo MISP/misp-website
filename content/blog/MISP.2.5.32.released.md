@@ -9,8 +9,8 @@ layout: post
 
 We are pleased to announce the release of **MISP v2.5.32**, bringing new workflow capabilities, improvements to attachment handling, security fixes, and multiple dependency updates.
 
-<img width="1514" height="1090" alt="wf2" src="https://github.com/user-attachments/assets/dd985087-d950-47e9-8c17-4c20411c9f02" />
-<img width="862" height="934" alt="wf1" src="https://github.com/user-attachments/assets/40df5be8-d001-4187-beaf-dbc271b7fd24" />
+[Archived screenshot](https://github.com/user-attachments/assets/dd985087-d950-47e9-8c17-4c20411c9f02)
+[Archived screenshot](https://github.com/user-attachments/assets/40df5be8-d001-4187-beaf-dbc271b7fd24)
 
 ## New Features
 

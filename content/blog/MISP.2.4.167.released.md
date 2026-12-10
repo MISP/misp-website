@@ -20,18 +20,18 @@ For MISP users and organisations, it's important to show the important contextua
 
 The site admin user can select the important taxonomies in the taxonomy list:
 
-![](https://www.misp-project.org/img/blog/highlight.png)
+[Archived screenshot — highlight](https://www.misp-project.org/img/blog/highlight.png)
 
 and then the taxonomy namespace will appear in a visible box:
 
-![](https://www.misp-project.org/img/blog/highlight2.png)
-![](https://www.misp-project.org/img/blog/highlight3.png)
+[Archived screenshot — highlight2](https://www.misp-project.org/img/blog/highlight2.png)
+[Archived screenshot — highlight3](https://www.misp-project.org/img/blog/highlight3.png)
 
 ## Create objects from free-text import
 
 The free-text import in MISP is very nifty for analysts willing to enter quickly new attributes. This functionality was initially used for attributes only. In 2.4.167, MISP objects can be created from the free-text import directly too.
 
-![](https://www.misp-project.org/img/blog/free-text-create.png)
+[Archived screenshot — free text create](https://www.misp-project.org/img/blog/free-text-create.png)
 
 ## API
 

@@ -1,6 +1,5 @@
 ---
 title: MISP v2.4.207 and v2.5.9 Released with Many Bugs Fixed 
-banner: /img/blog/galaxy-link.png
 author:
  - MISP Project team
 date: 2025-03-26

@@ -3,7 +3,6 @@ title: Introducing Standalone Functionality to MISP Modules - A New Era of Flexi
 date: 2024-03-12
 layout: post
 tags: ["MISP", "Threat Intelligence", "misp-modules", "modules"]
-banner: /img/blog/all-modules.png
 ---
 
 # Introducing Standalone Functionality to MISP Modules: A New Era of Flexibility and Efficiency
@@ -36,15 +35,15 @@ The existing integration with MISP modules and MISP is not affected and continue
 
 The default web interface show a common interface where you can perform queries on any modules exposed in misp-modules
 
-![Home page](/img/blog/modules/1.png)
+[Archived screenshot — Home page](/img/blog/modules/1.png)
 
 In the result view, multiple tabs can be used to see the results in different formats, such as structured MISP objects, raw JSON, or even Markdown output.
 
-![Result page](/img/blog/modules/2.png)
+[Archived screenshot — Result page](/img/blog/modules/2.png)
 
 Each query is saved in the database back-end, and a structured hierarchy is provided to enhance navigation and analysis. This hierarchy facilitates 'pivoting,' a process where analysts systematically explore related data points. Pivoting enables analysts to move seamlessly from one piece of data to another related piece, thereby uncovering hidden patterns and connections within the data. This approach is particularly useful in complex data environments, as it allows for a more thorough and efficient analysis by linking different pieces of information together in a meaningful way.
 
-![History page](/img/blog/modules/3.png)
+[Archived screenshot — History page](/img/blog/modules/3.png)
 
 ## Use-Cases
 

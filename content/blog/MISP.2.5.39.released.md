@@ -5,7 +5,6 @@ author:
 date: 2026-06-05
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/dashboard2.png
 ---
 
 MISP 2.5.39 is now available. This release includes a large set of improvements around the new dashboard experience, analyst-focused dashboard widgets, STIX interoperability, security fixes, and operational stability.
@@ -45,10 +44,10 @@ Thanks to the reporters and contributors who helped identify, validate, and fix 
 
 MISP 2.5.39 continues the dashboard v2 work with a major set of usability, visualization, and analyst workflow improvements.
 
-<img width="1900" height="245" alt="Trending widget in the MISP dashboard" src="https://github.com/user-attachments/assets/63ad486f-7810-4b7a-ae1e-3908f2ca90eb" />
+[Archived screenshot — Trending widget in the MISP dashboard](https://github.com/user-attachments/assets/63ad486f-7810-4b7a-ae1e-3908f2ca90eb)
 
-<img width="1905" height="707" alt="Screenshot from 2026-06-05 16-02-41" src="https://github.com/user-attachments/assets/1f4994ff-4f37-4987-a542-24719e0d9e13" />
-<img width="624" height="638" alt="Screenshot from 2026-06-05 16-03-10" src="https://github.com/user-attachments/assets/3fd16bd1-2bf0-4157-9dc6-c244a06cfd9e" />
+[Archived screenshot](https://github.com/user-attachments/assets/1f4994ff-4f37-4987-a542-24719e0d9e13)
+[Archived screenshot](https://github.com/user-attachments/assets/3fd16bd1-2bf0-4157-9dc6-c244a06cfd9e)
 
 Highlights include:
 
@@ -69,7 +68,7 @@ Highlights include:
 * The new `misp-iconify` icon set is now used for dashboard stat glyphs.
 
 
-<img width="951" height="1101" alt="Configuring and live testing a widget in the new MISP dashboard" src="https://github.com/user-attachments/assets/2b2b4bc0-b76c-474b-ab62-a4e2c71a1957" />
+[Archived screenshot — Configuring and live testing a widget in the new MISP dashboard](https://github.com/user-attachments/assets/2b2b4bc0-b76c-474b-ab62-a4e2c71a1957)
 
 ## STIX and interoperability
 

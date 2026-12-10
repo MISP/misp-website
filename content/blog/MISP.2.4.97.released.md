@@ -11,7 +11,7 @@ A new version of MISP ([2.4.97](https://github.com/MISP/MISP/tree/v2.4.97)) has 
 
 The new related tags functionality has been introduced to allow users to view the most commonly used tags for a specific attribute across all events. This can help analysts when deciding to use a specific classification based on previous analyses to reduce the time it takes to contextualise the new information.
 
-![MISP event graph to display an overview of the relationships for a malware infection](/img/blog/related-tags.png)
+[Archived screenshot — MISP event graph to display an overview of the relationships for a malware infection](/img/blog/related-tags.png)
 
 A new API has been introduced, allowing users to search [MISP sightings](https://www.misp.software/2017/02/16/Sighting-The-Next-Level.html) using a set of filter parameters along with a list of data formats (JSON, CSV or XML). The search is available on an event, attribute or instance level. You can easily search by time ranges (from, to or last) using the standard restSearch API syntax.
 

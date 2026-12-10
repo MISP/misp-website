@@ -1,7 +1,6 @@
 ---
 title: MISP 2.4.119 released (aka the quality of life release)
 layout: post
-banner: /img/blog/119-1.png
 date: 2019-12-04
 ---
 

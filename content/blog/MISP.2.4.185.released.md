@@ -3,7 +3,6 @@ title: MISP 2.4.185 released with sighting performance improvements, security an
 date: 2024-02-20
 layout: post
 tags: ["MISP", "Threat Intelligence", "release"]
-banner: /img/blog/fin7.png
 ---
 
 We are happy to announce the immediate availability of MISP 2.4.185. This is mainly a bug fix release resolving several issues as well as tightening the security posture of the org image handling.

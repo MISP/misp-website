@@ -2,7 +2,6 @@
 title: MISP 2.4.115 released (aka CVE-2019-16202 and sync speed improvement)
 date: 2019-09-10
 layout: post
-banner: /img/blog/community-view.png
 ---
 
 # MISP 2.4.115 released

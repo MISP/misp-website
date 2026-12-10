@@ -5,13 +5,12 @@ author:
 date: 2026-08-25
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/new-correlation.jpeg
 ---
 A large six-week cycle (herding kids, pets, bots is tiring in the heat, especially without an HVAC). Three themes dominate: the continued Overmind (Bootstrap 5) UI migration, a full revamp of LDAP authentication, and a concentrated  security and correctness hardening pass.
 
 # Highlights
 
-<img width="1644" height="993" alt="Screenshot from 2026-08-25 16-25-33" src="https://github.com/user-attachments/assets/d569fb55-bf65-4cab-8738-a0b0a91461eb" />
+[Archived screenshot](https://github.com/user-attachments/assets/d569fb55-bf65-4cab-8738-a0b0a91461eb)
 
  ## Overmind UI migration (83 commits)
 

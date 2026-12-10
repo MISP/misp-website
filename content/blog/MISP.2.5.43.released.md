@@ -5,7 +5,6 @@ author:
 date: 2026-06-22
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/pivotick.png
 ---
 
 This [MISP release 2.5.42](https://github.com/MISP/MISP/releases/tag/v2.5.42) and is primarily a security hardening release, alongside a large iteration on the new Overmind UI, new TAXII scheduled-push capability, and the usual data-library refreshes.

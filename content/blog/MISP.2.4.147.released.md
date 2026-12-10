@@ -2,7 +2,6 @@
 title: MISP 2.4.147 released (improvements and bug fixes release)
 date: 2021-07-27
 layout: post
-banner: /img/blog/misp-openapi.png
 ---
 
 # MISP 2.4.147 released

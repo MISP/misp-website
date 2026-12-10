@@ -2,7 +2,6 @@
 title: MISP 2.4.123 released (aka the dashboard and security fix release)
 date: 2020-03-10
 layout: post
-banner: /img/blog/dashboard.png
 ---
 
 # MISP 2.4.123 released

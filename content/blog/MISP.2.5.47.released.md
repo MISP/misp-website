@@ -5,7 +5,6 @@ author:
 date: 2026-09-17
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/new-correlation2.jpeg
 ---
 
 MISP 2.5.47 is the outcome of the most intensive security review the project has gone through in a long time, and it ships alongside three larger pieces of work: a ledger-based database migration system that also brings PostgreSQL support, the first release of the AI-assisted analysis integration, and another big batch of Overmind improvements. It also closes a background-job regression introduced in 2.5.45 and a set of CSRF regressions from the 2.5.46 hardening.
@@ -63,7 +62,7 @@ Everything the module produces is tagged with the `ai-computer-assisted` provena
 
 The feature is off by default. It is configured through the new **AI** tab of the server settings (`Plugin.AI_*`), which includes a module status card, a dry run and a **Test LLM** button that checks the LLM endpoint and the configured model are reachable. Access is gated by the new `perm_ai_tools` role permission. The earlier CTIInfoExtractor endpoint and its settings are removed in favour of this integration. The contract and the actions are documented in `docs/dev/ai_integration.md`, and a fake module server is included for testing without an LLM.
 
-<img width="2380" height="1332" alt="image" src="https://github.com/user-attachments/assets/642f74a0-cf21-4b23-b113-c10203b8fc64" />
+[Archived screenshot](https://github.com/user-attachments/assets/642f74a0-cf21-4b23-b113-c10203b8fc64)
 
 ## Overmind continues to evolve
 

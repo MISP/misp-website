@@ -2,7 +2,6 @@
 title: MISP 2.4.111 released (aka improved proposal sync)
 date: 2019-07-19
 layout: post
-banner: /img/blog/comid.jpeg
 ---
 
 # MISP 2.4.111 released

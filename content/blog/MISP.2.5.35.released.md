@@ -5,7 +5,6 @@ author:
 date: 2026-03-19
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/uav.png
 ---
 
 The MISP v2.5.35 release introduces significant architectural improvements to the Event View, massive performance optimizations for attribute searching, and critical security hardening for installers. This version marks a major step forward in the "Overmind" UI project, transitioning toward a more modern, responsive user experience.

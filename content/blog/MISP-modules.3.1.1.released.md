@@ -5,16 +5,15 @@ author:
 date: 2026-10-25
 tags: ["MISP", "Threat Intelligence", "release", "modules" ]
 layout: post
-banner: /img/blog/mod1.png
 ---
 
 The MISP project is pleased to announce **misp-modules v3.1.1**, one of our largest recent expansions of the module ecosystem. This release brings **33 new expansion [modules](https://misp-project.org/modules/)**, new integrations for security controls and automation, and a broad set of fixes to existing connectors.
 
 The timing is deliberate. With **MISP 3.0 now available in Early Access**, we are not only improving the interface through which analysts explore threat intelligence. We are also expanding the range of data sources, investigation pivots, and operational tools they can use. MISP 3.0 makes it easier to navigate and connect intelligence; misp-modules v3.1.1 makes more intelligence and more actions available along the way.
 
-<img width="1689" height="925" alt="Screenshot from 2026-10-25 15-38-12" src="https://github.com/user-attachments/assets/a23435b4-d6cd-4ad8-aa2e-32fcac38a32d" />
-<img width="1713" height="1061" alt="Screenshot from 2026-10-25 15-39-48" src="https://github.com/user-attachments/assets/28d854b8-359a-4a34-aeef-362b610abbd2" />
-<img width="1713" height="1061" alt="Screenshot from 2026-10-25 15-40-11" src="https://github.com/user-attachments/assets/21668833-dcd2-40c7-9cf3-6e210573c3a2" />
+[Archived screenshot](https://github.com/user-attachments/assets/a23435b4-d6cd-4ad8-aa2e-32fcac38a32d)
+[Archived screenshot](https://github.com/user-attachments/assets/28d854b8-359a-4a34-aeef-362b610abbd2)
+[Archived screenshot](https://github.com/user-attachments/assets/21668833-dcd2-40c7-9cf3-6e210573c3a2)
 
 ## 33 new expansion modules: more sources, more pivots
 

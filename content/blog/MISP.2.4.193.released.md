@@ -3,7 +3,6 @@ title: MISP 2.4.193 released with many bugs fixed, API improvements and security
 date: 2024-06-07
 layout: post
 tags: ["MISP", "Threat Intelligence", "release" ]
-banner: /img/blog/object-collapse.png
 ---
 
 MISP 2.4.193 released with many bugs fixed, API improvements and security fixes

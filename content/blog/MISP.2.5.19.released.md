@@ -1,6 +1,5 @@
 ---
 title: MISP 2.5.19 brings important fixes, improvements to the on-demand correlation engine, refinements in the task scheduler, and better error handling.
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-08-29

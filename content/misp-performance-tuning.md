@@ -46,7 +46,7 @@ You can View the diagnostics of MISP, which will give you a check-up on whether 
 
 You can control memory envelopes, limitations on maximum posted data sizes as well as the maximum execution time an individual query can take.
 
-![](/img/blog/performance/1.png)
+[Archived screenshot — PHP diagnostics settings](/img/blog/performance/1.png)
 
 ### 2.1.1 Memory limit
 This setting can be a little bit deceptive, this limit is enforced on __each individual php process__, meaning that the theoretical maximum memory draw is __memory_limit * concurrent processes__.
@@ -63,7 +63,7 @@ These two settings control the maximum request size as well as the maximum uploa
 
 ### 2.1.4 Per user role settings
 
-![](/img/blog/performance/2.png)
+[Archived screenshot — Per-role resource limits](/img/blog/performance/2.png)
 
 
 The above settings can be further refined on a role by role basis, by overriding the defaults in the role management. Feel free to customise roles based on needs:
@@ -73,7 +73,7 @@ The above settings can be further refined on a role by role basis, by overriding
 
 ### 2.1.5 Session handling
 
-![](/img/blog/performance/3.png)
+[Archived screenshot — PHP session handling](/img/blog/performance/3.png)
 
 MISP instances installed in recent years will by default delegate the choice of session handler to PHP (as configured in php.ini). The default installation of PHP defaults to file sessions, which generally can lead to occasional logouts and incorrect timeout settings. It is __HIGHLY recommended__ to switch to redis sessions in case it isn't already configured (which could be the case for very old, gradually upgraded MISP instances), using the following two directives in php.ini (assuming the default redis installation):
 
@@ -84,7 +84,7 @@ session.save_path = 'tcp://localhost:6379'
 
 ## 2.2 Database settings
 
-![](/img/blog/performance/4.png)
+[Archived screenshot — Database settings](/img/blog/performance/4.png)
 
 The database configuration tool provides thorough guidance on the settings, but keep in mind that even the recommended settings can be low in some cases for beefier instances. A large innodb_buffer_pool_size especially can make a dramatic difference. Make sure to set this to around 3/4 of your RAM if you are running a dedicated SQL server and to around 1/2 of your RAM if your MISP and SQL share a server.
 
@@ -119,7 +119,7 @@ MISP's behaviour and performance can be influenced by certain server settings. K
 
 ## 5.1 The Benchmarking tool
 
-![](/img/blog/performance/5.png)
+[Archived screenshot — Benchmarking plugin settings](/img/blog/performance/5.png)
 
 Enabled by navigating to Administration -> Server Settings & Maintenance -> Plugin tab -> Benchmarking accordion. This set of tools allows for the profiling of the incoming requests and their resource use by different pivot points.
 
@@ -127,7 +127,7 @@ To reach the benchmarking interface, once the functionality has been enabled (an
 
 ### 5.1.1 Controls
 
-![](/img/blog/performance/6.png)
+[Archived screenshot — Benchmark controls](/img/blog/performance/6.png)
 
 The main controls of the interface are the filter configurations in the left upper corner (marked 1 through 4), the pagination direction controls and the search box.
 
@@ -147,7 +147,7 @@ Show aggregate values or calculate the average / request.
 
 Do we want a daily split of the data or an aggregate? The daily data can be especially interesting when high resource use can be tied to a specific timeframe. Inconvenient, but it's possible to set the actual dates to use for the dataset by passing the target dates as URL parameters, such as `/days[]:2025-10-08`. You can add multiple `/days[]` parameters for multiple considered dates.
 
-![](/img/blog/performance/7.png)
+[Archived screenshot — Daily benchmarking results](/img/blog/performance/7.png)
 
 ### 5.1.2 Examples
 
@@ -155,29 +155,29 @@ Below are some common combinations, meant to serve as inspiration:
 
 #### Total SQL time by user
 
-![](/img/blog/performance/8.png)
+[Archived screenshot — Total SQL time by user](/img/blog/performance/8.png)
 
 This would allow us to view which user is hammering us with queries that take up the most SQL time.
 
 #### Average SQL time per endpoint
 
-![](/img/blog/performance/9.png)
+[Archived screenshot — Average SQL time per endpoint](/img/blog/performance/9.png)
 
 This can help identifying individual functionalities that are costing us the most resources. We may ask you to investigate both this and the overall SQL time spent for an endpoint during a debugging session. 
 
 #### Total time spent processing individual endpoints
 
-![](/img/blog/performance/10.png)
+[Archived screenshot — Total time by endpoint](/img/blog/performance/10.png)
 
 Similarly to the above query this can be helpful in finding endpoints misbehaving (though in some cases longer processing times may be warranted by the nature of the endpoint).
 
 #### Figure out what percentage of the execution time spent on restsearch falls on mysql and on php
 
 Total time:
-![](/img/blog/performance/11.png)
+[Archived screenshot — Total execution time for REST search](/img/blog/performance/11.png)
 
 SQL time:
-![](/img/blog/performance/12.png)
+[Archived screenshot — SQL execution time for REST search](/img/blog/performance/12.png)
 
 __Total time__: `1369.711s = 1369711ms`
 __SQL time__: `909808ms`
@@ -188,13 +188,13 @@ __Percentage SQL time__: `~66.43%`
 
 The slow query log allows administrators to specifically capture slow queries. Whilst this can be accomplished directly via mysql, the tool allows an endpoint specific searches. It needs to be enabled in the Benchmark plugin section.
 
-![](/img/blog/performance/13.png)
+[Archived screenshot — Slow query log configuration](/img/blog/performance/13.png)
 
 The results are currently only accessible via the API via the `/benchmarks/sqlMetrics` endpoint. By default, t will simply list all queries that took longer than the threshold defined in the settings.
 
 An example, querying specifically for slow queries hitting the events/restSearch endpoint:
 
-![](/img/blog/performance/14.png)
+[Archived screenshot — REST search query filters](/img/blog/performance/14.png)
 
 The resulting JSON contains the executed query and the duration. Since we're using sql observer, we can also see the User ID in the query.
 
@@ -241,13 +241,13 @@ To combat this, MISP offers various tools that allow to manage what gets synchro
 
 Synchronisation filters achieve more than merely restricting the flow of data, it can also be a powerful tool to manage the dataset that will be pulled in based on relevancy. For example, when configuring a synchronisation connection with an instance that has 13 years worth of data, it may be prudent to restrict the data-set to anything published in the past year for example, when dealing with a performance constrained server.
 
-![](/img/blog/performance/17.png)
+[Archived screenshot — Synchronisation pull rules](/img/blog/performance/17.png)
 
 ### 7.1.2 Previewing the filters
 
 Once the filters are configured, the `Test pull Rules` button will check what the current filters would result in terms of pulled dataset.
 
-![](/img/blog/performance/18.png)
+[Archived screenshot — Pull rule test results](/img/blog/performance/18.png)
 
 In the above example, 9.6% of the data would get pulled and 90.4% would be filtered out.
 

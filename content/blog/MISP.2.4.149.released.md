@@ -2,7 +2,6 @@
 title: MISP 2.4.149 released (Autumn care-package - STIX 2.1 support and Cerebrate integration)
 date: 2021-10-11
 layout: post
-banner: /img/blog/misp-long.png
 ---
 
 # MISP 2.4.149 released

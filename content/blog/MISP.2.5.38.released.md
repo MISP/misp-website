@@ -5,7 +5,6 @@ author:
 date: 2026-05-26
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/uav.png
 ---
 
 A focused release with two security fixes, a new workflow action module, continued **Overmind UI** migration of the Sync tab, TAXII 2 conformance work, and the usual round of community-contributed bug fixes.

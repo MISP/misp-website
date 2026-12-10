@@ -2,7 +2,6 @@
 title: MISP 2.4.107 released (aka similar objects review, yara native export)
 date: 2019-05-13
 layout: post
-banner: /img/blog/similar-objects.png
 ---
 
 A new version of MISP ([2.4.107](https://github.com/MISP/MISP/tree/v2.4.107)) has been released with a host of new features, improvements and security fixes. We strongly advise all users to update their MISP installation to this latest version.

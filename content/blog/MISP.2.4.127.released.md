@@ -2,7 +2,6 @@
 title: MISP 2.4.127 released (decay updates release edition)
 date: 2020-06-19
 layout: post
-banner: /img/blog/decay.png
 ---
 
 # MISP 2.4.127 released

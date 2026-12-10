@@ -2,7 +2,6 @@
 title: MISP 2.4.151 released (Black friday threat intel rush release)
 date: 2021-11-23
 layout: post
-banner: /img/blog/graph-syria.png
 ---
 
 # MISP 2.4.151 released

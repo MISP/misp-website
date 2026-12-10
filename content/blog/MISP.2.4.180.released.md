@@ -3,7 +3,6 @@ title: MISP 2.4.180 released with a new security user login profile feature, bug
 date: 2023-12-20
 layout: post
 tags: ["MISP", "Threat Intelligence", "release"]
-banner: /img/blog/workflow-blue.png
 ---
 
 MISP 2.4.180 released with a new security user login profile feature, bugs fixed and many improvements.

@@ -2,7 +2,6 @@
 title: MISP 2.4.105 released (aka security fix for CVE-2019-10254)
 date: 2019-03-28
 layout: post
-banner: /img/blog/distribution-graph.png
 ---
 
 A new version of MISP ([2.4.105](https://github.com/MISP/MISP/tree/v2.4.105)) has been released to fix a security vulnerability ([CVE-2019-10254](https://cve.circl.lu/cve/CVE-2019-10254)) in addition to some minor improvements and a fix for the STIX 1.1 import, enabling the import of files with additional namespaces (such as [CISCP](https://www.dhs.gov/cisa/cyber-information-sharing-and-collaboration-program-ciscp)).

@@ -2,7 +2,6 @@
 title: Publishing open data from MISP
 date: 2020-07-30
 layout: post
-banner: /img/blog/opendata.png
 ---
 
 # Publish data on Open data portals with MISP

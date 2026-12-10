@@ -29,9 +29,9 @@ First some basic concepts
 
 There are two types of galaxies, the **regular** galaxy and the **matrix** galaxy.
 
-![Galaxy regular.](/img/blog/galaxy101/galaxy-regular.jpg)
+[Archived screenshot — Galaxy regular](/img/blog/galaxy101/galaxy-regular.jpg)
 
-![Galaxy matrix.](/img/blog/galaxy101/galaxy-matrix.jpg)
+[Archived screenshot — Galaxy matrix](/img/blog/galaxy101/galaxy-matrix.jpg)
 
 
 The difference between both is already clear when you add them in the MISP interface. In essence the matrix style galaxies allow you to select -multiple- values in a matrix-style like (obvious, right?), whereas the regular galaxy is a straightforward element from a list. You will most likely recognise these matrix types from the galaxies used to represent the [MITRE ATT&CK Framework](https://attack.mitre.org/)
@@ -260,6 +260,6 @@ sudo -u www-data /var/www/MISP/app/Console/cake Admin updateGalaxies force
 
 The newly created matrix should then be visible under **Galaxies**, **List Galaxies**.
 
-![SoD Matrix.](/img/blog/galaxy101/sodmatrix.jpg)
+[Archived screenshot — SoD Matrix](/img/blog/galaxy101/sodmatrix.jpg)
 
 If all looks good, you can do a pull request to make sure the next galaxy is available for the MISP community.

@@ -2,7 +2,6 @@
 title: MISP 2.4.137 released (New exclusion module for the correlation engine, many improvements and security vulnerabilities resolved)
 date: 2021-01-20
 layout: post
-banner: /img/blog/galaxy2.0/1.jpeg
 ---
 
 # MISP 2.4.137 released

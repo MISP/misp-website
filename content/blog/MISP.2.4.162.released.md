@@ -2,7 +2,6 @@
 title: MISP 2.4.162 released with a new periodic notification system, workflow updates and many improvements
 date: 2022-09-13
 layout: post
-banner: /img/blog/workflow.png 
 ---
 
 We are pleased to announce the immediate availability of [MISP v2.4.162](https://github.com/MISP/MISP/releases/tag/v2.4.162) with a new periodic notification system, workflow updates
@@ -19,8 +18,8 @@ Currently, the summaries can be generated for 3 different periods: `daily`, `wee
 In addition to letting users subscribe to a period, they can also specify filtering options such as tags or distribution levels to be applied when generating the report.
 The summary can then be sent via email or viewed in the MISP User-Interface.
 
-![Periodic summary](/img/blog/periodic-summary/periodic-summary-2.png)
-![Periodic summary](/img/blog/periodic-summary/periodic-summary-3.png)
+[Archived screenshot — Periodic summary](/img/blog/periodic-summary/periodic-summary-2.png)
+[Archived screenshot — Periodic summary](/img/blog/periodic-summary/periodic-summary-3.png)
 
 For more information, check out the [Periodic summaries - Visualize summaries of MISP data](/2022/09/12/2022-09-12_periodic_notifications.html/) blog.
 

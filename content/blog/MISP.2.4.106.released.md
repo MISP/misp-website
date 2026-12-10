@@ -2,7 +2,6 @@
 title: MISP 2.4.106 released (aka Too many improvements)
 date: 2019-04-25
 layout: post
-banner: /img/blog/graph-thumb.png
 ---
 
 A new version of MISP ([2.4.106](https://github.com/MISP/MISP/tree/v2.4.106)) has been released with a host of improvements, including new features such as a feed cache search, CLI tools to manage your MISP instance along with improved diagnostics.

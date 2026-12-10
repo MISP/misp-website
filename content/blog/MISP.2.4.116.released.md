@@ -2,7 +2,6 @@
 title: MISP 2.4.116 released (aka the new decaying feature)
 date: 2019-09-17
 layout: post
-banner: /img/blog/decay.png
 ---
 
 # MISP 2.4.116 released
@@ -15,7 +14,7 @@ After several years of gathering requirements, doing [research](https://arxiv.or
 
 The feature allows MISP users to have a simple yet customisable system to automatically (or in some cases semi-manually) mark an Indicator Of Compromise (or more generally, an Attribute) as expired. The expiration system allows for the overlaying of computed scores on all attributes in real-time, based on the configured mappings via a decay model. The feature has been designed not to change the attributes per se, but rather to extend the meta information available about the attributes. As with everything in MISP, this new feature is accessible via both the user-interface and also via the API, in order to allow for the filtering of attributes based on a decay model.
 
-<img src="/img/blog/decaying/dm-event.png" alt="Decay Model index" width="700"/>
+[Archived screenshot — Decay Model index](/img/blog/decaying/dm-event.png)
 
 The feature is exhaustive and we highly recommend to read the [blog post and watch the video showing all aspects of the new feature](/2019/09/12/Decaying-Of-Indicators.html) or [the slides from the MISP training](/misp-training/a.5-decaying-indicators.pdf). As usual, MISP comes with a set of default decay models which can be extended locally or contributed back to the community at large.
 

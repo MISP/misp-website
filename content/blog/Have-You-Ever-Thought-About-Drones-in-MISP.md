@@ -5,7 +5,6 @@ author:
 date: 2026-03-10
 tags: ["MISP", "Threat Intelligence", "UAV", "Drone" ]
 layout: post
-banner: /img/blog/uav/4.png
 ---
 
 # Have You Ever Thought About Drones in MISP?
@@ -58,7 +57,7 @@ A series of [new relationships](https://www.misp-project.org/objects.html#_relat
 
 A dedicated [**MISP Galaxy**](https://misp-galaxy.org/uavs/) containing more than **680 UAV models** was introduced.
 
-![UAV's Galaxy](/img/blog/uav/1.png)
+[Archived screenshot — UAV's Galaxy](/img/blog/uav/1.png)
 
 Each entry includes general description, detailed technical and manufacturer specifications, as well as reference links. This database is maintained by CIRCL team and is **fully open source**. The information it contains is based on **OSINT sources** and is also enriched with data collected through our **dark web monitoring plateform ([AIL](https://ail-project.org))**, which enables tracking of **Telegram channels** where UAV-related information may appear. This allows analysts to quickly identify and update specific drone informations.
 
@@ -82,7 +81,7 @@ With these new resources integrated into MISP, analysts can now structure and co
 
 On the night of **19–20 August 2025**, a **Shahed-type UAV** [reportedly](https://polanddaily24.com/services-have-recordings-of-the-polish-sky-a-fast-moving-object-can-be-seen/poland-today/59302) crashed near **Osiny in the Lublin region of eastern Poland**, close to the border area. The drone detonated on impact, causing minor material damage such as shattered windows and scattering debris across nearby agricultural fields. Authorities opened an investigation. This type of incident can be encoded and documented in **MISP**.
 
-![](/img/blog/uav/3.png)
+[Archived screenshot](/img/blog/uav/3.png)
 
 In this case, **MISP** allows storing detailed information about the incident, including geolocation data and pictures of the scene. This enables investigators to track evidence, document the event, and enrich the dataset with additional technical information about the involved UAV.
 
@@ -94,7 +93,7 @@ Another common incident (fictional in this case) occurs when a drone is discover
 
 These artifacts can then be registered in MISP in object within events. This allows analysts to leverage MISP’s correlation capabilities, for example linking a remote controller to a specific drone firmware, identifying reused components across incidents, or connecting multiple drone-related events together.
 
-![](/img/blog/uav/4.png)
+[Archived screenshot](/img/blog/uav/4.png)
 
 
 ## To get further

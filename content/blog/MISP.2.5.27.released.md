@@ -1,6 +1,5 @@
 ---
 title: MISP v2.5.27 - released with new features and various fixes 
-banner: /img/blog/graph-cn.png
 author:
  - MISP Project team
 date: 2025-11-27

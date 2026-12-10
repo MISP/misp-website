@@ -12,13 +12,13 @@ Major improvements have been implemented in the MISP event graph such as:
 - Export functionality added in the MISP event graph to export in PNG, JPEG, JSON format and Graphviz dot format.
 - Saving functionality to save the state of an event graph. This allows a user of an organisation to keep the state of the event graph and retrieve the history.
 
-![New functionality in the MISP event graph to export the graph and save the state of the graph](/img/blog/save-graph.png "{class='img-responsive'}")
+[Archived screenshot — New functionality in the MISP event graph to export the graph and save the state of the graph](/img/blog/save-graph.png)
 
 The MITRE ATT&CK matrix user-interface has been extended to add directly techniques at event level without passing by the galaxy interface.
 
 A new functionality contributed allows users to log all MISP activities in Elasticsearch. It's pretty simple to configure thanks to its settings being part of the standard plugin settings system, so head over there to find the Elasticsearch configuration options.
 
-![Configuring Elasticsearch with MISP](/img/blog/elasticsearch.png)
+[Archived screenshot — Configuring Elasticsearch with MISP](/img/blog/elasticsearch.png)
 
 The CLI interface has been improved with the ability to get the API key of a given user, to force update the taxonomies, warning lists, notice lists and object templates. All of this serves to improve the automation of deployment of MISP instances without the need to use the UI.
 

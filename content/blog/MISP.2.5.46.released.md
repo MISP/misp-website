@@ -5,7 +5,6 @@ author:
 date: 2026-09-10
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/blog/new-correlation2.jpeg
 ---
 
 MISP 2.5.46 is out, and the project continues to move at a **very active development pace**.
@@ -14,7 +13,7 @@ This release brings together a large security review, significant performance im
 
 The volume and diversity of changes in this release also reflect the current activity around MISP: development, security reviews, performance work, knowledge-base maintenance, UI improvements and external contributions are all happening continuously across the project.
 
-<img width="1919" height="942" alt="Screenshot from 2026-09-10 10-10-18" src="https://github.com/user-attachments/assets/40fcbbd0-5b12-49af-9e20-e2b31464c36d" />
+[Archived screenshot](https://github.com/user-attachments/assets/40fcbbd0-5b12-49af-9e20-e2b31464c36d)
 
 
 ## Major security hardening

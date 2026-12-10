@@ -1,6 +1,5 @@
 ---
 title: "Latest misp-stix Release: Enhanced Support for Analyst Data"
-banner: /img/blog/analyst-data_event.png
 author:
  - MISP Project team
 date: 2025-02-07
@@ -49,7 +48,7 @@ The full release notes are available [here](https://github.com/MISP/misp-stix/re
 
 ## In-depth details
 
-![Event with Analyst Data](/img/blog/analyst-data_event.png "{class='img-responsive'}")
+[Archived screenshot — Event with Analyst Data](/img/blog/analyst-data_event.png)
 
 With the recent introduction of the Analyst Data feature in MISP, users can now attach notes or opinions to any data layer or even to other analyst data objects. This provides the ability to annotate and assess shared intelligence with additional insights.
 

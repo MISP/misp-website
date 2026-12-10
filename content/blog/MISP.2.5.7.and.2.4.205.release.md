@@ -1,6 +1,5 @@
 ---
 title: MISP v2.4.205 and v2.5.7 Released - Enhancements, Fixes, and Improved Correlation Management 
-banner: /img/blog/galaxy-link.png
 author:
  - MISP Project team
 date: 2025-02-24

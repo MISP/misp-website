@@ -2,14 +2,13 @@
 title: MISP 2.4.100 released (aka happy new year release)
 date: 2019-01-01
 layout: post
-banner: /img/blog/restsearchbuilder.png
 ---
 
 Happy new year! We are so proud of our community which has supported us for the past year and we hope to do even better for 2019. Thanks a lot.
 
 A new version of MISP ([2.4.100](https://github.com/MISP/MISP/tree/v2.4.100)) has been released with improvements to the UI, API, import and export along with the addition of a new query builder.
 
-![](/img/blog/restsearchbuilder.png)
+[Archived screenshot — restsearchbuilder](/img/blog/restsearchbuilder.png)
 
 Considering the criticality of being able to accurately define how we query MISP instances in order to feed and integrate with network security devices, endpoint security devices or monitoring tools, we have tried to improve the life of the users tasked with the above duties via a new query builder, available through the REST client interface (REST client below the Event Actions). The query builder provides a simple interface to create your JSON queries used to get
 the information you truly are interested in back for ingestion in your devices and tools easily.

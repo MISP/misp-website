@@ -59,7 +59,7 @@ Set these basic configuration options:
 * **Source format**: MISP feed
 * **URL**: `https://cti-api.vmray.com/v1/misp/`
 
-![add_misp_feed_1_2_3_small.png](/img/blog/vmray_add_misp_feed_1_2_3_small.png)
+[Archived screenshot — add_misp_feed_1_2_3_small.png](/img/blog/vmray_add_misp_feed_1_2_3_small.png)
 
 ### 4. Authentication headers
 
@@ -87,7 +87,7 @@ You can also apply default tags to events created by the feed. This makes filter
 
 For reference, that last tag is from the **Admiralty Scale** (sometimes called the NATO System) taxonomy, which ranks source reliability and information credibility. The "a" rating means the source is completely reliable, reflecting our confidence in VMRay. Tags also give you finer control over sharing. The distribution level sets the baseline, but tags let you add specific rules. For example, in your MISP remote server options, you could block all events tagged with `curation:community=VMRay` from ever leaving your organisation. These custom tags will also come in handy when we set up monitoring.
 
-![add_misp_feed_4_5_6_small.png](/img/blog/vmray_add_misp_feed_4_5_6_small.png)
+[Archived screenshot — add_misp_feed_4_5_6_small.png](/img/blog/vmray_add_misp_feed_4_5_6_small.png)
 
 ### 6. Enable and submit
 
@@ -99,7 +99,7 @@ Then click **Submit** to save the feed. MISP will assign the feed an ID. Make a 
 
 Before you go further, click the magnifying glass next to the feed to preview what's available. This also checks whether any network filters or gateway devices are blocking access to VMRay, and confirms that you've entered the API key correctly. If you do hit proxy issues, ask your network team to allowlist HTTPS access to `cti-api.vmray.com`.
 
-![explore_events_small.png](/img/blog/vmray_explore_events_small.png)
+[Archived screenshot — explore_events_small.png](/img/blog/vmray_explore_events_small.png)
 
 ### 8. Scheduled task
 
@@ -111,7 +111,7 @@ Go to **Administration > Scheduled tasks**.
 
 Set the schedule type to **Feed**, the action to **Fetch**, and select **VMRay UniqueSignal** from the feed dropdown. For the polling frequency, set **Runs every** to 1 and **Period** to "Every day" (VMRay updates the feed once a day). Add a description like "Daily pull of VMRay UniqueSignal feed" and enable the schedule.
 
-![scheduled_task_small.png](/img/blog/vmray_scheduled_task_small.png)
+[Archived screenshot — scheduled_task_small.png](/img/blog/vmray_scheduled_task_small.png)
 
 **Using cron:**
 
@@ -145,7 +145,7 @@ If all goes well, events should start appearing in your system. If they don't, h
 
 The logs from the task scheduler, as well as the standard MISP error logs (under Logs, Application Logs) can also help you find the root cause of ingestion problems.
 
-![task_schedule_log_small.png](/img/blog/vmray_task_schedule_log_small.png)
+[Archived screenshot — task_schedule_log_small.png](/img/blog/vmray_task_schedule_log_small.png)
 
 ### Monitoring dashboard
 
@@ -196,7 +196,7 @@ Finally, add an "Event stream" widget to see a live view of incoming VMRay event
 }
 ```
 
-![misp_dashboard_small.png](/img/blog/vmray_misp_dashboard_small.png)
+[Archived screenshot — misp_dashboard_small.png](/img/blog/vmray_misp_dashboard_small.png)
 
 # What's next?
 

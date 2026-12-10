@@ -2,7 +2,6 @@
 title: MISP 2.4.114 released (aka the community care package release)
 date: 2019-08-31
 layout: post
-banner: /img/blog/community-view.png
 ---
 
 

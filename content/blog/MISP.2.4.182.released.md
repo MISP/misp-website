@@ -3,7 +3,6 @@ title: MISP 2.4.182 released with new features, improvements bugs fixed and an i
 date: 2023-12-22
 layout: post
 tags: ["MISP", "Threat Intelligence", "release"]
-banner: /img/blog/workflow-blue.png
 ---
 
 MISP 2.4.182 released with new features, improvements bugs fixed and an important security fix.

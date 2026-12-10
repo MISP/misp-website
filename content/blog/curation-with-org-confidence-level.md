@@ -24,7 +24,7 @@ What are the components that we need to build such a solution?
 
 One of the well-known input filters in MISP are [warninglists](https://github.com/MISP/misp-warninglists). Next to using warninglists as an indication of potential false-positives, you can also use them as lookup lists, verify if a value exists and then have a **follow-up action**. Such an action can for example be the tagging of an event with the [admiralty-scale](https://www.misp-project.org/taxonomies.html#_admiralty_scale). This Admiralty Scale (also called the NATO System) is used to rank the reliability of a source and the credibility of an information and is available as a MISP **taxonomy**. 
 
-![Workflow](/img/blog/curation-confidence-level/tags.png)
+[Archived screenshot — Workflow](/img/blog/curation-confidence-level/tags.png)
 
 ### ZeroMQ
 
@@ -58,17 +58,17 @@ First we need to add the warninglists that will hold the UUIDs of the organisati
 - Add at least one organisation UUID in the **Values** text box and prepend each value with `org_uuid:`;
 - Add a comment to describe the organisations'name that correspond with the added UUID. Comment lines have to start with #.
 
-![Workflow](/img/blog/curation-confidence-level/warninglist_1.png)
+[Archived screenshot — Workflow](/img/blog/curation-confidence-level/warninglist_1.png)
 
 Once you saved the warninglist, you need to **enable** it by clicking on the "play" button.
 
-![Workflow](/img/blog/curation-confidence-level/warninglist_2.png)
+[Archived screenshot — Workflow](/img/blog/curation-confidence-level/warninglist_2.png)
 
 ### ZeroMQ
 
 The ZeroMQ configuration is under **Administration**, **Server Settings & Maintenance**, **Plugin** and then **ZeroMQ**. Enable the plugin (`Plugin.ZeroMQ_enable`) and the event notifications (`Plugin.ZeroMQ_event_notifications_enable`). You can enable other queue notifications as well but we will not be using those for the moment.
 
-![Workflow](/img/blog/curation-confidence-level/zeromq_1.png)
+[Archived screenshot — Workflow](/img/blog/curation-confidence-level/zeromq_1.png)
 
 ### PyMISP
 
@@ -130,7 +130,7 @@ Once new events are coming in, you should see additional entries in the log file
 
 The curation will not work if ZeroMQ is not active. You can check on its status via **Administration**, **Server Settings & Maintenance**, **Diagnostics**. Then scroll down to **ZeroMQ** where you can stop and start ZeroMQ.
 
-![Workflow](/img/blog/curation-confidence-level/zeromq_2.png)
+[Archived screenshot — Workflow](/img/blog/curation-confidence-level/zeromq_2.png)
 
 If starting fails you can also attempt to kill the underlying Python process. On the Linux console of your MISP server query for the process with `zmq`. This should return one result. You can then kill that process and restart ZeroMQ from the MISP interace.
 

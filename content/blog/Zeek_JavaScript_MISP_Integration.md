@@ -108,7 +108,7 @@ ts      uid     id.resp_h       seen.indicator  seen.indicator_type     sources
 
 Navigating to the event in the MISP UI for the Tor All Nodes feed shows an increased number of sightings:
 
-![MISP sightings reported by zeekjs-misp](/img/blog/zeekjs-misp-sightings.png "{class='img-responsive'}")
+[Archived screenshot — MISP sightings reported by zeekjs-misp](/img/blog/zeekjs-misp-sightings.png)
 
 
 

@@ -2,7 +2,6 @@
 title: MISP 2.4.173 released with various bugfixes and improvements 
 date: 2023-07-11
 layout: post
-banner: /img/blog/dash-new.png
 ---
 
 We are pleased to announce the immediate availability of [MISP v2.4.173](https://github.com/MISP/MISP/releases/tag/v2.4.173) with a new password reset feature, along with a host of quality of life improvements and fixes.
@@ -13,7 +12,7 @@ We have added a new functionality allowing administrators to enable user self-se
 
 The feature requires the user to have a valid encryption key and the lifetime of the tokens is hard-coded to be 10 minutes. 
 
-![image](https://github.com/MISP/MISP/assets/3668672/9ca9953b-d0a6-4fdb-a262-d6481e698bd7)
+[Archived screenshot](https://github.com/MISP/MISP/assets/3668672/9ca9953b-d0a6-4fdb-a262-d6481e698bd7)
 
 # New dashboard widgets
 
@@ -24,7 +23,7 @@ The dashboard has seen another round of improvements, with various fixes and new
 
 Additionally, you can now download the raw data used to feed each widget.
 
-![image](https://github.com/MISP/MISP/assets/3668672/e91159db-00cd-407d-a302-7a0221f5179f)
+[Archived screenshot](https://github.com/MISP/MISP/assets/3668672/e91159db-00cd-407d-a302-7a0221f5179f)
 
 # Security fixes
 

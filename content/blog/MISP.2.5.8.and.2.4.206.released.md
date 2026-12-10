@@ -1,6 +1,5 @@
 ---
 title: MISP v2.4.206 and v2.5.8 Released - new workflow modules, improved graph object relationship management and many other improvements 
-banner: /img/blog/galaxy-link.png
 author:
  - MISP Project team
 date: 2025-03-19

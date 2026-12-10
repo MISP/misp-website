@@ -2,7 +2,6 @@
 title: MISP 2.4.131 released (improvements, bug fixes and major update to JavaScript dependencies)
 date: 2020-09-08
 layout: post
-banner: /img/blog/d4_sshd_widget.png
 ---
 
 # MISP 2.4.131 released

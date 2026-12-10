@@ -2,7 +2,6 @@
 title: MISP 2.4.160 released with new workflow feature, new correlation engines and many major improvements 
 date: 2022-08-08
 layout: post
-banner: /img/blog/workflow.png 
 ---
 
 We are pleased to announce the immediate availability of [MISP v2.4.160](https://github.com/MISP/MISP/releases/tag/v2.4.160). With the August summer-holiday season kicking into high gear, we have a very special release for you all, containing a long list of major new features, improvements and general quality of life improvements.
@@ -37,7 +36,7 @@ For more information, head over to the [release notes](https://github.com/MISP/m
 
 # Mermaid support for Event reports added
 
-![A screenshot in MISP in the event report to add mermaid diagrams](/img/blog/mermaid-misp.png)
+[Archived screenshot — A screenshot in MISP in the event report to add mermaid diagrams](/img/blog/mermaid-misp.png)
 
 Writing custom reports has become more and more popular, but one annoyance has been the lack of a way to depict graphs and flow charts without relying on external tools to create those (and share them as images for example). Using [Mermaid](https://mermaid-js.github.io), you now have a nifty tool to build graphs out of simple markdown directly in the event report editor.
 

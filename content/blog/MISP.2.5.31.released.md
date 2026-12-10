@@ -1,6 +1,5 @@
 ---
 title: "MISP v2.5.31 released - Stability, Synchronization Improvements & Year-End Knowledge Base Refresh"
-banner: /img/blog/uav.png
 author:
  - MISP Project team
 date: 2025-12-23

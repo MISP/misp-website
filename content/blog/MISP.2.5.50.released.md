@@ -5,7 +5,6 @@ author:
 date: 2026-10-09
 tags: ["MISP", "Threat Intelligence", "release" ]
 layout: post
-banner: /img/object-view.png
 ---
 
 MISP 2.5.50 brings a substantial set of security fixes, continued development of the **Overmind** user interface, and the consolidation of several legacy features into their modern replacements. The release also improves TAXII connectivity, object handling, event graphs, statistics, and day-to-day administration.
