@@ -45,7 +45,7 @@ We invite you to read the GitHub README page of each version to understand what 
 
 ### RPM
 
-- [MISP-RPM](https://github.com/amuehlem/MISP-RPM) - RPM Packages for MISP.
+- [MISP-RPM](https://github.com/MISP/MISP-RPM) - RPM Packages for MISP.
 
 ## License
 
