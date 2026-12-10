@@ -372,6 +372,8 @@ MISP 3.0 exists thanks to its community: everyone who tried the Early Access and
 the contributors who sent code, translations, taxonomies, galaxies and modules, and the organisations
 who share their intelligence through MISP every day.
 
+A complete updated MISP book is available in [HTML](https://circl.lu/doc/misp/), [PDF](https://circl.lu/doc/misp/book.pdf) and [ePub](https://circl.lu/doc/misp/book.epub).
+
 Report bugs and remarks as [GitHub issues](https://github.com/MISP/MISP/issues), and come and discuss
 the new version with us on [Gitter](https://gitter.im/MISP/MISP).
 
