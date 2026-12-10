@@ -81,14 +81,14 @@ geolocation or a GPX track on a map.
 MISP has always stored values as parts of events. **Value Intelligence** turns that around: every
 value gets its own page, showing everything your instance knows about it across all events. That
 includes where it occurs, who reported it, sightings, warninglist hits, relationships and enrichment
-results from misp-modules.
+results from [misp-modules](https://www.misp-project.org/modules/).
 
 The page also gives an **assessment**: a stance on the value, a signal strength, and how long the
 information is likely to stay relevant.
 
 {{<video src="/img/blog/misp-3.0/value-page.webm" title="A Value Intelligence page" >}}
 
-The **Enrichment** tab is new since the Early Access. It gathers every module's answer about the value into
+The **Enrichment** tab is new since the Early Access. It gathers every [module](https://www.misp-project.org/modules/)'s answer about the value into
 one findings table and marks what MISP already holds. A **Summary** reads the answers for you: which
 modules failed, whether the sources agree, and what the assessment made of their verdicts. Above it,
 a **timeline** puts every date the answers contain on one axis. Pick the findings that matter, then
@@ -125,7 +125,7 @@ Try a profile on a value of your choice to see straight away what it changes.
 
 The **Pivot Explorer** turns an event into an interactive graph you can pivot through. From any node
 you can pull in correlations, feeds, galaxy clusters and the other events they lead to. You can
-enrich nodes with misp-modules, and keep what you found.
+enrich nodes with [misp-modules](https://www.misp-project.org/modules/), and keep what you found.
 
 {{<video src="/img/blog/misp-3.0/pivot-explorer.webm" title="Pivoting through correlations in the Pivot Explorer" >}}
 
@@ -211,7 +211,7 @@ assessments, and it shows wherever its events and values appear.
 - **A new migration engine.** Schema changes are recorded one by one, a failed one stops the update
   and says so, and the whole upgrade from 2.5 runs in one command.
 - **PostgreSQL**, next to MariaDB and MySQL.
-- **Modules and security.** misp-modules now counts 414 modules, 264 of them added in the last 12
+- **Modules and security.** [misp-modules](https://www.misp-project.org/modules/) now counts 414 modules, 264 of them added in the last 12
   months, and more than 260 security fixes landed over the same period.
 
 ## You may have missed these in 2.5
