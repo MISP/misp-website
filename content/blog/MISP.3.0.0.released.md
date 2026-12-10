@@ -344,8 +344,8 @@ Once the 3.0 containers are up, MISP shows the upgrade page. Run the upgrade ins
 container, as `www-data`, then restart the containers:
 
 ```bash
-docker exec -it -u www-data <container_name> /var/www/MISP/app/Console/cake Admin migrationStatus
-docker exec -it -u www-data <container_name> /var/www/MISP/app/Console/cake Admin runUpgrade
+docker exec -it <container_name> /var/www/MISP/app/Console/cake Admin migrationStatus
+docker exec -it <container_name> /var/www/MISP/app/Console/cake Admin runUpgrade
 docker compose restart
 ```
 
