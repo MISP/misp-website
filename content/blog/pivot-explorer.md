@@ -2,7 +2,6 @@
 title: "Follow the lead: investigating across all your sources with the Pivot Explorer"
 description: Following up on one indicator usually means checking your events, your partners' events, feeds, galaxies and outside services one by one. The Pivot Explorer in MISP 3.0 brings the answers together on one graph.
 date: 2026-12-15
-draft: true
 layout: post
 author:
   - MISP Project team
