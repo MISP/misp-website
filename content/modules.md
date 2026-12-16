@@ -9,7 +9,7 @@ description: Search the MISP module catalogue for enrichment, import, export, wo
 
 # Extend your intelligence with MISP modules
 
-Use [misp-modules](https://github.com/MISP/misp-modules) to enrich indicators, import data, export intelligence, connect your workflows, and gather data into MISP feeds. Search by service, module name, input type, or requirement.
+Use [misp-modules](https://github.com/MISP/misp-modules) to enrich indicators, import data, export intelligence, connect your workflows, and gather data into MISP feeds. Filter by topic and module type, or search by name, service, topic, input type, or requirement.
 
 This catalogue includes the modules in the upstream source. Availability in your instance depends on installed dependencies, service credentials, and configuration. Logos come from the upstream project; modules without a logo use initials.
 

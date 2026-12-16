@@ -2,6 +2,7 @@
 """Generate the MISP module catalogue without importing upstream code (Python 3.9+)."""
 import argparse
 import ast
+from collections import Counter, defaultdict
 import io
 import json
 from pathlib import Path
@@ -13,6 +14,7 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 REPO = 'https://github.com/MISP/misp-modules'
+TOPICS = 'documentation/topics.json'
 GROUPS = {
     'expansion': 'Expansion', 'import_mod': 'Import', 'export_mod': 'Export',
     'action_mod': 'Action', 'gathering': 'Gathering',
@@ -37,13 +39,15 @@ def load_source(source=None, ref='main', timeout=30):
         if root.is_dir():
             paths = sorted((root / 'misp_modules/modules').glob('*/*.py'))
             paths += sorted((root / 'misp_modules/lib').glob('*.py'))
+            if (root / TOPICS).is_file():
+                paths.append(root / TOPICS)
             files = {p.relative_to(root).as_posix(): p.read_text(encoding='utf-8') for p in paths}
             logos = {p.name for p in (root / 'documentation/logos').glob('*') if p.is_file()}
             if (root / 'REVISION').is_file():
                 revision = (root / 'REVISION').read_text().strip()
             elif (root / '.git').exists():
                 revision = subprocess.check_output(['git', '-C', str(root), 'rev-parse', 'HEAD'], text=True).strip()
-                if subprocess.check_output(['git', '-C', str(root), 'status', '--porcelain', '--', 'misp_modules/modules', 'misp_modules/lib', 'documentation/logos'], text=True):
+                if subprocess.check_output(['git', '-C', str(root), 'status', '--porcelain', '--', 'misp_modules/modules', 'misp_modules/lib', 'documentation/logos', TOPICS], text=True):
                     revision = None
             return files, logos, revision
         raw = root.read_bytes()
@@ -60,7 +64,7 @@ def load_source(source=None, ref='main', timeout=30):
             if not member.isfile():
                 continue
             path = member.name.removeprefix('./')
-            match = re.fullmatch(r'(?:[^/]+/)?(misp_modules/modules/[^/]+/[^/]+\.py|misp_modules/lib/[^/]+\.py|documentation/logos/[^/]+)', path)
+            match = re.fullmatch(r'(?:[^/]+/)?(misp_modules/modules/[^/]+/[^/]+\.py|misp_modules/lib/[^/]+\.py|documentation/logos/[^/]+|documentation/topics\.json)', path)
             if not match:
                 continue
             if '..' in path.split('/'):
@@ -69,7 +73,7 @@ def load_source(source=None, ref='main', timeout=30):
             total += member.size
             if total > LIMIT:
                 raise ValueError('Archive metadata exceeds 64 MiB')
-            if key.startswith('documentation/'):
+            if key.startswith('documentation/logos/'):
                 logos.add(key.rsplit('/', 1)[1])
             else:
                 if key in files:
@@ -268,9 +272,26 @@ def metadata(source, filename, files=None):
     return info, attributes
 
 
+def module_topics(files):
+    """Invert the upstream introspection index, including modules with dynamic attributes."""
+    registry = json.loads(files.get(TOPICS, '{}'))
+    if not isinstance(registry, dict):
+        raise ValueError(f'{TOPICS}: expected a topic mapping')
+    by_id = defaultdict(list)
+    for topic, ids in registry.items():
+        if not topic.strip() or not isinstance(ids, list):
+            raise ValueError(f'{TOPICS}: invalid topic entry')
+        for module_id in ids:
+            if not isinstance(module_id, str) or not module_id.strip():
+                raise ValueError(f'{TOPICS}: invalid module identifier')
+            by_id[module_id].append(topic)
+    return by_id
+
+
 def catalog(files, logos, revision):
     if revision is not None and not re.fullmatch('[0-9a-f]{40}', revision):
         raise ValueError('Revision must be a full commit SHA')
+    by_id = module_topics(files)
     modules = []
     for path, source in sorted(files.items()):
         parts = path.split('/')
@@ -279,10 +300,16 @@ def catalog(files, logos, revision):
             continue
         info, attributes = metadata(source, path, files)
         slug = filename[:-3]
+        module_id = group + '/' + slug
+        topics = by_id.get(module_id, attributes.get('topics', []))
+        if not isinstance(topics, list) or any(not isinstance(t, str) or not t.strip() for t in topics):
+            raise ValueError(f'{path}: invalid topics')
+        if topics:
+            attributes = dict(attributes, topics=sorted(dict.fromkeys(topics), key=str.casefold))
         logo = info.get('logo', '')
         if logo and (Path(logo).name != logo or logo not in logos):
             logo = ''
-        modules.append({'id': group + '/' + slug, 'slug': slug, 'category': group,
+        modules.append({'id': module_id, 'slug': slug, 'category': group,
                         'name': info.get('name') or slug, 'description': info.get('description') or 'See source for module details.',
                         'metadata': info, 'attributes': attributes,
                         'source': REPO + '/blob/' + (revision or 'main') + '/' + path,
@@ -301,10 +328,14 @@ def escape(value):
 def render(data):
     e = escape
     counts = {key: sum(m['category'] == key for m in data['modules']) for key in GROUPS}
+    topics = Counter(t for m in data['modules'] for t in m['attributes'].get('topics', []))
     parts = ['<!-- Generated by scripts/update_modules.py; do not edit. -->',
              '<section class="module-catalog" aria-label="MISP module catalogue">',
-             '<div class="module-toolbar" hidden><label>Search modules<input type="search" class="module-search" placeholder="Name, service, input type, requirement…"></label><label>Module type<select class="module-type"><option value="">All types</option>']
+             '<div class="module-toolbar" hidden><label>Search modules<input type="search" class="module-search" placeholder="Name, service, topic…"></label><label>Module type<select class="module-type"><option value="">All types</option>']
     parts.extend(f'<option value="{key}">{label} ({counts[key]})</option>' for key, label in GROUPS.items())
+    if topics:
+        parts.append('</select></label><label>Topic<select class="module-topic"><option value="">All topics</option>')
+        parts.extend(f'<option value="{e(t)}">{e(t)} ({topics[t]})</option>' for t in sorted(topics, key=str.casefold))
     parts.extend(['</select></label><button type="button" class="module-reset">Reset</button></div>',
                   f'<p class="module-count" role="status" aria-live="polite">{data["count"]} modules</p>',
                   '<noscript><p>All modules are shown. Enable JavaScript to search and filter.</p></noscript>',
@@ -318,6 +349,9 @@ def render(data):
         if m['logo']:
             parts.append(f'<img src="{e(m["logo"])}" alt="" loading="lazy" referrerpolicy="no-referrer">')
         parts.append(f'</div><div><span class="module-badge">{GROUPS[m["category"]]}</span><h2>{e(m["name"])}</h2><code>{e(m["slug"])}</code></div></div><p class="module-description">{e(m["description"])}</p>')
+        if m['attributes'].get('topics'):
+            labels = ''.join(f'<li>{e(t)}</li>' for t in m['attributes']['topics'])
+            parts.append(f'<ul class="module-topics" aria-label="Topics">{labels}</ul>')
         parts.append('<details><summary>Module details</summary><dl>')
         for key in ('note', 'module-type', 'input', 'output', 'requirements', 'features', 'references', 'author', 'version'):
             value = info.get(key) or m['attributes'].get(key)

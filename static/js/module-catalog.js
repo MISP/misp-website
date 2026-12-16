@@ -6,13 +6,20 @@
     const toolbar = catalog.querySelector('.module-toolbar');
     const search = catalog.querySelector('.module-search');
     const type = catalog.querySelector('.module-type');
+    const topic = catalog.querySelector('.module-topic');
     const cards = Array.from(catalog.querySelectorAll('.module-card'));
-    const indexed = cards.map(card => ({card, text: normalize(card.dataset.search)}));
+    const indexed = cards.map(card => ({
+      card,
+      text: normalize(card.dataset.search),
+      topics: Array.from(card.querySelectorAll('.module-topics li'), label => label.textContent)
+    }));
     function update() {
       const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
       let count = 0;
-      indexed.forEach(({card, text}) => {
-        const matches = (!type.value || type.value === card.dataset.type) && terms.every(term => text.includes(term));
+      indexed.forEach(({card, text, topics}) => {
+        const matches = (!type.value || type.value === card.dataset.type) &&
+          (!topic?.value || topics.includes(topic.value)) &&
+          terms.every(term => text.includes(term));
         card.hidden = !matches;
         if (matches) count++;
       });
@@ -22,9 +29,11 @@
     toolbar.hidden = false;
     search.addEventListener('input', update);
     type.addEventListener('change', update);
+    topic?.addEventListener('change', update);
     catalog.querySelector('.module-reset').addEventListener('click', () => {
       search.value = '';
       type.value = '';
+      if (topic) topic.value = '';
       update();
       search.focus();
     });

@@ -247,15 +247,56 @@ moduleinfo = {"name": TYPES[0] if "enrich" != "pivot" else unknown_call(),
             with self.subTest(expression=expression), self.assertRaisesRegex(ValueError, 'non-literal moduleinfo'):
                 m.metadata('TYPES = ["domain"]\nmoduleinfo = {"name": ' + expression + '}', 'unsafe.py')
 
+    def test_topics_are_matched_by_type_and_slug_and_counted_once(self):
+        files = {
+            'misp_modules/modules/expansion/test.py': self.source(),
+            'misp_modules/modules/action_mod/test.py': self.source() + 'mispattributes = dynamic()\n',
+            'misp_modules/modules/import_mod/test.py': self.source(),
+            'documentation/topics.json': json.dumps({
+                'Shared': ['expansion/test', 'action_mod/test', 'action_mod/test'],
+                'Audit logs': ['action_mod/test'],
+            }),
+        }
+        data = m.catalog(files, set(), None)
+        attrs = {item['id']: item['attributes'] for item in data['modules']}
+        self.assertEqual(attrs['action_mod/test']['topics'], ['Audit logs', 'Shared'])
+        self.assertIn('computed dynamically', attrs['action_mod/test']['note'])
+        self.assertEqual(attrs['expansion/test'], {'input': ['ip-src'], 'topics': ['Shared']})
+        self.assertNotIn('topics', attrs['import_mod/test'])
+        page = m.render(data)
+        self.assertIn('<option value="Shared">Shared (2)</option>', page)
+        self.assertIn('<li>Audit logs</li><li>Shared</li>', page)
+        self.assertEqual(page.count('<li>Shared</li>'), 2)
+        self.assertEqual(page.count('class="module-card"'), 3)
+
+    def test_static_topic_fallback_and_escaping(self):
+        path = 'misp_modules/modules/expansion/test.py'
+        self.assertNotIn('class="module-topic"', m.render(m.catalog({path: self.source()}, set(), None)))
+        source = self.source() + 'mispattributes = {"topics": ["A & <B> {{test}}"]}\n'
+        page = m.render(m.catalog({path: source}, set(), None))
+        label = 'A &amp; &lt;B&gt; &#123;&#123;test&#125;&#125;'
+        self.assertIn(f'<li>{label}</li>', page)
+        self.assertIn(f'<option value="{label}">{label} (1)</option>', page)
+        self.assertIn(f'&quot;topics&quot;: [&quot;{label}&quot;]', page)
+
+    def test_invalid_topics_fail(self):
+        path = 'misp_modules/modules/expansion/test.py'
+        for registry in ([], {'': ['expansion/test']}, {'Logs': 'expansion/test'}, {'Logs': [None]}):
+            with self.subTest(registry=registry), self.assertRaisesRegex(ValueError, 'topics.json'):
+                m.catalog({path: self.source(), 'documentation/topics.json': json.dumps(registry)}, set(), None)
+        with self.assertRaisesRegex(ValueError, 'invalid topics'):
+            m.catalog({path: self.source() + 'mispattributes = {"topics": "Logs"}'}, set(), None)
+
     def test_directory_snapshot_includes_metadata_helpers(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
+            m.write(root / 'documentation/topics.json', '{"Firewalls": ["export_mod/cisco_asa_export"]}')
             for path, source in {self.helper_path: self.helper_source,
                                  'misp_modules/modules/export_mod/cisco_asa_export.py': self.helper_module}.items():
                 m.write(root / path, source)
             files, logos, revision = m.load_source(root)
             self.assertIn(self.helper_path, files)
-            self.assertEqual(m.catalog(files, logos, revision)['count'], 1)
+            self.assertEqual(m.catalog(files, logos, revision)['modules'][0]['attributes']['topics'], ['Firewalls'])
 
     def test_html_and_hugo_are_escaped(self):
         data = m.catalog({'misp_modules/modules/expansion/test.py': self.source('<script>{{ dangerous }}</script>')}, set(), None)
@@ -276,6 +317,7 @@ moduleinfo = {"name": TYPES[0] if "enrich" != "pivot" else unknown_call(),
                 path = Path(tmp) / 'snapshot.tar.gz'
                 with tarfile.open(path, 'w:gz') as archive:
                     for name, source in {self.helper_path: self.helper_source,
+                                         'documentation/topics.json': '{"Firewalls": ["export_mod/cisco_asa_export"]}',
                                          'misp_modules/modules/export_mod/cisco_asa_export.py': self.helper_module}.items():
                         raw = source.encode()
                         member = tarfile.TarInfo(prefix + name)
@@ -283,7 +325,7 @@ moduleinfo = {"name": TYPES[0] if "enrich" != "pivot" else unknown_call(),
                         archive.addfile(member, io.BytesIO(raw))
                 files, logos, revision = m.load_source(path)
                 self.assertIn(self.helper_path, files)
-                self.assertEqual(m.catalog(files, logos, revision)['count'], 1)
+                self.assertEqual(m.catalog(files, logos, revision)['modules'][0]['attributes']['topics'], ['Firewalls'])
 
     def test_determinism_and_no_timestamp_churn(self):
         files = {'misp_modules/modules/expansion/test.py': self.source()}

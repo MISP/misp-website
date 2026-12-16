@@ -246,6 +246,12 @@ positional arguments and constants defined in the helper module.
 Helper source is read from the same snapshot; it is never imported or executed.
 Gathering modules can declare feed output and parameter schemas in a static
 `introspection()` return value.
+
+The generator reads `documentation/topics.json` from the same snapshot and
+matches modules by type and slug. It falls back to static `mispattributes.topics`
+for modules missing from the index. The download includes these labels in
+`attributes.topics`. Modules without topics remain visible under All topics.
+
 Newly introduced dynamic metadata causes an explicit error
 instead of silently omitting modules. Dynamic optional input/output declarations
 are marked explicitly with a link to their source.
@@ -257,9 +263,9 @@ python3 scripts/update_modules.py --output /tmp/module-preview
 ```
 
 Open `modules.html` in that directory. The responsive cards include names,
-descriptions, categories, requirements, inputs/outputs, authors and source links.
+descriptions, categories, topics, requirements, inputs/outputs, authors and source links.
 Search is case/accent insensitive and matches all space-separated terms; it can
-be combined with the type filter. All cards and details are available without
+be combined with the type and topic filters. All cards and details are available without
 JavaScript. Logos use HTTPS URLs pinned to the same upstream revision, with
 initials on missing or failed images. They require access to
 `raw.githubusercontent.com`; no visitor search data is sent to any service.
