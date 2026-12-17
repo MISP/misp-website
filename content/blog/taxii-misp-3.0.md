@@ -1,6 +1,6 @@
 ---
 title: "Testing TAXII 2.1 sharing end to end with MISP 3.0"
-description: "Push a test event from MISP 3.0 to OpenTAXII, then use cabby to check exactly what your sharing partner can read."
+description: "If your tool can only poll a TAXII collection, use OpenTAXII and cabby to check which indicators it can read from MISP 3.0."
 date: 2026-12-17
 layout: post
 author:
@@ -10,14 +10,20 @@ banner: /img/blog/taxii/push.png
 banner_alt: "The Actions menu for a test server in MISP 3.0 shows the option to push all filtered data to the TAXII server."
 ---
 
-Your MISP instance has finished pushing an event to a TAXII 2.1 server. The event contains two
-domains. You marked one for detection and kept the other for context. Which ones can your
-sharing partner see?
+**[Native MISP synchronisation](https://circl.lu/doc/misp/sharing/) is the foundation of
+intelligence sharing between MISP instances.** It lets partners exchange events and updates
+with their context, while respecting distribution settings and sharing groups.
+When integrating a tool that supports the [MISP REST API](https://circl.lu/doc/misp/automation/),
+use the API to work directly with MISP data.
 
-You can test **TAXII 2.1** sharing end to end with software maintained by the MISP Project.
-MISP 3.0’s built-in connector pushes STIX 2.1 objects to a private collection on OpenTAXII.
-You can then use cabby to read that collection with the same permissions as your partner,
-without giving them access to MISP.
+Where does **TAXII 2.1** fit? Some tools cannot use the MISP REST API and offer only a
+limited TAXII connector. A detection tool, for example, might poll a collection and accept
+only a few types of STIX indicator patterns. MISP 3.0 can push selected data to a private
+OpenTAXII collection that the tool can read without direct access to MISP.
+
+Suppose your event contains two domains. You marked one for detection and kept the other
+for context. Which ones can the tool see? We’ll use cabby to check what the collection
+contains, then verify which patterns the tool accepts.
 
 ## What’s new for TAXII 2.1
 
@@ -77,16 +83,17 @@ is absent from every one of them.
 This second check matters because MISP can also export reports, identities and relationships.
 A type filter can select an event without excluding everything else in it.
 
-Once the contents match what you intended to share, connect your client. Add another approved
+Once the contents match what you intended to share, connect your tool. Add another approved
 test domain, republish the event and push again. Check that the new pattern appears in
-OpenTAXII, then check the client’s next poll for ingestion errors.
+OpenTAXII. After the tool’s next poll, check its ingestion logs or indicator list to confirm
+that it accepted the pattern. Repeat this check for each indicator type you plan to share.
 
 ## Support for legacy TAXII 1.x deployments
 
 If you still exchange TAXII 1.0 or 1.1 messages, we continue to maintain that support in
 OpenTAXII and cabby. Our fork of libtaxii, [misp-libtaxii 1.3.0](https://pypi.org/project/misp-libtaxii/),
-handles the XML messages used by these older protocols. For new integrations, we recommend
-TAXII 2.1.
+handles the XML messages used by these older protocols. For new integrations that require
+TAXII, we recommend version 2.1.
 
 ## Tell us how it went
 
