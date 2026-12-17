@@ -1,36 +1,44 @@
 ---
-title: "Testing TAXII sharing end to end with MISP 3.0"
-description: "The MISP Project now maintains OpenTAXII, cabby and libtaxii. Here’s how to check which indicators reach a TAXII collection and what your sharing partner can read."
+title: "Testing TAXII 2.1 sharing end to end with MISP 3.0"
+description: "Push a test event from MISP 3.0 to OpenTAXII, then use cabby to check exactly what your sharing partner can read."
 date: 2026-12-17
 layout: post
 author:
   - MISP Project team
-tags: ["MISP", "MISP v3", "TAXII", "STIX", "OpenTAXII", "release"]
+tags: ["MISP", "MISP v3", "TAXII", "TAXII 2.1", "STIX", "OpenTAXII", "release"]
 banner: /img/blog/taxii/push.png
 banner_alt: "The Actions menu for a test server in MISP 3.0 shows the option to push all filtered data to the TAXII server."
 ---
 
-Your MISP instance has finished pushing an event to a TAXII server. The event contains two
+Your MISP instance has finished pushing an event to a TAXII 2.1 server. The event contains two
 domains. You marked one for detection and kept the other for context. Which ones can your
 sharing partner see?
 
-You can now test the whole exchange with tools we maintain at the MISP Project. On 16 December
-we released three updates that cover both TAXII 2.1 and existing TAXII 1.x deployments.
+You can test **TAXII 2.1** sharing end to end with software maintained by the MISP Project.
+MISP 3.0’s built-in connector pushes STIX 2.1 objects to a private collection on OpenTAXII.
+You can then use cabby to read that collection with the same permissions as your partner,
+without giving them access to MISP.
 
-- [OpenTAXII 1.1.0](https://github.com/MISP/OpenTAXII) is the server. It supports TAXII 1.x
-  and 2.1. You can now limit how many versions of each object a collection keeps and resume
-  interrupted transfers between TAXII 2.1 servers.
-- [misp-cabby 1.1.0](https://github.com/MISP/cabby) is our Python client for TAXII 1.x.
-  You can use it to discover services and poll collections on an existing server.
-- [misp-libtaxii 1.3.0](https://github.com/MISP/libtaxii) is the Python library that cabby
-  and OpenTAXII use to handle TAXII 1.x messages.
+## What’s new for TAXII 2.1
+
+On 16 December we released new versions of the **MISP-maintained forks** of
+[OpenTAXII](https://github.com/MISP/OpenTAXII), [cabby](https://github.com/MISP/cabby)
+and [libtaxii](https://github.com/MISP/libtaxii). Look for the `misp-` prefix on PyPI
+to install the MISP versions.
+
+- **[misp-opentaxii 1.1.0](https://pypi.org/project/misp-opentaxii/)** lets you limit how
+  many versions of each object a collection keeps. When a remote TAXII 2.1 server times out
+  during synchronisation, the transfer tool retries with a smaller page and keeps its place.
+  You can also resume an interrupted transfer using the server’s pagination token.
+- **[misp-cabby 1.1.0](https://pypi.org/project/misp-cabby/)** includes the
+  [`taxii-21` command and `cabby.Client` Python API](https://misp.github.io/cabby/taxii21.html).
+  Use either to discover API roots, list collections and retrieve STIX objects.
 
 ## Test a TAXII 2.1 feed with two domains
 
 The [TAXII chapter in misp-book](https://circl.lu/doc/misp/taxii/) walks you through the
 complete MISP 3.0 integration, from installing OpenTAXII and configuring HTTPS to checking
 the first poll in Taegis XDR. You can use the same setup with another TAXII 2.1 client.
-For this test, MISP’s built-in connector sends STIX 2.1 objects directly to OpenTAXII.
 
 1. **Start with an empty, private collection.** Give MISP a write-only account and the
    client a separate read-only account. [Check both accounts](https://circl.lu/doc/misp/taxii/#check-access-before-pushing)
@@ -45,14 +53,27 @@ For this test, MISP’s built-in connector sends STIX 2.1 objects directly to Op
 
 ![The Actions menu for the Taegis test server in MISP 3.0.](/img/blog/taxii/push.png "Publishing the event and pushing it to OpenTAXII are separate steps. Screenshot from the [MISP User Guide](https://circl.lu/doc/misp/taxii/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).")
 
-Now [read the collection with the client’s account](https://circl.lu/doc/misp/taxii/#read-the-collection-as-the-consumer).
-You should see one STIX indicator pattern.
+### Read the collection with the MISP version of cabby
+
+The guide shows how to [read the collection with curl](https://circl.lu/doc/misp/taxii/#read-the-collection-as-the-consumer).
+To do the same check with cabby, install `misp-cabby` in a Python 3.11 or newer virtual
+environment. In the shell where you ran the guide’s access checks, `$root` is the API root
+URL and `$cid` is the collection UUID. Each command prompts for the read-only account’s password.
+
+```bash
+taxii-21 "$root" --user taegis-read objects "$cid" --match type=indicator |
+    jq -r '.objects[]?.pattern'
+taxii-21 "$root" --user taegis-read objects "$cid" | jq .
+```
+
+The first command should print one STIX indicator pattern.
 
 ```text
 [domain-name:value = 'taxii-check.example']
 ```
 
-Look through **all the returned objects** for `context-only.example`. It should be absent.
+The second command shows **all the returned objects**. Check that `context-only.example`
+is absent from every one of them.
 This second check matters because MISP can also export reports, identities and relationships.
 A type filter can select an event without excluding everything else in it.
 
@@ -60,9 +81,16 @@ Once the contents match what you intended to share, connect your client. Add ano
 test domain, republish the event and push again. Check that the new pattern appears in
 OpenTAXII, then check the client’s next poll for ingestion errors.
 
+## Support for legacy TAXII 1.x deployments
+
+If you still exchange TAXII 1.0 or 1.1 messages, we continue to maintain that support in
+OpenTAXII and cabby. Our fork of libtaxii, [misp-libtaxii 1.3.0](https://pypi.org/project/misp-libtaxii/),
+handles the XML messages used by these older protocols. For new integrations, we recommend
+TAXII 2.1.
+
 ## Tell us how it went
 
-Which TAXII client did you try? Did it accept the patterns you expected? We welcome bug reports
+Which TAXII 2.1 client did you try? Did it accept the patterns you expected? We welcome bug reports
 and ideas for improving the tools and the guide. Open an issue for
 [OpenTAXII](https://github.com/MISP/OpenTAXII/issues), [cabby](https://github.com/MISP/cabby/issues),
 [the MISP connector](https://github.com/MISP/MISP/issues) or
@@ -76,7 +104,8 @@ indicators or credentials.
 ## Release notes
 
 Expand each release below to read the notes from 16 December 2026. All three projects
-now support Python 3.11 through 3.15.
+now support Python 3.11 through 3.15. The cabby announcement focuses on legacy TAXII 1.x
+support. The same release also includes the TAXII 2.1 client used above.
 
 <details>
 <summary><strong>OpenTAXII v1.1.0 released with major improvements</strong></summary>
