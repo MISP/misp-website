@@ -21,7 +21,9 @@ links to clusters in other galaxies.
 
 **You can use all of this data directly in MISP.** For example, you can attach
 a threat actor cluster to an event or a malware cluster to a file hash attribute.
-When you share the event, other analysts can see that context alongside the indicators.
+The [MISP Book’s guide to galaxies and clusters](https://circl.lu/doc/misp/galaxy/#galaxy-attachments)
+shows how to find a cluster, attach it and choose whether to keep that context
+local or make it available for sharing with the event.
 
 The public website complements MISP. If a colleague doesn’t use MISP, you can
 send them a link to a cluster or graph. They can explore the same public data
