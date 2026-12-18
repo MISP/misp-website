@@ -13,13 +13,19 @@ banner_alt: "The Surveillance Vendor graph shows eight blue vendor nodes and one
 The new version of the **[MISP Galaxy website](https://misp-galaxy.org/)** is online.
 You can now search across galaxies and explore more than 66,000 relationships
 on an interactive graph powered by [Pivotick](https://github.com/Pivotick/Pivotick).
-The site is static. Search and graph exploration run in your browser, so you
-don’t need a MISP account or an installation of your own.
 
 A [galaxy]({{< relref "MISP-galaxy-101.md#concepts" >}}) groups entries of the
 same kind, such as surveillance vendors or threat actors. Each entry is called a
 **cluster**. Alongside its name, aliases and references, a cluster can include
 links to clusters in other galaxies.
+
+**You can use all of this data directly in MISP.** For example, you can attach
+a threat actor cluster to an event or a malware cluster to a file hash attribute.
+When you share the event, other analysts can see that context alongside the indicators.
+
+The public website complements MISP. If a colleague doesn’t use MISP, you can
+send them a link to a cluster or graph. They can explore the same public data
+in their browser without an account or an installation of their own.
 
 ## Why is there a threat actor in a graph of vendors?
 
