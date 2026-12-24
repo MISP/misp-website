@@ -1,8 +1,7 @@
 ---
 title: "Before there is an event: keeping an investigation in the MISP workspace"
 description: Early leads often end up in a text file, because it's too soon to create an event. The workspace in MISP 3.0 gives them a place, together with the reasons you kept them, until you know what you have.
-date: 2026-12-16
-draft: true # TODO before publishing: update the Pivot Explorer post link (search for TODO below)
+date: 2026-12-24
 layout: post
 author:
   - MISP Project team
@@ -28,8 +27,8 @@ hit to event. The proxy log is made up, but the domain, the lookups and the matc
 
 A workspace is simply the [**collection**](https://www.circl.lu/doc/misp/collections/) you are working in
 right now. The navigation bar always shows which one it is, and a click opens it in a dock beside the
-page you're reading. New collections are visible to your organisation only, so you can be wrong in
-peace.
+page you're reading. By default, only your organisation can see a new collection, so you can be
+wrong in peace.
 
 It holds two kinds of things. The first is what MISP already has: events, attributes, objects and
 galaxy clusters. These stay where they are, and the workspace points to them. The second is what
@@ -82,9 +81,9 @@ shows what just arrived.
 
 {{<video src="/img/blog/workspace/enrich-and-collect.webm" title="Passive DNS leads to an address MISP already knows, and to the report behind it" >}}
 
-We took the short road here. If you want to go further from any of these, the workspace opens in the
-Pivot Explorer, and [our post about it]({{< relref "pivot-explorer.md" >}}) shows what it can do.
-<!-- TODO before publishing: update the "our post about it" link to the published Pivot Explorer post. -->
+To follow any of these leads further, open the **Pivot Explorer** tab in your collection.
+Our [Pivot Explorer walkthrough]({{< relref "pivot-explorer.md" >}}) shows how to follow a domain
+from one report to others that mention the same threat actor.
 
 ## Keep the reasoning, not just the indicators
 
