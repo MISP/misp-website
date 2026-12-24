@@ -237,6 +237,7 @@ These tools are developed by their respective communities or vendors. Check upst
 | [EclecticIQ](https://www.eclecticiq.com/) | Threat intelligence platform; consult the vendor's current MISP connector documentation. |
 | [Hybrid Analysis](https://www.hybrid-analysis.com/) | Analysis reports and intelligence export in MISP format. |
 | [Joe Sandbox](https://www.joesecurity.org/) | Sandbox analysis with MISP-format output and integration. |
+| [HC IntelLab MISP connector](https://github.com/hellocyberlab/misp-connector-hc-intellab) | Syncs the threat actors, malware, indicators and analyst notes a team shares through an HC IntelLab Data API (STIX 2.1) into MISP, as one event per entity: typed attributes with the IDS flag on network and file indicators, MITRE ATT&CK galaxy tags, and the notes in an event report. Incremental, with updates that keep what analysts add in MISP; events are created unpublished for your organisation only by default. Open source (MIT); the Data API needs an HC IntelLab Enterprise or On-Prem plan. |
 
 #### SIEM, detection, and hunting
 
