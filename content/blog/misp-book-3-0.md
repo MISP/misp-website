@@ -7,7 +7,7 @@ author:
   - MISP Project team
 tags: ["MISP", "MISP v3", "Documentation", "Training", "release"]
 banner: /img/blog/misp-book-3-0/banner.jpg
-banner_alt: "The MISP Book, MISP 3.0 edition, with a gold bookmark surrounded by snowflakes and stars."
+banner_alt: "The MISP Book, MISP 3.0 edition, with a Pivot Explorer graph on the cover and a network of snowflakes behind it."
 banner_caption: "The MISP User Guide is available online, as a PDF and as an EPUB."
 ---
 
@@ -49,6 +49,7 @@ Thank you to everyone who wrote a chapter, tested an exercise or spotted a
 missing step. [Corrections and contributions](https://circl.lu/doc/misp/contributing/)
 are always welcome. **Happy holidays and happy sharing!**
 
-*Cover and screenshots by the MISP Project and contributors, from the
-[MISP User Guide](https://circl.lu/doc/misp/#license). The screenshots and
-the banner featuring the cover are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*The banner pairs the [MISP User Guide](https://circl.lu/doc/misp/#license)
+cover with a screenshot from our [Pivot Explorer walkthrough]({{< relref "pivot-explorer.md" >}}).
+The banner and the two screenshots from the guide are by the MISP Project
+and contributors, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
