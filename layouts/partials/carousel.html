@@ -4,14 +4,27 @@
     <div class="homepage owl-carousel">
       {{ range sort hugo.Data.carousel "weight" }}
       {{ $slide := . }}
+      {{ $eyebrow := .eyebrow }}
+      {{ $url := .url }}
+      {{ if .latest_misp_release }}
+        {{/* The release tag also covers modules, books and other projects. */}}
+        {{ range (where site.RegularPages "Section" "blog").ByDate.Reverse }}
+          {{ $match := findRESubmatch `(?i)^MISP\.(\d+\.\d+\.\d+)\.released?$` .File.ContentBaseName }}
+          {{ if $match }}
+            {{ $eyebrow = printf "%s · MISP %s" $slide.eyebrow (index $match 0 1) }}
+            {{ $url = .RelPermalink }}
+            {{ break }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
       <article class="home-hero">
         <div class="home-hero__content">
-          {{ with .eyebrow }}<p class="home-hero__eyebrow">{{ . }}</p>{{ end }}
+          {{ with $eyebrow }}<p class="home-hero__eyebrow">{{ . }}</p>{{ end }}
           <h1>{{ .title }}</h1>
           <div class="home-hero__description">{{ .description | safeHTML }}</div>
-          {{ if or .url .secondary_url }}
+          {{ if or $url .secondary_url }}
           <div class="home-hero__actions">
-            {{ with .url }}<a class="btn btn-template-main home-hero__primary" href="{{ . | relURL }}">{{ $slide.button_label | default "Learn more" }}</a>{{ end }}
+            {{ with $url }}<a class="btn btn-template-main home-hero__primary" href="{{ . | relURL }}">{{ $slide.button_label | default "Learn more" }}</a>{{ end }}
             {{ with .secondary_url }}<a class="home-hero__secondary" href="{{ . | relURL }}">{{ $slide.secondary_label | default "Explore MISP" }} <span aria-hidden="true">&rarr;</span></a>{{ end }}
           </div>
           {{ end }}
