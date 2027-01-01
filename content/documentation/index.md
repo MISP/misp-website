@@ -16,7 +16,7 @@ MISP Install guides (stock install instructions for getting a base MISP system r
 ### MISP galaxy, objects and taxonomies documentation
 
 - [MISP galaxy](https://github.com/MISP/misp-galaxy) clusters are documented and available in [HTML format](/galaxy.html) or [PDF format](/galaxy.pdf).
-- [MISP objects](https://github.com/MISP/misp-objects) are documented and available in [HTML format](/objects.html) or [PDF format](/objects.pdf).
+- Browse [MISP object templates](/objects/) and [relationship types](/objects/relationships/), or read the [HTML](/objects.html) or [PDF](/objects.pdf) reference.
 - [MISP taxonomies](https://github.com/MISP/misp) are documented and available in [HTML format](/taxonomies.html) or [PDF format](/taxonomies.pdf).
 
 ### MISP warning lists

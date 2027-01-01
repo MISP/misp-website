@@ -138,6 +138,39 @@ deployment uses the existing website workflow.
 
 Generator checks can be run with `python3 -m unittest discover -s tests`.
 
+## Updating MISP objects and relationships
+
+The **Data Models** menu links to the template catalogue at `/objects/` and the
+relationship catalogue at `/objects/relationships/`. Refresh both together from
+[MISP/misp-objects](https://github.com/MISP/misp-objects) with Python 3.9+ and
+its standard library.
+
+```sh
+python3 scripts/update_objects.py --website-root .
+python3 -m unittest discover -s tests
+hugo server
+```
+
+The updater resolves `main` to a commit and reads every
+`objects/*/definition.json` and `relationships/definition.json` from that
+revision. Use `--ref <commit-or-tag>` to pin a revision or `--source <path>` for
+a local checkout or a repository `.tar.gz` archive. Local imports omit the
+revision. HTTPS requests default to a 30-second timeout, adjustable with
+`--timeout`. Invalid definitions or broken opposite links stop the update
+before it replaces the previous snapshot.
+
+Review and commit **`assets/data/objects.json`** after each refresh. Hugo uses
+`content/objects/_content.gotmpl` to generate a page for each template, with
+lowercase URLs such as `/objects/domain-ip/`. The catalogue download at
+`/data/objects.json` and the individual `definition.json` downloads preserve
+the original names, field casing and relationship spellings. The existing
+`/objects.html` and `/objects.pdf` references are maintained separately.
+
+Both catalogues are readable without JavaScript. With JavaScript, searches and
+filters are saved in the URL. Select a MISP attribute type on a template page
+to find other templates using that type. Relationship links follow only
+opposites declared upstream.
+
 ## Updating the taxonomy catalogue
 
 The datamodels taxonomy section is generated from all `machinetag.json` files in

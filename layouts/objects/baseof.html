@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+<head>
+  {{ partial "headers.html" . }}
+  {{ partial "custom_headers.html" . }}
+  <link href="{{ "css/object-catalog.css" | relURL }}" rel="stylesheet">
+  {{ if not .Params.objectkey }}<script src="{{ "js/object-catalog.js" | relURL }}" defer></script>{{ end }}
+</head>
+<body>
+<div id="all">
+  {{ partial "top.html" . }}
+  {{ partial "nav.html" . }}
+
+  {{ $snapshot := resources.Get "data/objects.json" }}
+  {{ $data := $snapshot | transform.Unmarshal }}
+  {{ $relations := eq .Layout "relationships" }}
+  {{ $source := $data.repository }}
+  {{ $download := $snapshot.RelPermalink }}
+  {{ $label := "Catalogue JSON" }}
+  {{ if or $relations .Params.objectkey }}
+    {{ $definition := $data.relationships }}
+    {{ $path := "relationships" }}
+    {{ with .Params.objectkey }}
+      {{ $definition = index $data.objects . }}
+      {{ $path = printf "objects/%s" $definition.name }}
+    {{ end }}
+    {{ $file := resources.FromString (printf "objects/%s/definition.json" (default "relationships" .Params.objectkey)) (jsonify (dict "indent" "  ") $definition) }}
+    {{ $download = $file.RelPermalink }}
+    {{ $label = "Definition JSON" }}
+    {{ with $data.revision }}{{ $source = printf "%s/blob/%s/%s/definition.json" $data.repository . $path }}{{ end }}
+  {{ else }}
+    {{ with $data.revision }}{{ $source = printf "%s/tree/%s" $data.repository . }}{{ end }}
+  {{ end }}
+
+  <main class="objects" id="content">
+    {{ if not .Params.objectkey }}<a class="objects-top" hidden href="#all">↑ Back to top</a>{{ end }}
+    <header class="objects-header">
+      <div class="container">
+        <div class="objects-heading">
+          <div>
+            {{ with .Params.objectkey }}<a class="objects-back" href="{{ "objects/" | relURL }}">← All object templates</a>{{ end }}
+            <h1>{{ .Title }}</h1>
+          </div>
+          <div class="objects-links">
+            <a href="{{ $source }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+            <a href="{{ $download }}" download><i class="fas fa-download" aria-hidden="true"></i> {{ $label }}</a>
+          </div>
+        </div>
+        <nav class="objects-tabs" aria-label="MISP Objects">
+          <a href="{{ "objects/" | relURL }}" {{ if .IsSection }}aria-current="page"{{ else if .Params.objectkey }}aria-current="true"{{ end }}>
+            <i class="fas fa-cubes" aria-hidden="true"></i> Object templates <span>{{ len $data.objects }}</span>
+          </a>
+          <a href="{{ "objects/relationships/" | relURL }}" {{ if $relations }}aria-current="page"{{ end }}>
+            <i class="fas fa-project-diagram" aria-hidden="true"></i> Relationship types <span>{{ len $data.relationships.values }}</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <div class="container">
+      {{ .Content }}
+      {{ block "main" (dict "page" . "data" $data) }}{{ end }}
+      <footer class="objects-source">
+        <a href="{{ $data.repository }}">MISP/misp-objects</a>
+        {{ with $data.revision }} · Revision <a href="{{ $data.repository }}/commit/{{ . }}">{{ substr . 0 12 }}</a>{{ end }}
+        · <a href="{{ $data.repository }}/blob/main/LICENSE.md">Data licence</a>
+      </footer>
+    </div>
+  </main>
+  {{ partial "footer.html" . }}
+</div>
+{{ partial "scripts.html" . }}
+</body>
+</html>

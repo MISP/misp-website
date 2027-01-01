@@ -819,12 +819,13 @@ The MISP format is described as Internet-Draft in [misp-rfc](https://github.com/
 
 ## MISP objects
 
-MISP objects are in addition to MISP attributes to allow advanced combinations of attributes. The creation of these objects
-and their associated attributes are based on real cyber security use-cases and existing practices in information sharing.
-MISP objects are standardised under a simple templating format and are automatically available in MISP. A series of relationships
-are also defined along with the objects which can be used to create relationships between objects.
+MISP objects group related attributes into a single record. For example, the
+[domain-ip template](/objects/domain-ip/) connects a domain or hostname with an IP address and the time it was observed.
 
-The objects available can be [browsed via the web site](/objects.html) or downloaded as [PDF](/objects.pdf) or directly via the MISP software.
+[Browse object templates](/objects/) to see their attributes and requirements, or
+[explore relationship types](/objects/relationships/) to see how objects can refer to one another.
+
+The full reference is also available in [HTML](/objects.html) and [PDF](/objects.pdf).
 
 ## MISP Taxonomies
 
