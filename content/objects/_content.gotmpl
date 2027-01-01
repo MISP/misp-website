@@ -1,0 +1,11 @@
+{{- /* Generate permanent pages without checking in hundreds of Markdown files. */ -}}
+{{- $data := resources.Get "data/objects.json" | transform.Unmarshal -}}
+{{- range $slug, $object := $data.objects -}}
+  {{- $.AddPage (dict
+    "path" $slug
+    "build" (dict "list" "local" "render" "always")
+    "title" $object.name
+    "description" $object.description
+    "params" (dict "objectkey" $slug)
+  ) -}}
+{{- end -}}

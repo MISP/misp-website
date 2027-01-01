@@ -1,0 +1,47 @@
+{{ define "main" }}
+  {{ $obj := index .data.objects .page.Params.objectkey }}
+  <div class="object-meta">
+    <span class="object-tag">{{ index $obj "meta-category" }}</span>
+    <span>Version {{ $obj.version }}</span>
+    <span>UUID <code>{{ $obj.uuid }}</code></span>
+  </div>
+  <p>{{ $obj.description }}</p>
+  {{ if or $obj.required $obj.requiredOneOf }}
+    <div class="object-rules">
+      {{ with $obj.required }}<p><strong>Required</strong> {{ delimit . ", " | print }}</p>{{ end }}
+      {{ with $obj.requiredOneOf }}<p><strong>At least one of</strong> {{ delimit . ", " | print }}</p>{{ end }}
+    </div>
+  {{ else }}
+    <p>No required attributes are specified.</p>
+  {{ end }}
+  <h2>Attributes ({{ len $obj.attributes }})</h2>
+  <table class="object-fields">
+    <thead><tr><th>Object relation</th><th>MISP type</th><th>Description</th><th>Multiple</th></tr></thead>
+    <tbody>
+      {{ range $key, $field := $obj.attributes }}
+        <tr>
+          <td><strong>{{ $key }}</strong>
+            {{ if in $obj.required $key }}<span class="object-tag">Required</span>{{ end }}
+            {{ if in $obj.requiredOneOf $key }}<span class="object-tag">One of</span>{{ end }}
+            {{ if $field.recommended }}<span class="object-tag">Recommended</span>{{ end }}
+          </td>
+          <td><a href="{{ "objects/" | relURL }}?type={{ index $field "misp-attribute" | urlquery }}">{{ index $field "misp-attribute" }}</a></td>
+          <td>{{ $field.description }}
+            <details>
+              <summary>Field settings</summary>
+              <dl>
+                <dt>UI priority</dt><dd>{{ index $field "ui-priority" }}</dd>
+                {{ if isset $field "to_ids" }}<dt>To IDS</dt><dd>{{ $field.to_ids }}</dd>{{ end }}
+                {{ if isset $field "disable_correlation" }}<dt>Disable correlation</dt><dd>{{ $field.disable_correlation }}</dd>{{ end }}
+                {{ with $field.categories }}<dt>Categories</dt><dd>{{ delimit . ", " | print }}</dd>{{ end }}
+                {{ with $field.sane_default }}<dt>Suggested values</dt><dd>{{ delimit . ", " | print }}</dd>{{ end }}
+                {{ with $field.values_list }}<dt>Allowed values</dt><dd>{{ delimit . ", " | print }}</dd>{{ end }}
+              </dl>
+            </details>
+          </td>
+          <td>{{ if $field.multiple }}Yes{{ else }}No{{ end }}</td>
+        </tr>
+      {{ end }}
+    </tbody>
+  </table>
+{{ end }}

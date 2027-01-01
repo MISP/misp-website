@@ -1,0 +1,43 @@
+{{ define "main" }}
+  {{ $definition := .data.relationships }}
+  {{ $formats := newScratch }}
+  {{ range $definition.values }}{{ range .format }}{{ $formats.Add . 1 }}{{ end }}{{ end }}
+  <form class="objects-filters" role="search" hidden>
+    <label>Search relationships
+      <input type="search" name="q" placeholder="Name, description, opposite or format">
+    </label>
+    <label>Format
+      <select name="format">
+        <option value="">All formats</option>
+        {{ range $key, $count := $formats.Values }}<option value="{{ $key }}">{{ $key }} ({{ $count }})</option>{{ end }}
+      </select>
+    </label>
+    <label>Opposite
+      <select name="opposite">
+        <option value="">All relationships</option>
+        <option value="yes">With opposite</option>
+        <option value="no">Without opposite</option>
+      </select>
+    </label>
+    <button type="reset">Reset</button>
+  </form>
+  <div class="objects-summary">
+    <p class="objects-count" role="status" data-unit="relationships">{{ len $definition.values }} relationships</p>
+    <a href="{{ .data.repository }}/blob/{{ default "main" .data.revision }}/relationships/README.md">Direction and spelling guide</a>
+  </div>
+  <div class="relationship-list">
+    <div class="relationship-heading" aria-hidden="true"><span>Relationship</span><span>Description</span><span>Formats</span><span>Opposite</span></div>
+    {{ range sort $definition.values "name" }}
+      <article id="rel-{{ .name | urlquery }}" tabindex="-1" data-search="{{ .name }}" data-format="{{ jsonify .format }}" data-opposite="{{ if .opposite }}yes{{ else }}no{{ end }}">
+        <h2><a href="#rel-{{ .name | urlquery }}">{{ .name }}{{ if hasSuffix .name " " }} (trailing space){{ end }}</a></h2>
+        <p>{{ .description }}</p>
+        <div class="relationship-formats">{{ range .format }}<span class="object-tag">{{ . }}</span>{{ end }}</div>
+        <div class="relationship-opposite">
+          <span>Opposite</span>
+          {{ with .opposite }}<a href="{{ "objects/relationships/" | relURL }}#rel-{{ . | urlquery }}">{{ . }}{{ if hasSuffix . " " }} (trailing space){{ end }}</a>{{ else }}None defined{{ end }}
+        </div>
+      </article>
+    {{ end }}
+  </div>
+  <p>Relationship catalogue v{{ $definition.version }} · {{ $definition.uuid }}</p>
+{{ end }}

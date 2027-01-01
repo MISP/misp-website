@@ -1,0 +1,50 @@
+{{ define "main" }}
+  {{ $categories := newScratch }}
+  {{ $types := newScratch }}
+  {{ range .data.objects }}
+    {{ $categories.Add (index . "meta-category") 1 }}
+    {{ range .attributes }}{{ $types.Set (index . "misp-attribute") true }}{{ end }}
+  {{ end }}
+  <form class="objects-filters" role="search" hidden>
+    <label>Search templates
+      <input type="search" name="q" placeholder="Name, description, relation, type or UUID">
+    </label>
+    <label>Meta-category
+      <select name="category">
+        <option value="">All categories</option>
+        {{ range $key, $count := $categories.Values }}<option value="{{ $key }}">{{ $key }} ({{ $count }})</option>{{ end }}
+      </select>
+    </label>
+    <label>Attribute type
+      <select name="type">
+        <option value="">All types</option>
+        {{ range $key, $_ := $types.Values }}<option>{{ $key }}</option>{{ end }}
+      </select>
+    </label>
+    <button type="reset">Reset</button>
+  </form>
+  <p class="objects-count" role="status" data-unit="templates">{{ len .data.objects }} templates</p>
+  <div class="objects-grid">
+    {{ range $slug, $obj := .data.objects }}
+      {{ $category := index $obj "meta-category" }}
+      {{ $relations := slice }}
+      {{ $types := slice }}
+      {{ range $key, $field := $obj.attributes }}
+        {{ $relations = $relations | append $key }}
+        {{ $types = $types | append (index $field "misp-attribute") }}
+      {{ end }}
+      {{ $types = uniq $types }}
+      <a class="object-card" href="{{ printf "objects/%s/" $slug | relURL }}"
+         data-category="{{ $category }}" data-type="{{ jsonify $types }}"
+         data-search="{{ $obj.uuid }} {{ delimit $relations " " }} {{ delimit $types " " }}">
+        <div class="object-meta"><span class="object-tag">{{ $category }}</span> v{{ $obj.version }}</div>
+        <h2>{{ $obj.name }}</h2>
+        <p>{{ $obj.description }}</p>
+        <div class="object-card-bottom">
+          <span>{{ len $relations }} {{ if eq (len $relations) 1 }}attribute{{ else }}attributes{{ end }}</span>
+          <span aria-hidden="true">→</span>
+        </div>
+      </a>
+    {{ end }}
+  </div>
+{{ end }}
